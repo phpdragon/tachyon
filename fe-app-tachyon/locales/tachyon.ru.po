@@ -171,7 +171,7 @@ msgstr "-- Выберите секцию правил для ручного пр
 
 #: src/views/outbounds.ts:13584
 msgid "-- Select section --"
-msgstr ""
+msgstr "-- Выберите секцию --"
 
 #: src/views/section.ts:16976
 msgid "-- Select server of this section --"
@@ -373,7 +373,7 @@ msgstr "32 КБ скачано"
 
 #: src/constants.ts:154
 msgid "3D-графика, CAD и геймдев (Unity, Autodesk, Blender, Fab)"
-msgstr ""
+msgstr "3D-графика, CAD и геймдев (Unity, Autodesk, Blender, Fab)"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:183
 msgid "4 cards with trend sparklines and status badges"
@@ -695,7 +695,7 @@ msgstr "Расписание доступа и лимиты времени"
 
 #: src/views/outbounds.ts:6509
 msgid "Account & Locations Status"
-msgstr ""
+msgstr "Статус аккаунта и локации"
 
 #: src/tachyon/tabs/diagnostic/quickFixClient.ts:90
 msgid "Acknowledge store recovery"
@@ -1016,7 +1016,7 @@ msgstr "Блокировка рекламы"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:474
 msgid "Adblock & DNS Filter"
-msgstr ""
+msgstr "Блокировка рекламы (Adblock)"
 
 #: src/helpers/communityListPicker.ts:445
 msgid "Adblock & Other"
@@ -1194,7 +1194,7 @@ msgstr ""
 
 #: src/views/settings.ts:10976
 msgid "Add exception"
-msgstr ""
+msgstr "Добавить исключение"
 
 #: src/views/section.ts:17754
 msgid "Add exclude keyword"
@@ -1411,7 +1411,7 @@ msgstr "Затронутые секции"
 
 #: src/constants.ts:181
 msgid "Akamai CDN (подсети ДЦ)"
-msgstr ""
+msgstr "Akamai CDN (подсети ДЦ)"
 
 #: src/views/settings.ts:13123
 msgid "Alert Cooldown (seconds)"
@@ -1829,11 +1829,11 @@ msgstr "Постоянно открытый список активных кли
 
 #: src/constants.ts:178
 msgid "Amazon CloudFront (CDN подсети)"
-msgstr ""
+msgstr "Amazon CloudFront (CDN подсети)"
 
 #: src/constants.ts:179
 msgid "Amazon Web Services / AWS (подсети ДЦ)"
-msgstr ""
+msgstr "Amazon Web Services / AWS (подсети ДЦ)"
 
 #: src/helpers/formatOutboundType.ts:133 src/views/outbounds.ts:4173
 msgid "Amber"
@@ -1857,11 +1857,11 @@ msgstr "Amnezia / WireGuard (vpn:// или .conf)"
 
 #: src/tachyon/connectionWizard.ts:140
 msgid "Amnezia Premium (vpn:// Key)"
-msgstr ""
+msgstr "Amnezia Premium (Ключ vpn://)"
 
 #: src/views/outbounds.ts:4434
 msgid "Amnezia Premium (vpn:// Subscription Key)"
-msgstr ""
+msgstr "Amnezia Premium (Ключ подписки vpn://)"
 
 #: src/tachyon/connectionWizard.ts:3193
 msgid "Amnezia Premium Countries (up to 3 codes, empty = first 1)"
@@ -1869,11 +1869,11 @@ msgstr "Страны Amnezia Premium (до 3 кодов, пусто = 1 перв
 
 #: src/views/outbounds.ts:6271
 msgid "Amnezia Premium Countries (up to 3)"
-msgstr ""
+msgstr "Страны Amnezia Premium (до 3 кодов)"
 
 #: src/views/outbounds.ts:5993
 msgid "Amnezia Premium Key (vpn://)"
-msgstr ""
+msgstr "Ключ подписки Amnezia Premium (vpn://)"
 
 #: src/tachyon/connectionWizard.ts:3136 src/views/outbounds.ts:6244
 msgid "Amnezia Premium Protocol"
@@ -1907,18 +1907,20 @@ msgstr "Ключ Amnezia Premium должен начинаться с vpn://"
 
 #: src/tachyon/connectionWizard.ts:1703
 msgid "Amnezia Premium subscription key (vpn://) detected"
-msgstr ""
+msgstr "Распознан ключ подписки Amnezia Premium (vpn://)"
 
 #: src/tachyon/connectionWizard.ts:144
 msgid ""
 "Amnezia Premium subscription: automatically fetches locations, AWG / VLESS "
 "profiles, and account status from a vpn:// key"
 msgstr ""
+"Подписка Amnezia Premium: автоматическое получение локаций, профилей AWG / "
+"VLESS и статуса аккаунта по ключу vpn://"
 
 #: src/views/outbounds.ts:4040 src/views/outbounds.ts:6565
 #: src/views/outbounds.ts:6592
 msgid "Amnezia Premium sync failed"
-msgstr ""
+msgstr "Ошибка синхронизации Amnezia Premium"
 
 #: src/views/section.ts:7315
 msgid "Amnezia configuration"
@@ -2110,7 +2112,7 @@ msgstr ""
 
 #: src/constants.ts:61
 msgid "Anthropic (Claude AI)"
-msgstr ""
+msgstr "Anthropic (Claude AI)"
 
 #: src/views/parental.ts:457
 msgid "Anti-Bypass (DoH)"
@@ -2126,7 +2128,7 @@ msgstr "Античиты: Direct вкл."
 
 #: src/constants.ts:45
 msgid "Antifilter Community"
-msgstr ""
+msgstr "Antifilter Community"
 
 #: src/tachyon/connectionWizard.ts:358
 msgid "AnyConnect, GlobalProtect, Juniper NC, F5, and Fortinet server"
@@ -2162,7 +2164,7 @@ msgstr "Добавлять новые конфиги в список (не за�
 
 #: src/constants.ts:26
 msgid "Apple China CDN (Direct)"
-msgstr ""
+msgstr "Apple CDN в Китае (Direct)"
 
 #: src/tachyon/connectionWizard.ts:773
 msgid "Apple China CDN (apple-cn Direct)"
@@ -2170,7 +2172,7 @@ msgstr "Apple CDN в Китае (apple-cn Direct)"
 
 #: src/constants.ts:144
 msgid "Apple и iCloud"
-msgstr ""
+msgstr "Apple и iCloud"
 
 #: src/tachyon/connectionWizard.ts:855
 msgid "Apple, App Store & iCloud (fast CDN)"
@@ -2419,7 +2421,7 @@ msgstr "Авто (клонировать целевой SNI / пул довер�
 
 #: src/views/settings.ts:10827
 msgid "Auto (DERP map)"
-msgstr ""
+msgstr "Авто (DERP-карта)"
 
 #: src/views/outbounds.ts:11257 src/views/section.ts:15378
 msgid "Auto (Default)"
@@ -3124,7 +3126,7 @@ msgstr "Базовая связность"
 
 #: src/constants.ts:112
 msgid "Battle.net (Blizzard / WoW / Overwatch / Diablo)"
-msgstr ""
+msgstr "Battle.net (Blizzard / WoW / Overwatch / Diablo)"
 
 #: src/tachyon/tabs/diagnostic/partials/renderDoctorReportModal.ts:678
 msgid "Before -> After"
@@ -3401,7 +3403,7 @@ msgstr "Блокировок"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:476
 msgid "Blocked DNS counter, top blocked domains and devices"
-msgstr ""
+msgstr "Счётчик заблокированных DNS-запросов, топ доменов и устройств"
 
 #: src/views/parental.ts:1030 src/views/parental.ts:860
 #: src/views/parental.ts:897
@@ -3625,7 +3627,7 @@ msgstr "Ошибка импорта пакета"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:498
 msgid "By Devices"
-msgstr ""
+msgstr "По устройствам"
 
 #: src/views/settings.ts:7607
 msgid "By WAN interface"
@@ -3704,7 +3706,7 @@ msgstr "CDN и IT"
 
 #: src/constants.ts:57
 msgid "CDN загрузок приставок: Xbox, PSN, Nintendo, Quest, SteamOS (Direct)"
-msgstr ""
+msgstr "CDN загрузок приставок: Xbox, PSN, Nintendo, Quest, SteamOS (Direct)"
 
 #: src/validators/validateSubnet.ts:182
 msgid "CIDR must be between 0 and 32 for IPv4 or 0 and 128 for IPv6"
@@ -3796,7 +3798,7 @@ msgstr "Кэш узлов ещё не загружен — нажмите «Об
 
 #: src/constants.ts:113
 msgid "Call of Duty и Demonware (Warzone / Black Ops 6)"
-msgstr ""
+msgstr "Call of Duty и Demonware (Warzone / Black Ops 6)"
 
 #: src/views/section.ts:12088
 msgid "Camou"
@@ -3854,6 +3856,8 @@ msgid ""
 "Cannot chain an outbound through a section that uses this outbound (detour "
 "cycle)."
 msgstr ""
+"Нельзя построить цепочку через секцию, использующую этот же outbound (цикл "
+"detour)."
 
 #: src/views/section.ts:21075
 msgid "Cannot match the loaded rule-set: %s"
@@ -3896,7 +3900,7 @@ msgstr "Не удалось сохранить настройки"
 
 #: src/constants.ts:128
 msgid "Capcom, Bandai Namco, FromSoftware, SEGA и Konami"
-msgstr ""
+msgstr "Capcom, Bandai Namco, FromSoftware, SEGA и Konami"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:204
 msgid "Capsules with progress bars and neon pulse indicators"
@@ -3912,7 +3916,7 @@ msgstr "Captive Portal, NTP и STUN (проверка Wi-Fi и точное вр
 
 #: src/constants.ts:58
 msgid "Captive Portal, NTP и STUN (Direct)"
-msgstr ""
+msgstr "Captive Portal, NTP и STUN (Direct)"
 
 #: src/tachyon/tabs/diagnostic/quickFixClient.ts:75
 msgid "Capture diagnostics blackbox"
@@ -4248,7 +4252,7 @@ msgstr "Проверки пройдены с ручным DHCP"
 
 #: src/constants.ts:136
 msgid "Chess.com, Lichess, GeoGuessr, D&D Beyond и Roll20"
-msgstr ""
+msgstr "Chess.com, Lichess, GeoGuessr, D&D Beyond и Roll20"
 
 #: src/views/parental.ts:15
 msgid "Child"
@@ -4264,7 +4268,7 @@ msgstr "Китай (cn)"
 
 #: src/constants.ts:28
 msgid "China Game Servers & CDN (Direct)"
-msgstr ""
+msgstr "Китайские игровые серверы и CDN (Direct)"
 
 #: src/tachyon/connectionWizard.ts:783
 msgid "China Game Servers & CDN (games@cn Direct)"
@@ -4276,7 +4280,7 @@ msgstr "Китай (CN)"
 
 #: src/constants.ts:20
 msgid "China Mainland Domains (Direct)"
-msgstr ""
+msgstr "Домены материкового Китая (Direct)"
 
 #: src/tachyon/connectionWizard.ts:753
 msgid "China Mainland Domains (geosite-cn Direct)"
@@ -4288,7 +4292,7 @@ msgstr "Китай: IP-подсети КНР (geoip-cn Direct)"
 
 #: src/constants.ts:21
 msgid "China Mainland IPs / GeoIP CN (Direct)"
-msgstr ""
+msgstr "IP-адреса материкового Китая / GeoIP CN (Direct)"
 
 #: src/tachyon/connectionWizard.ts:1297
 msgid "China: Bypass Mainland + AdBlock"
@@ -4329,6 +4333,8 @@ msgid ""
 "Choose behavior if Telegram DC WebSocket is unreachable: fall back to direct "
 "TCP or fail fast."
 msgstr ""
+"Выберите действие, если WS-соединение к DC Telegram недоступно: откат на "
+"прямой TCP или немедленный отказ без подвисания."
 
 #: src/views/dns_speed_test.ts:420
 msgid "Choose between 1 and 24 DNS servers."
@@ -4983,7 +4989,7 @@ msgstr "CloudFront CDN"
 
 #: src/constants.ts:177
 msgid "Cloudflare (CDN и подсети)"
-msgstr ""
+msgstr "Cloudflare (CDN и подсети)"
 
 #: src/views/section.ts:14461
 msgid "Cloudflare API access token"
@@ -5131,6 +5137,9 @@ msgid ""
 "only the first available country. Scheduled auto-refresh is disabled to "
 "avoid gateway rate limits."
 msgstr ""
+"Коды стран через запятую (например, DE или DE, NL). Пусто — загружается "
+"только 1 первая доступная страна. Автообновление по таймеру отключено для "
+"защиты подписки от лимитов шлюза."
 
 #: src/views/settings.ts:12829
 msgid ""
@@ -5678,6 +5687,8 @@ msgid ""
 "Consecutive failures before early abort switches the active node (leave "
 "empty for default 6)."
 msgstr ""
+"Число подряд идущих сбоев до переключения активного узла (пусто — 6 по "
+"умолчанию)."
 
 #: src/views/section.ts:18105
 msgid ""
@@ -5779,6 +5790,8 @@ msgid ""
 "Cooldown before retrying an early-aborted node (duration like 45s or 1m30s; "
 "leave empty for 300s default)."
 msgstr ""
+"Пауза перед повторной попыткой для узла, снятого по серии сбоев (например, "
+"45s или 1m30s; пусто — 300s по умолчанию)."
 
 #: src/helpers/copyToClipboard.ts:10
 #: src/tachyon/tabs/diagnostic/partials/renderSystemInfo.ts:44
@@ -5997,11 +6010,11 @@ msgstr "Не удалось опросить серверы. Убедитесь,
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:500
 msgid "Counters and top LAN devices by blocked requests"
-msgstr ""
+msgstr "Сводка и топ устройств домашней сети по числу блокировок"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:493
 msgid "Counters and top blocked domains with share bars"
-msgstr ""
+msgstr "Сводка и список самых частых заблокированных доменов со шкалами"
 
 #: src/tachyon/connectionWizard.ts:3099
 msgid "Countries"
@@ -6009,7 +6022,7 @@ msgstr "Локации"
 
 #: src/views/outbounds.ts:6200
 msgid "Countries in key"
-msgstr ""
+msgstr "Локации в ключе"
 
 #: src/tachyon/tabs/diagnostic/partials/renderLeakCheckModal.ts:542
 #: src/views/outbounds.ts:3692
@@ -6183,7 +6196,7 @@ msgstr "Временно недоступно"
 
 #: src/constants.ts:65
 msgid "Cursor, OpenCode, Windsurf и AI-кодинг"
-msgstr ""
+msgstr "Cursor, OpenCode, Windsurf и AI-кодинг"
 
 #: src/tachyon/tabs/diagnostic/partials/renderServiceCheckModal.ts:61
 msgid "Custom"
@@ -6540,7 +6553,7 @@ msgstr "Проверка DNS-ответов (match_response guard)"
 
 #: src/views/settings.ts:5694
 msgid "DNS Reverse Mapping (dns.reverse_mapping)"
-msgstr ""
+msgstr "Обратное сопоставление DNS (dns.reverse_mapping)"
 
 #: src/views/settings.ts:5066
 msgid "DNS Rewrite TTL"
@@ -6776,6 +6789,8 @@ msgid ""
 "DNS вернул реальный IP вне диапазона FakeIP — трафик, вероятно, идёт мимо "
 "прокси"
 msgstr ""
+"DNS вернул реальный IP вне диапазона FakeIP — трафик, вероятно, идёт мимо "
+"прокси"
 
 #: src/views/conditions.ts:519
 msgid "DNS-only sections"
@@ -6939,7 +6954,7 @@ msgstr "Дни недели"
 
 #: src/constants.ts:132
 msgid "Dead by Daylight, Rust, Hunt, Helldivers 2 и Palworld"
-msgstr ""
+msgstr "Dead by Daylight, Rust, Hunt, Helldivers 2 и Palworld"
 
 #: src/tachyon/tabs/diagnostic/partials/renderRouteExplainModal.ts:461
 msgid "Decision & Details"
@@ -6967,7 +6982,7 @@ msgstr ""
 
 #: src/constants.ts:68
 msgid "DeepSeek и Manus"
-msgstr ""
+msgstr "DeepSeek и Manus"
 
 #: src/tachyon/connectionWizard.ts:4861 src/tachyon/connectionWizard.ts:5165
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:518
@@ -7327,7 +7342,7 @@ msgstr "Трассировка устройства и приоритет QoS"
 
 #: src/views/outbounds.ts:6650
 msgid "Device credentials rotated and synced."
-msgstr ""
+msgstr "Учётные данные устройства перевыпущены и синхронизированы."
 
 #: src/tachyon/tabs/dashboard/partials/renderConnections.ts:174
 msgid ""
@@ -7356,7 +7371,7 @@ msgstr "Устройство или IP"
 
 #: src/views/outbounds.ts:6665
 msgid "Device rotation failed"
-msgstr ""
+msgstr "Ошибка перевыпуска устройства"
 
 #: src/tachyon/tabs/monitoring/render.ts:246
 msgid "Device trace and QoS"
@@ -7448,7 +7463,7 @@ msgstr "Цифровые табло RX / TX"
 
 #: src/constants.ts:187
 msgid "DigitalOcean (подсети ДЦ)"
-msgstr ""
+msgstr "DigitalOcean (подсети ДЦ)"
 
 #: src/helpers/priorityTiersEditor.ts:454
 #: src/tachyon/helpers/humanizeTag.ts:240
@@ -7531,6 +7546,8 @@ msgid ""
 "Direct Telegram gateway IPs when DNS is unreliable, e.g. 2=149.154.167.220, "
 "4=149.154.167.91"
 msgstr ""
+"Прямые IP-адреса шлюзов Telegram при нестабильном DNS, например: "
+"2=149.154.167.220, 4=149.154.167.91"
 
 #: src/tachyon/tabs/diagnostic/partials/renderAiDoctorModal.ts:547
 msgid "Direct WAN"
@@ -7747,7 +7764,7 @@ msgstr "Отключить хук mwan3"
 
 #: src/constants.ts:94
 msgid "Discord"
-msgstr ""
+msgstr "Discord"
 
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:446
 msgid "Discord (Gateway + Voice + CDN)"
@@ -7767,7 +7784,7 @@ msgstr "Discord + YouTube + Twitch"
 
 #: src/constants.ts:95
 msgid "Discord Voice (только голосовые UDP-серверы)"
-msgstr ""
+msgstr "Discord Voice (только голосовые UDP-серверы)"
 
 #: src/tachyon/connectionWizard.ts:1552
 msgid ""
@@ -7784,7 +7801,7 @@ msgstr "Найти Smart TV в сети"
 
 #: src/views/outbounds.ts:6780
 msgid "Discovered Locations"
-msgstr ""
+msgstr "Доступные локации"
 
 #: src/tachyon/appShell.ts:3710 src/tachyon/appShell.ts:3711
 msgid "Dismiss notice"
@@ -7792,7 +7809,7 @@ msgstr "Скрыть уведомление"
 
 #: src/constants.ts:85
 msgid "Disney+, HBO Max, Prime Video, Hulu и Plex"
-msgstr ""
+msgstr "Disney+, HBO Max, Prime Video, Hulu и Plex"
 
 #: src/views/outbounds.ts:12039 src/views/section.ts:14498
 msgid "Disorder (Out-of-order TCP Split)"
@@ -7875,7 +7892,7 @@ msgstr "Пакетная оптимизация транспорта DoH / DoT"
 
 #: src/constants.ts:150
 msgid "Docker Hub"
-msgstr ""
+msgstr "Docker Hub"
 
 #: src/tachyon/tabs/diagnostic/initController.ts:1026
 #: src/tachyon/tabs/diagnostic/initController.ts:1064
@@ -7989,6 +8006,8 @@ msgstr "Домены и суффиксы"
 msgid ""
 "Domains (e.g. corp.example) excluded from protocol sniffing domain overrides."
 msgstr ""
+"Домены (например corp.example), для которых не выполняется подмена адреса по "
+"результатам сниффинга."
 
 #: src/views/settings.ts:12118
 msgid ""
@@ -8249,7 +8268,7 @@ msgstr "Динамическая маркировка QoS / DSCP в eBPF TC"
 
 #: src/constants.ts:115
 msgid "EA App (ex-Origin): Apex / Battlefield / EA FC"
-msgstr ""
+msgstr "EA App (бывший Origin): Apex / Battlefield / EA FC"
 
 #: src/tachyon/connectionWizard.ts:840
 msgid "EA App (ex-Origin): Apex Legends, Battlefield, EA FC"
@@ -8355,7 +8374,7 @@ msgstr "Активные поля (--elevated)"
 
 #: src/constants.ts:72
 msgid "ElevenLabs, Suno, Udio и Runway (AI-аудио/видео)"
-msgstr ""
+msgstr "ElevenLabs, Suno, Udio и Runway (AI-аудио/видео)"
 
 #: src/views/settings.ts:10256
 msgid "Eligible components for auto-update"
@@ -8387,7 +8406,7 @@ msgstr "Активен аварийный прямой обход"
 
 #: src/constants.ts:218
 msgid "Emerging Threats, Spamhaus DROP и FireHOL Level 2 (Block)"
-msgstr ""
+msgstr "Emerging Threats, Spamhaus DROP и FireHOL Level 2 (Block)"
 
 #: src/views/settings.ts:13265
 msgid "Emoji: ✅ ⚠️ 🟢"
@@ -8956,7 +8975,7 @@ msgstr "Epic Games (Fortnite / Rocket League / EasyAntiCheat)"
 
 #: src/constants.ts:109
 msgid "Epic Games (Fortnite / Unreal)"
-msgstr ""
+msgstr "Epic Games (Fortnite / Unreal)"
 
 #: src/tachyon/tabs/dashboard/exitCountry.ts:141
 #: src/tachyon/tabs/dashboard/inboundServers.ts:1479
@@ -8998,7 +9017,7 @@ msgstr "Ошибка:"
 
 #: src/constants.ts:142
 msgid "Escape from Tarkov"
-msgstr ""
+msgstr "Escape from Tarkov"
 
 #: src/tachyon/connectionWizard.ts:835
 msgid "Escape from Tarkov (Battlestate Games servers)"
@@ -9413,7 +9432,7 @@ msgstr "FACEIT (CS2 серверы и античит)"
 
 #: src/constants.ts:143
 msgid "FACEIT (CS2)"
-msgstr ""
+msgstr "FACEIT (CS2)"
 
 #: src/tachyon/tabs/diagnostic/partials/renderDnsBenchmarkModal.ts:105
 msgid "FAILED"
@@ -9942,7 +9961,7 @@ msgstr "Не удалось выполнить откат"
 
 #: src/views/outbounds.ts:6638
 msgid "Failed to rotate device"
-msgstr ""
+msgstr "Не удалось перевыпустить устройство"
 
 #: src/views/settings.ts:13575 src/views/settings.ts:13690
 msgid "Failed to run diagnostics — is the tachyon binary installed?"
@@ -10080,7 +10099,7 @@ msgstr "Не удалось сменить канал обновлений"
 
 #: src/views/outbounds.ts:3973
 msgid "Failed to sync Amnezia Premium source"
-msgstr ""
+msgstr "Не удалось синхронизировать Amnezia Premium"
 
 #: src/tachyon/methods/shell/index.ts:1961
 #: src/tachyon/methods/shell/index.ts:2024
@@ -10357,7 +10376,7 @@ msgstr "Fallback при неизвестном DC"
 
 #: src/views/outbounds.ts:11596
 msgid "Fallback to Direct TCP (Default)"
-msgstr ""
+msgstr "Откат на прямой TCP (по умолчанию)"
 
 #: src/views/settings.ts:5825
 msgid "Falls back to stale cached DNS entries if upstream resolvers fail."
@@ -10445,11 +10464,11 @@ msgstr "Таймаут пробы быстрейшего IP (мс)"
 
 #: src/constants.ts:182
 msgid "Fastly CDN"
-msgstr ""
+msgstr "Fastly CDN"
 
 #: src/constants.ts:153
 msgid "Figma, Canva, Adobe Creative Cloud и Framer"
-msgstr ""
+msgstr "Figma, Canva, Adobe Creative Cloud и Framer"
 
 #: src/views/settings.ts:2232
 msgid "Files"
@@ -10906,11 +10925,11 @@ msgstr "ИГРЫ И СТРИМЫ"
 
 #: src/constants.ts:23
 msgid "GFW Blocked Domains List (Proxy)"
-msgstr ""
+msgstr "Список доменов, заблокированных GFW (Proxy)"
 
 #: src/constants.ts:124
 msgid "GOG и CD Projekt RED (Cyberpunk / Ведьмак)"
-msgstr ""
+msgstr "GOG и CD Projekt RED (Cyberpunk / Ведьмак)"
 
 #: src/tachyon/tabs/diagnostic/partials/renderDnsBenchmarkModal.ts:99
 msgid "GOOD"
@@ -10986,7 +11005,7 @@ msgstr "Шлюз"
 
 #: src/views/outbounds.ts:6447
 msgid "Gateway API Endpoint Override"
-msgstr ""
+msgstr "URL шлюза API (override)"
 
 #: src/tachyon/connectionWizard.ts:3240
 msgid "Gateway Endpoint Override"
@@ -11006,7 +11025,7 @@ msgstr "RSA публичный ключ шлюза (PEM, override)"
 
 #: src/views/outbounds.ts:6468
 msgid "Gateway endpoint must start with https:// or http://"
-msgstr ""
+msgstr "URL шлюза должен начинаться с https:// или http://"
 
 #: src/views/conditions.ts:1797
 msgid "General & Logic"
@@ -11125,7 +11144,7 @@ msgstr "Получить глобальную проверку"
 
 #: src/constants.ts:149
 msgid "GitHub"
-msgstr ""
+msgstr "GitHub"
 
 #: src/views/settings.ts:9665
 msgid "GitHub API Token (optional)"
@@ -11133,7 +11152,7 @@ msgstr "Токен GitHub API (необязательно)"
 
 #: src/constants.ts:152
 msgid "GitLab, Atlassian (Jira, Trello), Notion и Miro"
-msgstr ""
+msgstr "GitLab, Atlassian (Jira, Trello), Notion и Miro"
 
 #: src/tachyon/connectionWizard.ts:1185
 msgid "Global"
@@ -11141,7 +11160,7 @@ msgstr "Глобальный"
 
 #: src/constants.ts:29
 msgid "Global & China AdBlock — Category Ads All (Block)"
-msgstr ""
+msgstr "Глобальная и китайская блокировка рекламы — Category Ads All (Block)"
 
 #: src/views/settings.ts:4620
 msgid "Global / Other"
@@ -11199,11 +11218,11 @@ msgstr "Перейти во вкладку «Серверы»"
 
 #: src/constants.ts:62
 msgid "Google AI (Gemini / NotebookLM)"
-msgstr ""
+msgstr "Google AI (Gemini / NotebookLM)"
 
 #: src/constants.ts:27
 msgid "Google China Services (Direct)"
-msgstr ""
+msgstr "Сервисы Google в Китае (Direct)"
 
 #: src/tachyon/connectionWizard.ts:778
 msgid "Google China Services (google-cn Direct)"
@@ -11211,7 +11230,7 @@ msgstr "Google сервисы, доступные в Китае (google-cn Direc
 
 #: src/constants.ts:180
 msgid "Google Cloud Platform / GCP (подсети ДЦ)"
-msgstr ""
+msgstr "Google Cloud Platform / GCP (подсети ДЦ)"
 
 #: src/tachyon/connectionWizard.ts:1051
 msgid "Google DNS (8.8.8.8, DoH HTTPS — dns.google)"
@@ -11227,7 +11246,7 @@ msgstr "Google Gemini API (gemini-2.5-flash / pro)"
 
 #: src/constants.ts:103
 msgid "Google Meet"
-msgstr ""
+msgstr "Google Meet"
 
 #: src/tachyon/connectionWizard.ts:860
 msgid "Google Play (Android APK downloads)"
@@ -11235,7 +11254,7 @@ msgstr "Google Play (скачивание приложений Android)"
 
 #: src/constants.ts:148
 msgid "Google Play (Android)"
-msgstr ""
+msgstr "Google Play (Android)"
 
 #: src/helpers/formatOutboundType.ts:123 src/views/outbounds.ts:4172
 msgid "Green"
@@ -11341,7 +11360,7 @@ msgstr "H4 (транспортный заголовок)"
 
 #: src/constants.ts:91
 msgid "HDRezka"
-msgstr ""
+msgstr "HDRezka"
 
 #: src/tachyon/studioDeck.ts:1070
 msgid "HEDGED • HAPPY EYEBALLS"
@@ -11443,7 +11462,7 @@ msgstr "Блокировка рекламы HaGeZi"
 
 #: src/constants.ts:220
 msgid "HaGeZi Threat Intelligence IP и FireHOL Webclient (Block)"
-msgstr ""
+msgstr "HaGeZi Threat Intelligence IP и FireHOL Webclient (Block)"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:1584
 msgid "Half width (50% — pairs side-by-side with adjacent 50% widget)"
@@ -11514,7 +11533,7 @@ msgstr ""
 
 #: src/constants.ts:185
 msgid "Hetzner (подсети ДЦ)"
-msgstr ""
+msgstr "Hetzner (подсети ДЦ)"
 
 #: src/views/server.ts:8517 src/views/server.ts:8523 src/views/server.ts:8529
 msgid "Hex or binary payload"
@@ -11730,7 +11749,7 @@ msgstr "Срабатываний"
 
 #: src/constants.ts:126
 msgid "HoYoverse и Kuro Games (Genshin / HSR / ZZZ)"
-msgstr ""
+msgstr "HoYoverse и Kuro Games (Genshin / HSR / ZZZ)"
 
 #: src/views/settings.ts:12881 src/views/settings.ts:4590
 msgid "Home Router / Office / Dacha"
@@ -11873,7 +11892,7 @@ msgstr ""
 
 #: src/constants.ts:75
 msgid "Hugging Face, Ollama и Character.AI"
-msgstr ""
+msgstr "Hugging Face, Ollama и Character.AI"
 
 #: src/views/conditions.ts:1812
 msgid "Human-readable name of this reusable condition."
@@ -11964,6 +11983,8 @@ msgid ""
 "IP addresses or CIDRs (e.g. 203.0.113.10/32) excluded from TLS/HTTP protocol "
 "sniffing."
 msgstr ""
+"IP-адреса или подсети CIDR (например 203.0.113.10/32), для которых "
+"пропускается анализ заголовков TLS/HTTP."
 
 #: src/views/settings.ts:6796
 msgid ""
@@ -12021,7 +12042,7 @@ msgstr ""
 
 #: src/constants.ts:222
 msgid "IPsum, CINS Army, FireHOL Abusers 1d и GreenSnow (Block)"
-msgstr ""
+msgstr "IPsum, CINS Army, FireHOL Abusers 1d и GreenSnow (Block)"
 
 #: src/tachyon/helpers/ipv6Summary.ts:309
 msgid "IPv4 + IPv6: Auto (Dual-Stack)"
@@ -12807,7 +12828,7 @@ msgstr "Проверить ключ"
 
 #: src/views/outbounds.ts:6123
 msgid "Inspecting key metadata..."
-msgstr ""
+msgstr "Разбор метаданных ключа..."
 
 #: src/tachyon/connectionWizard.ts:3041
 msgid "Inspecting key..."
@@ -12815,7 +12836,7 @@ msgstr "Проверка ключа..."
 
 #: src/views/outbounds.ts:6118
 msgid "Inspecting..."
-msgstr ""
+msgstr "Проверка..."
 
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:470
 msgid "Instagram / Meta (Web + CDN)"
@@ -13573,11 +13594,11 @@ msgstr "Некорректное значение"
 
 #: src/validators/validateVpnUrl.ts:603
 msgid "Invalid vpn:// Amnezia Premium key payload"
-msgstr ""
+msgstr "Недопустимые данные ключа vpn:// Amnezia Premium"
 
 #: src/views/outbounds.ts:6029
 msgid "Invalid vpn:// key"
-msgstr ""
+msgstr "Недопустимый ключ vpn://"
 
 #: src/validators/validateVpnUrl.ts:680 src/views/outbounds.ts:5528
 msgid "Invalid vpn:// link; use a WG/AWG .conf or Amnezia export"
@@ -13594,15 +13615,15 @@ msgstr "Инверсия условий (NOT): выбранные условия
 
 #: src/constants.ts:34
 msgid "Iran & Global Ads (Block)"
-msgstr ""
+msgstr "Иран и глобальная реклама (Block)"
 
 #: src/constants.ts:35
 msgid "Iran & Global Malware Domains (Block)"
-msgstr ""
+msgstr "Иран и глобальные домены вредоносного ПО (Block)"
 
 #: src/constants.ts:36
 msgid "Iran & Global Phishing Domains (Block)"
-msgstr ""
+msgstr "Иран и глобальные фишинговые домены (Block)"
 
 #: src/helpers/communityListPicker.ts:239 src/tachyon/connectionWizard.ts:1183
 #: src/views/settings.ts:4618
@@ -13615,7 +13636,7 @@ msgstr "Иран: банки, Shaparak и локальные категории 
 
 #: src/constants.ts:33
 msgid "Iran Domestic Categories & Banking (Direct)"
-msgstr ""
+msgstr "Иран: банки и локальные категории (Direct)"
 
 #: src/tachyon/connectionWizard.ts:788
 msgid "Iran Domestic Domains (geosite-ir Direct)"
@@ -13627,11 +13648,11 @@ msgstr "Иран: локальные IP-подсети (geoip-ir Direct)"
 
 #: src/constants.ts:31
 msgid "Iran Local Domains (Direct)"
-msgstr ""
+msgstr "Иран: локальные домены (Direct)"
 
 #: src/constants.ts:32
 msgid "Iran Local IPs / GeoIP IR (Direct)"
-msgstr ""
+msgstr "Иран: локальные IP / GeoIP IR (Direct)"
 
 #: src/tachyon/connectionWizard.ts:1386
 msgid "Iran: Bypass Local + Ad & Malware Shield"
@@ -13750,7 +13771,7 @@ msgstr "JetBrains / Fira Code"
 
 #: src/constants.ts:151
 msgid "JetBrains, Android Studio и Gradle"
-msgstr ""
+msgstr "JetBrains, Android Studio и Gradle"
 
 #: src/tachyon/tabs/dashboard/initController.ts:3479
 #: src/tachyon/tabs/diagnostic/partials/renderStabilityModal.ts:970
@@ -13872,6 +13893,9 @@ msgid ""
 "Keep \"Auto\" to issue a single config request. \"All available\" applies "
 "only when a single country is selected to avoid gateway rate limits."
 msgstr ""
+"Оставьте «Авто» для одного запроса конфигурации. Режим «Все доступные» "
+"применяется только при одной выбранной стране, чтобы не превышать лимиты "
+"шлюза."
 
 #: src/views/section.ts:18041
 msgid "Keep (default behavior)"
@@ -13942,12 +13966,17 @@ msgid ""
 "Keeps FakeIP cache persistent across reboots and pre-resolves popular "
 "blocked domains on startup so first-visit latency is 0 ms."
 msgstr ""
+"Сохраняет кэш FakeIP после перезагрузок и заранее резолвит популярные "
+"заблокированные домены при запуске, чтобы задержка первого обращения была "
+"0 мс."
 
 #: src/views/settings.ts:5698
 msgid ""
 "Keeps a mapping between resolved IP addresses and original domain names for "
 "accurate domain-based routing."
 msgstr ""
+"Сохраняет соответствие между возвращёнными IP-адресами и исходными доменными "
+"именами для точной маршрутизации по доменам."
 
 #: src/views/outbounds.ts:9609
 msgid "Key Direction"
@@ -13969,6 +13998,8 @@ msgid ""
 "Key is already saved on the server. Use Sync below or paste a new key to "
 "inspect it."
 msgstr ""
+"Ключ уже сохранён на сервере. Используйте кнопку «Синхронизировать» ниже или "
+"вставьте новый ключ для проверки."
 
 #: src/views/server.ts:7197
 msgid "Key path"
@@ -13989,15 +14020,15 @@ msgstr "КиБ/с"
 
 #: src/constants.ts:80
 msgid "Kick"
-msgstr ""
+msgstr "Kick"
 
 #: src/constants.ts:70
 msgid "Kimi (Moonshot AI)"
-msgstr ""
+msgstr "Kimi (Moonshot AI)"
 
 #: src/constants.ts:73
 msgid "Kling AI, Hailuo, Luma, Pika и HeyGen (AI-видео)"
-msgstr ""
+msgstr "Kling AI, Hailuo, Luma, Pika и HeyGen (AI-видео)"
 
 #: src/views/outbounds.ts:12311 src/views/section.ts:14822
 msgid "L3 IP Fragmentation (ipfrag)"
@@ -14092,11 +14123,11 @@ msgstr "ЛОКАЛЬНАЯ СЕТЬ (LAN)"
 
 #: src/views/settings.ts:10771
 msgid "Label"
-msgstr ""
+msgstr "Метка"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:483
 msgid "Laconic Summary"
-msgstr ""
+msgstr "Лаконичная сводка"
 
 #: src/views/settings.ts:11635
 msgid "Language for AI Doctor diagnosis responses"
@@ -14132,7 +14163,7 @@ msgstr "Проверьте правила перехвата. Последнее
 
 #: src/views/outbounds.ts:6770
 msgid "Last error"
-msgstr ""
+msgstr "Последняя ошибка"
 
 #: src/views/outbounds.ts:8672
 msgid "Last scan"
@@ -14144,7 +14175,7 @@ msgstr "Последняя синхронизация:"
 
 #: src/views/outbounds.ts:6806
 msgid "Last synced"
-msgstr ""
+msgstr "Последняя синхронизация"
 
 #: src/tachyon/tabs/dashboard/initController.ts:3762
 #: src/tachyon/tabs/dashboard/initController.ts:7197
@@ -14334,11 +14365,11 @@ msgstr "Лимит (ГиБ, 0=безлимит)"
 
 #: src/views/outbounds.ts:6386
 msgid "Limit: at most 3 countries per Amnezia Premium source."
-msgstr ""
+msgstr "Лимит: не более 3 стран на источник Amnezia Premium."
 
 #: src/constants.ts:104
 msgid "LinkedIn, Glassdoor и Indeed"
-msgstr ""
+msgstr "LinkedIn, Glassdoor и Indeed"
 
 #: src/views/section.ts:7580
 msgid "Links"
@@ -14551,7 +14582,7 @@ msgstr "Загрузка пакетной телеметрии L3..."
 
 #: src/views/settings.ts:10702
 msgid "Loading STUN exceptions…"
-msgstr ""
+msgstr "Загрузка исключений STUN…"
 
 #: src/tachyon/tabs/diagnostic/partials/renderAddressesModal.ts:248
 msgid "Loading addresses..."
@@ -14829,11 +14860,11 @@ msgstr "МБ"
 
 #: src/constants.ts:133
 msgid "MMORPG (PoE 1 & 2, Guild Wars 2, FFXIV, ESO, Albion)"
-msgstr ""
+msgstr "MMORPG (PoE 1 & 2, Guild Wars 2, FFXIV, ESO, Albion)"
 
 #: src/views/outbounds.ts:11637
 msgid "MTProto Transport"
-msgstr ""
+msgstr "Транспорт MTProto"
 
 #: src/views/outbounds.ts:11471 src/views/outbounds.ts:7764
 #: src/views/section.ts:13956 src/views/section.ts:15475
@@ -14969,7 +15000,7 @@ msgstr "Ручная настройка"
 
 #: src/constants.ts:127
 msgid "Marvel Rivals, Delta Force, Once Human и Naraka"
-msgstr ""
+msgstr "Marvel Rivals, Delta Force, Once Human и Naraka"
 
 #: src/views/parental.ts:1571
 msgid ""
@@ -15235,7 +15266,7 @@ msgstr "Мессенджеры и Соцсети"
 
 #: src/constants.ts:97
 msgid "Meta (Instagram / Facebook / Threads)"
-msgstr ""
+msgstr "Meta (Instagram / Facebook / Threads)"
 
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:3116
 msgid "Meta / Instagram"
@@ -15264,7 +15295,7 @@ msgstr "МиБ"
 
 #: src/constants.ts:67
 msgid "Microsoft & GitHub Copilot"
-msgstr ""
+msgstr "Microsoft и GitHub Copilot"
 
 #: src/tachyon/connectionWizard.ts:850
 msgid "Microsoft & Xbox Live (Windows / Xbox CDN)"
@@ -15272,7 +15303,7 @@ msgstr "Microsoft и Xbox Live (загрузки Windows / Xbox)"
 
 #: src/constants.ts:145
 msgid "Microsoft и Xbox"
-msgstr ""
+msgstr "Microsoft и Xbox"
 
 #: src/views/outbounds.ts:9977
 msgid "Middle"
@@ -15280,7 +15311,7 @@ msgstr "Средний"
 
 #: src/constants.ts:71
 msgid "Midjourney, Flux и Civitai (AI-графика)"
-msgstr ""
+msgstr "Midjourney, Flux и Civitai (AI-графика)"
 
 #: src/tachyon/connectionWizard.ts:4290
 msgid "Mieru Server Address"
@@ -15308,7 +15339,7 @@ msgstr "Мин. длительность сегмента (сек)"
 
 #: src/constants.ts:129
 msgid "Minecraft и моддинг (Mojang / CurseForge / Modrinth)"
-msgstr ""
+msgstr "Minecraft и моддинг (Mojang / CurseForge / Modrinth)"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:651
 msgid "Minimal"
@@ -15328,7 +15359,7 @@ msgstr "Минимальная рекомендуемая стратегия"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:505
 msgid "Minimal Strip"
-msgstr ""
+msgstr "Минималистичная плашка"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:653
 msgid "Minimal Zen"
@@ -15732,6 +15763,9 @@ msgid ""
 "apiws). Leave Server empty for official Telegram WS gateways or set a custom "
 "WS relay."
 msgstr ""
+"Нативный мост MTProto поверх TLS WebSocket (wss://kws{dc}.web.telegram.org/"
+"apiws). Оставьте поле «Сервер» пустым для прямых шлюзов Telegram или укажите "
+"свой WS-релей."
 
 #: src/views/balancers.ts:870
 msgid ""
@@ -15794,7 +15828,7 @@ msgstr "Вложенные условия"
 
 #: src/constants.ts:84
 msgid "Netflix"
-msgstr ""
+msgstr "Netflix"
 
 #: src/views/conditions.ts:2905 src/views/section.ts:18942
 msgid "Netherlands (nl)"
@@ -15909,7 +15943,7 @@ msgstr "Начало ночной темы"
 
 #: src/constants.ts:118
 msgid "Nintendo Switch / Switch 2 (eShop / Switch Online / NPLN)"
-msgstr ""
+msgstr "Nintendo Switch / Switch 2 (eShop / Switch Online / NPLN)"
 
 #: src/tachyon/tabs/dashboard/initController.ts:2780
 #: src/tachyon/tabs/dashboard/initController.ts:2784
@@ -15973,7 +16007,7 @@ msgstr "Без ожидания (0-RTT)"
 
 #: src/views/outbounds.ts:6691
 msgid "No account metadata synced yet. Click \"Sync Now\"."
-msgstr ""
+msgstr "Метаданные ещё не загружены. Нажмите «Синхронизировать сейчас»."
 
 #: src/tachyon/tabs/diagnostic/partials/renderAiDoctorModal.ts:457
 msgid "No active DHCP clients found on local network."
@@ -16167,7 +16201,7 @@ msgstr "Нет событий по выбранным фильтрам"
 #: src/views/settings.ts:11040
 msgid ""
 "No exceptions configured — all STUN packets are blocked by WebRTC protection."
-msgstr ""
+msgstr "Исключения не настроены — все STUN-пакеты блокируются защитой WebRTC."
 
 #: src/views/server.ts:3872 src/views/server.ts:4410
 msgid "No expiry"
@@ -16490,7 +16524,7 @@ msgstr ""
 
 #: src/constants.ts:22
 msgid "Non-China Foreign Domains / Geolocation !CN (Proxy)"
-msgstr ""
+msgstr "Зарубежные домены вне Китая / Geolocation !CN (Proxy)"
 
 #: src/views/outbounds.ts:2458
 msgid ""
@@ -16811,7 +16845,7 @@ msgstr "Версия ОС (x-ver-os)"
 
 #: src/constants.ts:186
 msgid "OVHcloud (подсети ДЦ)"
-msgstr ""
+msgstr "OVHcloud (подсети ДЦ)"
 
 #: src/tachyon/connectionWizard.ts:4500
 msgid "Obfs Host Domain"
@@ -16989,7 +17023,7 @@ msgstr "Только из указанных стран."
 
 #: src/views/outbounds.ts:12797
 msgid "Only import subscription servers matching the selected protocols."
-msgstr ""
+msgstr "Импортировать из подписки только серверы указанных протоколов."
 
 #: src/views/outbounds.ts:12775
 msgid ""
@@ -17081,7 +17115,7 @@ msgstr "Откройте настройки приоритета и введит
 
 #: src/constants.ts:60
 msgid "OpenAI (ChatGPT / Sora)"
-msgstr ""
+msgstr "OpenAI (ChatGPT / Sora)"
 
 #: src/tachyon/connectionWizard.ts:5411
 msgid "OpenConnect Gateway Protocol"
@@ -17089,7 +17123,7 @@ msgstr "Тип шлюза OpenConnect"
 
 #: src/constants.ts:64
 msgid "OpenRouter, Poe, Groq и Mistral"
-msgstr ""
+msgstr "OpenRouter, Poe, Groq и Mistral"
 
 #: src/tachyon/connectionWizard.ts:5595
 msgid "OpenVPN Configuration Profile (.ovpn)"
@@ -17522,6 +17556,8 @@ msgstr "Необязательно, если включён WAN DNS"
 msgid ""
 "Optional: RSA public key PEM block used to encrypt gateway API envelopes."
 msgstr ""
+"Необязательно: PEM-блок -----BEGIN PUBLIC KEY----- для шифрования запросов к "
+"шлюзу."
 
 #: src/views/outbounds.ts:13621
 msgid ""
@@ -17557,7 +17593,7 @@ msgstr "Опционально: переопределить метод обхо
 
 #: src/views/outbounds.ts:6448
 msgid "Optional: overrides api_endpoint embedded in the vpn:// key."
-msgstr ""
+msgstr "Необязательно: переопределяет api_endpoint из ключа vpn://."
 
 #: src/views/section.ts:12229
 msgid "Optional: preferred FPTN server address"
@@ -17607,6 +17643,9 @@ msgid ""
 "used automatically. Expand only to override the gateway API endpoint or RSA "
 "public key PEM."
 msgstr ""
+"Необязательно: официальный шлюз Amnezia Premium и резервные S3-релеи "
+"подключаются автоматически. Раскройте, чтобы указать собственный URL шлюза "
+"или RSA PEM ключ."
 
 #: src/views/outbounds.ts:5370
 msgid ""
@@ -17816,7 +17855,7 @@ msgstr "PSK"
 
 #: src/constants.ts:131
 msgid "PUBG, THE FINALS, DayZ, VRChat, PoE и Warframe"
-msgstr ""
+msgstr "PUBG, THE FINALS, DayZ, VRChat, PoE и Warframe"
 
 #: src/tachyon/tabs/diagnostic/partials/renderLeakCheckModal.ts:502
 msgid "PUBLIC DNS"
@@ -17824,7 +17863,7 @@ msgstr "ПУБЛИЧНЫЙ DNS"
 
 #: src/constants.ts:157
 msgid "PaaS и облачные БД (Vercel, Supabase, Fly.io, Render, Netlify, Heroku)"
-msgstr ""
+msgstr "PaaS и облачные БД (Vercel, Supabase, Fly.io, Render, Netlify, Heroku)"
 
 #: src/tachyon/helpers/formatServiceStatusMessage.ts:57
 msgid "Package is installed, but binary missing"
@@ -18149,6 +18188,8 @@ msgid ""
 "Paste your Amnezia Premium subscription key (vpn://...). Gateway parameters "
 "and server locations will be synced automatically."
 msgstr ""
+"Вставьте ключ подписки Amnezia Premium (формат vpn://...). Ключ шифрования и "
+"локации будут загружены автоматически."
 
 #: src/views/outbounds.ts:5884
 msgid ""
@@ -18201,7 +18242,7 @@ msgstr "Путь не должен содержать .."
 
 #: src/constants.ts:89
 msgid "Patreon, Medium, Substack, DeviantArt и Pixiv"
-msgstr ""
+msgstr "Patreon, Medium, Substack, DeviantArt и Pixiv"
 
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:262
 msgid "Pattern Builder"
@@ -18231,7 +18272,7 @@ msgstr "Приостановить обновление"
 
 #: src/constants.ts:192
 msgid "PayPal, Wise, Revolut и Stripe (Финтех)"
-msgstr ""
+msgstr "PayPal, Wise, Revolut и Stripe (Финтех)"
 
 #: src/views/server.ts:8516
 msgid "Payload (I3)"
@@ -18277,7 +18318,7 @@ msgstr "Ожидает запуска"
 
 #: src/views/outbounds.ts:1886
 msgid "Pending sync"
-msgstr ""
+msgstr "Ожидает синхронизации"
 
 #: src/tachyon/tabs/diagnostic/partials/renderServiceCheckModal.ts:103
 msgid "Pending..."
@@ -18313,7 +18354,7 @@ msgstr "Период"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:485
 msgid "Period counters with top blocked domain highlight"
-msgstr ""
+msgstr "Счётчики за период и самый частый заблокированный домен"
 
 #: src/tachyon/switchHistory.ts:232
 msgid "Periodic probe"
@@ -18337,7 +18378,7 @@ msgstr ""
 
 #: src/constants.ts:66
 msgid "Perplexity AI и AI-поиск"
-msgstr ""
+msgstr "Perplexity AI и AI-поиск"
 
 #: src/views/settings.ts:5855
 msgid "Persist RDRC Routing Cache (store_rdrc)"
@@ -18425,7 +18466,7 @@ msgstr "Розовый"
 
 #: src/views/outbounds.ts:11622
 msgid "Pinned DC IPs (Optional)"
-msgstr ""
+msgstr "Привязка IP по DC (опционально)"
 
 #: src/helpers/formatOutboundType.ts:442 src/helpers/formatOutboundType.ts:446
 msgid "Pinning"
@@ -18433,7 +18474,7 @@ msgstr "Привязка сертификата"
 
 #: src/constants.ts:93
 msgid "Pinterest"
-msgstr ""
+msgstr "Pinterest"
 
 #: src/tachyon/studioDeck.ts:5056
 msgid "Pipeline"
@@ -18467,7 +18508,7 @@ msgstr "Платформы, Разработка и CDN"
 
 #: src/constants.ts:117
 msgid "PlayStation Network (PSN / PS5 / PS4 / Portal + AS33353)"
-msgstr ""
+msgstr "PlayStation Network (PSN / PS5 / PS4 / Portal + AS33353)"
 
 #: src/views/settings.ts:8362
 msgid "Player URL (Lampa / TorrServe / Kodi):"
@@ -18500,7 +18541,7 @@ msgstr "Укажите хотя бы один домен или URL"
 
 #: src/views/outbounds.ts:6016
 msgid "Please enter the Amnezia Premium key (vpn://...)"
-msgstr ""
+msgstr "Укажите ключ подписки Amnezia Premium (vpn://...)"
 
 #: src/views/outbounds.ts:10279
 msgid "Please fix invalid MASQUE node fields before importing."
@@ -18516,7 +18557,7 @@ msgstr "Вставьте токен доступа FPTN (fptn://)"
 
 #: src/views/outbounds.ts:6095
 msgid "Please paste a vpn:// key first."
-msgstr ""
+msgstr "Сначала вставьте ключ vpn://."
 
 #: src/tachyon/connectionWizard.ts:7731
 msgid "Please paste a vpn:// link or upload a .conf file"
@@ -19109,11 +19150,11 @@ msgstr "Локальные и приватные IP (geoip-private Direct)"
 
 #: src/constants.ts:24
 msgid "Private / LAN Domains (Direct)"
-msgstr ""
+msgstr "Локальные и приватные домены (Direct)"
 
 #: src/constants.ts:25
 msgid "Private / LAN IPs (Direct)"
-msgstr ""
+msgstr "Локальные и приватные IP-адреса (Direct)"
 
 #: src/views/outbounds.ts:10871 src/views/section.ts:13905
 msgid "Private Key"
@@ -19482,7 +19523,7 @@ msgstr "Push-уведомления (Apple APNs, Google FCM, Xiaomi, Huawei)"
 
 #: src/constants.ts:53
 msgid "Push-уведомления (Direct)"
-msgstr ""
+msgstr "Push-уведомления (Direct)"
 
 #: src/views/server.ts:4284
 msgid "QR"
@@ -19661,7 +19702,7 @@ msgstr "Квота исчерпана"
 
 #: src/constants.ts:69
 msgid "Qwen (Alibaba Cloud)"
-msgstr ""
+msgstr "Qwen (Alibaba Cloud)"
 
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:1778
 msgid "RAG Knowledge Base + Live Route Probe Context"
@@ -19867,7 +19908,7 @@ msgstr "Замерить"
 
 #: src/constants.ts:46
 msgid "Re:filter"
-msgstr ""
+msgstr "Re:filter"
 
 #: src/views/outbounds.ts:3636
 msgid "Reachable servers: %d / %d for %s"
@@ -20063,7 +20104,7 @@ msgstr "Красный"
 
 #: src/constants.ts:101
 msgid "Reddit"
-msgstr ""
+msgstr "Reddit"
 
 #: src/views/settings.ts:8019
 msgid ""
@@ -20117,7 +20158,7 @@ msgstr "Обновить отчёт"
 
 #: src/views/settings.ts:10946
 msgid "Refresh Tailscale DERP list"
-msgstr ""
+msgstr "Обновить список Tailscale DERP"
 
 #: src/views/section.ts:4303
 msgid "Refresh preview"
@@ -20129,7 +20170,7 @@ msgstr "Обновить статистику"
 
 #: src/views/settings.ts:10915
 msgid "Refreshing Tailscale DERP map…"
-msgstr ""
+msgstr "Обновление списка Tailscale DERP…"
 
 #: src/views/outbounds.ts:2096 src/views/outbounds.ts:2098
 msgid "Regex"
@@ -20850,7 +20891,7 @@ msgstr "Riot Games (Valorant / LoL — низкий пинг без VPN)"
 
 #: src/constants.ts:114
 msgid "Riot Games (Valorant / LoL)"
-msgstr ""
+msgstr "Riot Games (Valorant / LoL)"
 
 #: src/views/section.ts:15425
 msgid "Roaming / Handover"
@@ -20867,7 +20908,7 @@ msgstr "Roblox / Supercell / EA"
 
 #: src/constants.ts:130
 msgid "Rockstar Games и 2K (GTA Online / RDR2 / FiveM)"
-msgstr ""
+msgstr "Rockstar Games и 2K (GTA Online / RDR2 / FiveM)"
 
 #: src/tachyon/configHistoryModal.ts:680
 #: src/tachyon/tabs/updates/cardDefinitions.ts:139
@@ -20916,11 +20957,11 @@ msgstr "Розовый"
 
 #: src/views/outbounds.ts:6678
 msgid "Rotate Device"
-msgstr ""
+msgstr "Сменить устройство"
 
 #: src/views/outbounds.ts:6617
 msgid "Rotating..."
-msgstr ""
+msgstr "Обновление..."
 
 #: src/tachyon/studioDeck.ts:1671
 #: src/tachyon/tabs/dashboard/initController.ts:2897 src/views/balancers.ts:885
@@ -21382,7 +21423,7 @@ msgstr "RuTracker (зеркала и трекеры)"
 
 #: src/constants.ts:87
 msgid "RuTracker, Lampa, KinoPub и Flibusta"
-msgstr ""
+msgstr "RuTracker, Lampa, KinoPub и Flibusta"
 
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:3046
 #: src/tachyon/tabs/monitoring/dnsBlockStatsPanel.ts:280
@@ -21516,7 +21557,7 @@ msgstr "Запустите проверку скорости DNS."
 
 #: src/constants.ts:74
 msgid "RunPod, Vast.ai, Replicate и Fal.ai (Облачные GPU)"
-msgstr ""
+msgstr "RunPod, Vast.ai, Replicate и Fal.ai (Облачные GPU)"
 
 #: src/tachyon/connectionWizard.ts:888
 msgid "Runet & CIS TLDs (.ru, .рф, .su, .by, .kz)"
@@ -21735,11 +21776,11 @@ msgstr "STUN (P2P-звонки)"
 
 #: src/views/settings.ts:10687
 msgid "STUN Exceptions (WebRTC)"
-msgstr ""
+msgstr "Исключения STUN (WebRTC)"
 
 #: src/views/settings.ts:11000
 msgid "STUN exceptions saved and applied."
-msgstr ""
+msgstr "Исключения STUN сохранены и применены."
 
 #: src/tachyon/studioDeck.ts:6229
 msgid "SUBSCRIPTION"
@@ -21853,7 +21894,7 @@ msgstr "Ошибка сохранения:"
 
 #: src/views/settings.ts:11018
 msgid "Save exceptions"
-msgstr ""
+msgstr "Сохранить исключения"
 
 #: src/tachyon/panelAuthCard.ts:614
 msgid "Save login settings"
@@ -21874,6 +21915,7 @@ msgstr "Сохраните источник и нажмите «Сканиров
 #: src/views/outbounds.ts:6695
 msgid "Save this source first to sync with the Amnezia Premium Gateway."
 msgstr ""
+"Сохраните источник, чтобы выполнить синхронизацию с Amnezia Premium Gateway."
 
 #: src/views/settings.ts:11260
 msgid "Save to USB/Disk"
@@ -22398,7 +22440,7 @@ msgstr "Выберите хотя бы одну секцию для объеди
 
 #: src/views/outbounds.ts:6329
 msgid "Select at most 3 countries per sync."
-msgstr ""
+msgstr "Можно выбрать не более 3 стран за одну синхронизацию."
 
 #: src/views/parental.ts:1694
 msgid "Select days when guest access is permitted. Leave empty for all days."
@@ -23509,7 +23551,7 @@ msgstr "Выйти из панели"
 
 #: src/constants.ts:99
 msgid "Signal, Viber, TeamSpeak и Matrix"
-msgstr ""
+msgstr "Signal, Viber, TeamSpeak и Matrix"
 
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:2182
 msgid "Silent drop / timeout"
@@ -23644,7 +23686,7 @@ msgstr ""
 
 #: src/views/outbounds.ts:12824
 msgid "Skip subscription servers matching any of the selected protocols."
-msgstr ""
+msgstr "Пропускать при импорте из подписки серверы указанных протоколов."
 
 #: src/views/outbounds.ts:12787
 msgid "Skip subscription servers whose name matches any of these keywords."
@@ -23666,7 +23708,7 @@ msgstr "Пропущено: автооткрытие в firewall отключе�
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:507
 msgid "Slim single-row strip with primary counter and period toggle"
-msgstr ""
+msgstr "Узкая однострочная карточка с главным счётчиком и периодом"
 
 #: src/views/settings.ts:12012
 msgid "Smart Detect mode"
@@ -23678,7 +23720,7 @@ msgstr "Помощник YouTube для Smart TV"
 
 #: src/constants.ts:169
 msgid "Smart TV: Samsung Tizen и LG webOS (Smart Hub и магазины ТВ)"
-msgstr ""
+msgstr "Smart TV: Samsung Tizen и LG webOS (Smart Hub и магазины ТВ)"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:274
 msgid "Smooth dual-channel downlink/uplink area curves"
@@ -23734,11 +23776,11 @@ msgstr "Прокси-протокол Snell с поддержкой обфуск
 
 #: src/views/settings.ts:5726
 msgid "Sniffer Excluded Domains (sniff.domains_excluded)"
-msgstr ""
+msgstr "Исключённые домены для сниффера (sniff.domains_excluded)"
 
 #: src/views/settings.ts:5710
 msgid "Sniffer Excluded IPs (sniff.ips_excluded)"
-msgstr ""
+msgstr "Исключённые IP для сниффера (sniff.ips_excluded)"
 
 #: src/tachyon/tabs/dashboard/initController.ts:7537
 #: src/tachyon/tabs/dashboard/initController.ts:7722
@@ -23783,7 +23825,7 @@ msgstr "Сортировать серверы в этой секции по на
 
 #: src/constants.ts:82
 msgid "SoundCloud, Deezer, Tidal и Genius"
-msgstr ""
+msgstr "SoundCloud, Deezer, Tidal и Genius"
 
 #: src/helpers/priorityTiersEditor.ts:448 src/tachyon/commandPalette.ts:392
 #: src/tachyon/configHistoryModal.ts:654 src/tachyon/switchHistory.ts:211
@@ -23937,7 +23979,7 @@ msgstr "Не удалось получить статус теста скоро�
 
 #: src/constants.ts:190
 msgid "Speedtest и проверка IP (Ookla, Fast.com, 2ip, Whoer)"
-msgstr ""
+msgstr "Speedtest и проверка IP (Ookla, Fast.com, 2ip, Whoer)"
 
 #: src/views/outbounds.ts:12248 src/views/section.ts:14720
 msgid "Split Delay (ms)"
@@ -23991,7 +24033,7 @@ msgstr "Спонсорские вставки"
 
 #: src/constants.ts:81
 msgid "Spotify"
-msgstr ""
+msgstr "Spotify"
 
 #: src/tachyon/tabs/diagnostic/partials/renderAvailableActions.ts:210
 msgid "Stability & Fleet Report"
@@ -24333,7 +24375,7 @@ msgstr "Незаметный туннель поверх стандартног�
 
 #: src/constants.ts:107
 msgid "Steam"
-msgstr ""
+msgstr "Steam"
 
 #: src/tachyon/connectionWizard.ts:803
 msgid "Steam (Valve store & fast CDN downloads)"
@@ -24349,7 +24391,7 @@ msgstr "Steam CDN (только серверы скачивания игр в о
 
 #: src/constants.ts:55
 msgid "Steam CDN и загрузка игр (Direct)"
-msgstr ""
+msgstr "Steam CDN и загрузка игр (Direct)"
 
 #: src/tachyon/connectionWizard.ts:2771
 msgid "Step-by-Step Outbound Connection (Client / DPI)"
@@ -24747,7 +24789,7 @@ msgstr "Воскресенье"
 
 #: src/constants.ts:141
 msgid "Supercell (Brawl Stars / Clash)"
-msgstr ""
+msgstr "Supercell (Brawl Stars / Clash)"
 
 #: src/tachyon/tabs/dashboard/partials/renderSections.ts:1010
 msgid "Support"
@@ -24879,15 +24921,15 @@ msgstr "Режим переключения"
 
 #: src/views/outbounds.ts:4053
 msgid "Sync"
-msgstr ""
+msgstr "Синхр."
 
 #: src/views/outbounds.ts:3948
 msgid "Sync Amnezia Premium locations and account status"
-msgstr ""
+msgstr "Синхронизировать локации и статус Amnezia Premium"
 
 #: src/views/outbounds.ts:6605
 msgid "Sync Now"
-msgstr ""
+msgstr "Синхронизировать сейчас"
 
 #: src/tachyon/studioDeck.ts:4542
 msgid "Sync Profile"
@@ -24907,7 +24949,7 @@ msgstr "Синхронизировать защиту от Flow Offloading"
 
 #: src/views/outbounds.ts:3958 src/views/outbounds.ts:6547
 msgid "Syncing..."
-msgstr ""
+msgstr "Синхр..."
 
 #: src/views/conditions.ts:1316 src/views/section.ts:9396
 msgid "Syntax errors"
@@ -25693,11 +25735,11 @@ msgstr "URL контроллера (Control URL)"
 
 #: src/views/settings.ts:10743
 msgid "Tailscale DERP cache: empty (DERP rules stay closed until refreshed)"
-msgstr ""
+msgstr "Кеш Tailscale DERP: не загружен (правила DERP закрыты до обновления)"
 
 #: src/views/settings.ts:10928
 msgid "Tailscale DERP map refreshed."
-msgstr ""
+msgstr "Список Tailscale DERP обновлён."
 
 #: src/tachyon/connectionWizard.ts:5730
 msgid "Tailscale Hostname"
@@ -26302,12 +26344,17 @@ msgid ""
 "embedded WireGuard keys. Switch connection type to \"Amnezia Premium\" or "
 "export a .conf file."
 msgstr ""
+"Этот ключ vpn:// — ключ Amnezia Cloud API / Amnezia Premium без встроенных "
+"ключей WireGuard. Переключите тип подключения на «Amnezia Premium» или "
+"экспортируйте файл .conf."
 
 #: src/validators/validateVpnUrl.ts:609
 msgid ""
 "This vpn:// link is a static AmneziaWG config; use the Amnezia / AmneziaWG "
 "Multi-Config source type instead."
 msgstr ""
+"Эта ссылка vpn:// — статический конфиг AmneziaWG; используйте вместо неё тип "
+"источника Amnezia / AmneziaWG Multi-Config."
 
 #: src/views/settings.ts:1342
 msgid ""
@@ -26374,7 +26421,7 @@ msgstr "Ступени"
 
 #: src/constants.ts:90
 msgid "TikTok"
-msgstr ""
+msgstr "TikTok"
 
 #: src/tachyon/tabs/dashboard/initController.ts:5449
 #: src/tachyon/tabs/dashboard/initController.ts:5759
@@ -26509,7 +26556,7 @@ msgstr "Сверху"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:490
 msgid "Top Domains"
-msgstr ""
+msgstr "Топ доменов"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:413
 msgid "Top Domains + Client Chips"
@@ -26553,7 +26600,7 @@ msgstr "Адрес SOCKS5-сервера Tor (пусто — 127.0.0.1)"
 
 #: src/constants.ts:205
 msgid "Tor и анонимайзеры"
-msgstr ""
+msgstr "Tor и анонимайзеры"
 
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:2566
 msgid "Total"
@@ -26958,7 +27005,7 @@ msgstr "Twitch (Трансляции + HLS CDN)"
 
 #: src/constants.ts:79
 msgid "Twitch (без рекламы и 1080p+)"
-msgstr ""
+msgstr "Twitch (без рекламы и 1080p+)"
 
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:254
 msgid "Two-column section matrix focused on active node and latency"
@@ -27200,7 +27247,7 @@ msgstr "UUID / Пароль"
 
 #: src/constants.ts:110
 msgid "Ubisoft Connect (Uplay / R6 Siege)"
-msgstr ""
+msgstr "Ubisoft Connect (Uplay / R6 Siege)"
 
 #: src/views/conditions.ts:2916 src/views/section.ts:18953
 msgid "Ukraine (ua)"
@@ -27944,7 +27991,7 @@ msgstr "Режим авторизации VK"
 
 #: src/views/outbounds.ts:11350 src/views/section.ts:15577
 msgid "VK Call Hashes / Peer Hashes"
-msgstr ""
+msgstr "Хеши вызовов VK / Peer Hashes"
 
 #: src/tachyon/connectionWizard.ts:5207
 msgid "VK Client IDs (comma-separated)"
@@ -27978,6 +28025,8 @@ msgid ""
 "VK call links (https://vk.com/call/join/...) or call hashes for VK TURN "
 "relay (whitelist mode)."
 msgstr ""
+"Ссылки на вызовы VK (https://vk.com/call/join/...) или хеши вызовов для VK "
+"TURN relay (режим белого списка)."
 
 #: src/views/outbounds.ts:11452 src/views/section.ts:15682
 msgid ""
@@ -28013,7 +28062,7 @@ msgstr "Профиль VPN-клиента, который эмулирует с�
 
 #: src/constants.ts:123
 msgid "VR-гарнитуры (Meta Quest, Pico VR, HTC Vive, Pimax)"
-msgstr ""
+msgstr "VR-гарнитуры (Meta Quest, Pico VR, HTC Vive, Pimax)"
 
 #: src/validators/validateDns.ts:81 src/validators/validateDns.ts:85
 #: src/validators/validateDomain.ts:141 src/validators/validateDomain.ts:161
@@ -28085,7 +28134,7 @@ msgstr ""
 
 #: src/constants.ts:108
 msgid "Valve Matchmaking (CS2, Dota 2, Deadlock и SDR)"
-msgstr ""
+msgstr "Valve Matchmaking (CS2, Dota 2, Deadlock и SDR)"
 
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:2297
 msgid "Vector icon profile or website domain:"
@@ -28434,11 +28483,11 @@ msgstr "Ожидание перезапуска служб роутера..."
 
 #: src/constants.ts:111
 msgid "War Thunder и Gaijin (Enlisted / Crossout)"
-msgstr ""
+msgstr "War Thunder и Gaijin (Enlisted / Crossout)"
 
 #: src/constants.ts:125
 msgid "Wargaming (World of Tanks / Warships EU)"
-msgstr ""
+msgstr "Wargaming (World of Tanks / Warships EU)"
 
 #: src/tachyon/themes/themeControls.ts:390
 msgid "Warning"
@@ -28480,6 +28529,8 @@ msgid ""
 "Warning: at the router level a STUN exception applies to all applications on "
 "the selected device (by IP/CIDR/MAC), not just a single program."
 msgstr ""
+"Внимание: на уровне роутера исключение STUN действует на все приложения "
+"выбранного устройства (по IP/CIDR/MAC), а не только на одну программу."
 
 #: src/views/section.ts:4509
 msgid "Warning: current filter excludes all servers!"
@@ -28522,7 +28573,7 @@ msgstr "Волновой график (Area SVG)"
 
 #: src/constants.ts:88
 msgid "Wayback Machine, Sci-Hub, LibGen и Z-Library"
-msgstr ""
+msgstr "Wayback Machine, Sci-Hub, LibGen и Z-Library"
 
 #: src/views/settings.ts:8547
 msgid "Web / API Password"
@@ -28542,15 +28593,15 @@ msgstr "Защита от утечек WebRTC"
 
 #: src/views/outbounds.ts:11586
 msgid "WebSocket Fallback"
-msgstr ""
+msgstr "Поведение при сбое WebSocket"
 
 #: src/views/outbounds.ts:11603
 msgid "WebSocket Only (No Direct TCP)"
-msgstr ""
+msgstr "Только WebSocket (без прямого TCP)"
 
 #: src/views/outbounds.ts:11611
 msgid "WebSocket Path (Optional)"
-msgstr ""
+msgstr "Путь WebSocket (опционально)"
 
 #: src/views/section.ts:11424
 msgid "Website Icon Domain (favicon.ico)"
@@ -28598,7 +28649,7 @@ msgstr "Что нового?"
 
 #: src/constants.ts:98
 msgid "WhatsApp (отдельно от Meta)"
-msgstr ""
+msgstr "WhatsApp (отдельно от Meta)"
 
 #: src/tachyon/panelAuthCard.ts:400
 msgid ""
@@ -28835,7 +28886,7 @@ msgstr ""
 
 #: src/constants.ts:100
 msgid "X (Twitter)"
-msgstr ""
+msgstr "X (Twitter)"
 
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:3118
 msgid "X / Twitter"
@@ -28855,7 +28906,7 @@ msgstr "XMUX"
 
 #: src/constants.ts:116
 msgid "Xbox Live, Game Pass, вход Microsoft и Bethesda"
-msgstr ""
+msgstr "Xbox Live, Game Pass, вход Microsoft и Bethesda"
 
 #: src/views/settings.ts:7949
 msgid "YACD Secret Key"
@@ -28905,7 +28956,7 @@ msgstr ""
 
 #: src/constants.ts:76
 msgid "YouTube"
-msgstr ""
+msgstr "YouTube"
 
 #: src/tachyon/connectionWizard.ts:452
 msgid "YouTube & Google Video"
@@ -28921,7 +28972,7 @@ msgstr "YouTube (community-youtube.trs)"
 
 #: src/constants.ts:77
 msgid "YouTube (только превью и аватарки без видео)"
-msgstr ""
+msgstr "YouTube (только превью и аватарки без видео)"
 
 #: src/tachyon/connectionWizard.ts:1611
 msgid "YouTube + Discord"
@@ -28963,102 +29014,134 @@ msgstr ""
 
 #: src/constants.ts:102
 msgid "Zoom, Google Meet, MS Teams, Webex и Slack"
-msgstr ""
+msgstr "Zoom, Google Meet, MS Teams, Webex и Slack"
 
 #: src/constants.ts:245
 msgid ""
 "[Route: Block] Comprehensive ad and tracker blocking list (MetaCubeX "
 "category-ads-all.srs)"
 msgstr ""
+"[Маршрут: Блокировка] Полный список блокировки рекламы и трекеров (MetaCubeX "
+"category-ads-all.srs)"
 
 #: src/constants.ts:253
 msgid ""
 "[Route: Block] Iranian and global advertising domains (Iran-sing-box-rules "
 "geosite-ads.srs)"
 msgstr ""
+"[Маршрут: Блокировка] Иранские и глобальные рекламные домены (Iran-sing-box-"
+"rules geosite-ads.srs)"
 
 #: src/constants.ts:255
 msgid ""
 "[Route: Block] Malware distribution domains (Iran-sing-box-rules geosite-"
 "malware.srs)"
 msgstr ""
+"[Маршрут: Блокировка] Домены распространения вредоносного ПО (Iran-sing-box-"
+"rules geosite-malware.srs)"
 
 #: src/constants.ts:257
 msgid ""
 "[Route: Block] Phishing and scam domains (Iran-sing-box-rules geosite-"
 "phishing.srs)"
 msgstr ""
+"[Маршрут: Блокировка] Фишинговые и мошеннические домены (Iran-sing-box-rules "
+"geosite-phishing.srs)"
 
 #: src/constants.ts:239
 msgid ""
 "[Route: Direct] Apple China CDN and App Store download domains (MetaCubeX "
 "apple-cn.srs)"
 msgstr ""
+"[Маршрут: Напрямую] Apple China CDN и домены загрузки App Store (MetaCubeX "
+"apple-cn.srs)"
 
 #: src/constants.ts:229
 msgid ""
 "[Route: Direct] China Mainland IP ranges from MetaCubeX geoip-cn.srs for "
 "bypassing local traffic without proxy"
 msgstr ""
+"[Маршрут: Напрямую] диапазоны IP материкового Китая из MetaCubeX geoip-cn."
+"srs для обхода локального трафика без прокси"
 
 #: src/constants.ts:227
 msgid ""
 "[Route: Direct] China Mainland domains from MetaCubeX geosite-cn.srs "
 "(Alibaba, Tencent, Baidu, Bilibili, WeChat, banks, domestic portals)"
 msgstr ""
+"[Маршрут: Напрямую] домены материкового Китая из MetaCubeX geosite-cn.srs "
+"(Alibaba, Tencent, Baidu, Bilibili, WeChat, банки, локальные порталы)"
 
 #: src/constants.ts:243
 msgid ""
 "[Route: Direct] Domestic Chinese gaming platforms and CDN servers (MetaCubeX "
 "category-games@cn.srs)"
 msgstr ""
+"[Маршрут: Напрямую] китайские игровые платформы и CDN-серверы (MetaCubeX "
+"category-games@cn.srs)"
 
 #: src/constants.ts:241
 msgid ""
 "[Route: Direct] Google services accessible directly in China Mainland "
 "(MetaCubeX google-cn.srs)"
 msgstr ""
+"[Маршрут: Напрямую] сервисы Google, доступные напрямую в материковом Китае "
+"(MetaCubeX google-cn.srs)"
 
 #: src/constants.ts:251
 msgid ""
 "[Route: Direct] Iranian banking, payment (Shaparak), e-commerce, and "
 "domestic categories (geosite-category-ir.srs)"
 msgstr ""
+"[Маршрут: Напрямую] иранские банки, платежи (Shaparak), интернет-магазины и "
+"локальные категории (geosite-category-ir.srs)"
 
 #: src/constants.ts:249
 msgid ""
 "[Route: Direct] Iranian domestic IP ranges from Iran-sing-box-rules geoip-ir."
 "srs"
 msgstr ""
+"[Маршрут: Напрямую] иранские диапазоны IP из Iran-sing-box-rules geoip-ir.srs"
 
 #: src/constants.ts:247
 msgid ""
 "[Route: Direct] Iranian domestic domains (.ir, local services, government "
 "portals) from Iran-sing-box-rules geosite-ir.srs"
 msgstr ""
+"[Маршрут: Напрямую] иранские локальные домены (.ir, локальные сервисы, "
+"госпорталы) из Iran-sing-box-rules geosite-ir.srs"
 
 #: src/constants.ts:237
 msgid ""
 "[Route: Direct] Private and LAN IP CIDR ranges (MetaCubeX geoip-private.srs)"
 msgstr ""
+"[Маршрут: Напрямую] приватные и локальные диапазоны IP (CIDR) (MetaCubeX "
+"geoip-private.srs)"
 
 #: src/constants.ts:235
 msgid ""
 "[Route: Direct] Private and local network domain suffixes (MetaCubeX geosite-"
 "private.srs)"
 msgstr ""
+"[Маршрут: Напрямую] приватные и локальные доменные суффиксы (MetaCubeX "
+"geosite-private.srs)"
 
 #: src/constants.ts:233
 msgid ""
 "[Route: Proxy / VPN] Classic GFW blocked domains from MetaCubeX gfw.srs "
 "(Google, YouTube, X, Telegram, Wikipedia, etc.)"
 msgstr ""
+"[Маршрут: Прокси / VPN] классические домены, заблокированные GFW, из "
+"MetaCubeX gfw.srs (Google, YouTube, X, Telegram, Wikipedia и др.)"
 
 #: src/constants.ts:231
 msgid ""
 "[Route: Proxy / VPN] Non-China foreign domains from MetaCubeX geolocation-!"
 "cn.srs (ideal for split/blacklist proxy routing in China)"
 msgstr ""
+"[Маршрут: Прокси / VPN] зарубежные домены вне Китая из MetaCubeX "
+"geolocation-!cn.srs (идеально для раздельной/чёрной маршрутизации через "
+"прокси в Китае)"
 
 #: src/constants.ts:559
 msgid ""
@@ -29068,6 +29151,11 @@ msgid ""
 "2, скомпрометированные узлы Emerging Threats (ET Block & Compromised), "
 "похищенные подсети Spamhaus DROP / eDROP и активные сканеры SANS DShield."
 msgstr ""
+"[Маршрут: Блокировать (Block)] Базовый исходящий IP-фильтр сетевых угроз без "
+"ложных срабатываний (аналог профилей threat, etcompromised, spamhaus, "
+"firehol_level2 и dshield в banIP): атакующие и ботнет-адреса FireHOL Level "
+"2, скомпрометированные узлы Emerging Threats (ET Block & Compromised), "
+"похищенные подсети Spamhaus DROP / eDROP и активные сканеры SANS DShield."
 
 #: src/constants.ts:553
 msgid ""
@@ -29077,6 +29165,11 @@ msgid ""
 "мобильных SDK внутри приложений (AppsFlyer, Adjust, Branch.io, Kochava, "
 "Singular, AppLovin, Unity Ads, IronSource, Vungle, Mintegral)"
 msgstr ""
+"[Маршрут: Блокировать (Block)] Блокировка встроенной системной телеметрии "
+"смартфонов Apple iOS/macOS, Huawei EMUI/HarmonyOS, Realme/OPPO ColorOS, Vivo "
+"OriginOS, Amazon FireOS, а также самых навязчивых рекламных и трекинговых "
+"мобильных SDK внутри приложений (AppsFlyer, Adjust, Branch.io, Kochava, "
+"Singular, AppLovin, Unity Ads, IronSource, Vungle, Mintegral)"
 
 #: src/constants.ts:557
 msgid ""
@@ -29085,6 +29178,10 @@ msgid ""
 "com, tracking.miui.com, mistat.xiaomi.com), а также рекламные баннеры и ACR-"
 "слежку на телевизорах Samsung Smart TV (Tizen) и LG webOS"
 msgstr ""
+"[Маршрут: Блокировать (Block)] Вырезает встроенную системную рекламу и "
+"телеметрию в прошивках Xiaomi / Poco / Redmi (MIUI и HyperOS: api.ad.xiaomi."
+"com, tracking.miui.com, mistat.xiaomi.com), а также рекламные баннеры и ACR-"
+"слежку на телевизорах Samsung Smart TV (Tizen) и LG webOS"
 
 #: src/constants.ts:547
 msgid ""
@@ -29095,6 +29192,12 @@ msgid ""
 "Mintegral, Chartboost, Pangle, InMobi, AdColony, Tapjoy, Bigo Ads, "
 "BidMachine, Яндекс Реклама / Mobile Ads SDK и VK MyTarget)"
 msgstr ""
+"[Маршрут: Блокировать (Block)] Вырезает полноэкранную видеорекламу между "
+"уровнями в мобильных играх и баннеры внутри бесплатных приложений на Android "
+"(StevenBlack Hosts + AdGuard Mobile Ads + все главные рекламные SDK: Google "
+"AdMob, Unity Ads, AppLovin MAX, IronSource LevelPlay, Vungle/Liftoff, "
+"Mintegral, Chartboost, Pangle, InMobi, AdColony, Tapjoy, Bigo Ads, "
+"BidMachine, Яндекс Реклама / Mobile Ads SDK и VK MyTarget)"
 
 #: src/constants.ts:539
 msgid ""
@@ -29103,6 +29206,10 @@ msgid ""
 "вроде statsigapi.net и sentry.io — при использовании ChatGPT/Claude в секции "
 "ниже BLOCK добавьте их в исключения BLOCK при необходимости"
 msgstr ""
+"[Маршрут: Блокировать (Block)] Комплексная фильтрация рекламных сетей, "
+"аналитики, трекеров и фишинга Hagezi Multi PRO. Может блокировать трекеры "
+"вроде statsigapi.net и sentry.io — при использовании ChatGPT/Claude в секции "
+"ниже BLOCK добавьте их в исключения BLOCK при необходимости"
 
 #: src/constants.ts:541
 msgid ""
@@ -29112,6 +29219,11 @@ msgid ""
 "блокировать statsigapi.net и sentry.io — при проблемах с ChatGPT/Claude "
 "добавьте их в исключения BLOCK"
 msgstr ""
+"[Маршрут: Блокировать (Block)] Максимально строгая фильтрация рекламы, "
+"трекеров, телеметрии, фишинга и вредоносных доменов (Hagezi Multi ULTIMATE). "
+"Повышенное потребление памяти — рекомендуется ≥256 МБ RAM на роутере. Может "
+"блокировать statsigapi.net и sentry.io — при проблемах с ChatGPT/Claude "
+"добавьте их в исключения BLOCK"
 
 #: src/constants.ts:543
 msgid ""
@@ -29119,6 +29231,9 @@ msgid ""
 "и счётчиков аналитики (Hagezi Multi Light) с минимальным потреблением памяти "
 "для слабых роутеров"
 msgstr ""
+"[Маршрут: Блокировать (Block)] Облегчённый список фильтрации рекламных сетей "
+"и счётчиков аналитики (Hagezi Multi Light) с минимальным потреблением памяти "
+"для слабых роутеров"
 
 #: src/constants.ts:549
 msgid ""
@@ -29128,6 +29243,11 @@ msgid ""
 "Azino777, Stake, 1win, DragonMoney, Up-X и др.), агрессивно всплывающих на "
 "пиратских киносайтах"
 msgstr ""
+"[Маршрут: Блокировать (Block)] Полная база онлайн-казино, нелегальных "
+"букмекеров, крипто-рулеток, слотов и их тысяч зеркал (Hagezi Gambling Medium "
+"+ СНГ-казино: 1xBet, Melbet, Mostbet, Pin-Up, Vulkan, Vavada, Joycasino, "
+"Azino777, Stake, 1win, DragonMoney, Up-X и др.), агрессивно всплывающих на "
+"пиратских киносайтах"
 
 #: src/constants.ts:545
 msgid ""
@@ -29137,6 +29257,11 @@ msgid ""
 "использовании ChatGPT/Claude в секции ниже BLOCK добавьте их в исключения "
 "BLOCK при необходимости"
 msgstr ""
+"[Маршрут: Блокировать (Block)] Популярный список фильтрации рекламы и "
+"трекеров OISD Big со сбалансированной фильтрацией и минимумом ложных "
+"срабатываний. Может блокировать statsigapi.net и api.statsigcdn.com — при "
+"использовании ChatGPT/Claude в секции ниже BLOCK добавьте их в исключения "
+"BLOCK при необходимости"
 
 #: src/constants.ts:561
 msgid ""
@@ -29147,6 +29272,12 @@ msgid ""
 "FireHOL Webclient. Блокирует прямое подключение по IP даже при обращениях "
 "мимо системного DNS."
 msgstr ""
+"[Маршрут: Блокировать (Block)] Расширенный исходящий список опасных IP-"
+"адресов и подсетей (аналог профилей hagezi и webclient в banIP): серверы "
+"распространения вредоносного ПО, крипто-дрейнеров, троянов, командные узлы "
+"C2 и вредоносные веб-узлы по данным HaGeZi Threat Intelligence IP Feed и "
+"FireHOL Webclient. Блокирует прямое подключение по IP даже при обращениях "
+"мимо системного DNS."
 
 #: src/constants.ts:563
 msgid ""
@@ -29154,12 +29285,17 @@ msgid ""
 "вредоносной активностью по данным десятков независимых сенсоров и ханипотов: "
 "IPsum (Level 3+), CINS Army (Sentinel IPS), FireHOL Abusers 1d и GreenSnow."
 msgstr ""
+"[Маршрут: Блокировать (Block)] Сводный список IP-адресов с подтверждённой "
+"вредоносной активностью по данным десятков независимых сенсоров и ханипотов: "
+"IPsum (Level 3+), CINS Army (Sentinel IPS), FireHOL Abusers 1d и GreenSnow."
 
 #: src/constants.ts:555
 msgid ""
 "[Маршрут: Блокировать (Block)] Серверы слежки, телеметрии, отчётов об "
 "ошибках и рекламы Windows 10/11"
 msgstr ""
+"[Маршрут: Блокировать (Block)] Серверы слежки, телеметрии, отчётов об "
+"ошибках и рекламы Windows 10/11"
 
 #: src/constants.ts:551
 msgid ""
@@ -29170,6 +29306,12 @@ msgid ""
 "полный AdBlock, чтобы не ломать реферальные ссылки и кэшбэк-сервисы, но "
 "хочет защитить домашнюю сеть от скама и вирусов"
 msgstr ""
+"[Маршрут: Блокировать (Block)] Специализированный список блокировки "
+"фишинговых копий Steam / Telegram / Госуслуг / банков, телефонных "
+"мошенников, крипто-дрейнеров, ботнетов и вредоносных доменов (Hagezi Threat "
+"Intelligence Feeds Mini + Fake/Scam). Идеален для тех, кто не хочет включать "
+"полный AdBlock, чтобы не ломать реферальные ссылки и кэшбэк-сервисы, но "
+"хочет защитить домашнюю сеть от скама и вирусов"
 
 #: src/constants.ts:329
 msgid ""
@@ -29177,6 +29319,9 @@ msgid ""
 "YouTube, YouTube Music, Studio и кэш-серверы видеопотоков (youtube.com, "
 "youtu.be, googlevideo.com, ytimg.com, ggpht.com)"
 msgstr ""
+"[Маршрут: В Desync (фрагментация пакетов) или Прокси / VPN] Видеосервис "
+"YouTube, YouTube Music, Studio и кэш-серверы видеопотоков (youtube.com, "
+"youtu.be, googlevideo.com, ytimg.com, ggpht.com)"
 
 #: src/constants.ts:535
 msgid ""
@@ -29184,6 +29329,9 @@ msgid ""
 "индексаторы и анонсеры: RuTracker, Rutor, NNM-Club, Kinozal, Rustorka, "
 "LostFilm, The Pirate Bay, 1337x, Nyaa"
 msgstr ""
+"[Маршрут: В Desync (фрагментация пакетов) или Прокси] Торрент-трекеры, "
+"индексаторы и анонсеры: RuTracker, Rutor, NNM-Club, Kinozal, Rustorka, "
+"LostFilm, The Pirate Bay, 1337x, Nyaa"
 
 #: src/constants.ts:461
 msgid ""
@@ -29191,6 +29339,9 @@ msgid ""
 "Репозитории, GitHub Actions, Packages, Pages, Raw и Gist (github.com, "
 "githubusercontent.com, githubassets.com, ghcr.io)"
 msgstr ""
+"[Маршрут: В Прокси / VPN (для Copilot и при сбоях на маршруте) или Direct] "
+"Репозитории, GitHub Actions, Packages, Pages, Raw и Gist (github.com, "
+"githubusercontent.com, githubassets.com, ghcr.io)"
 
 #: src/constants.ts:455
 msgid ""
@@ -29198,6 +29349,9 @@ msgid ""
 "Windows Update, Office 365, OneDrive, Xbox Live, Teams, Visual Studio и "
 "Azure (microsoft.com, live.com, office.com, xbox.com)"
 msgstr ""
+"[Маршрут: В Прокси / VPN (для Copilot, Xbox и ISO Windows) или Direct] "
+"Windows Update, Office 365, OneDrive, Xbox Live, Teams, Visual Studio и "
+"Azure (microsoft.com, live.com, office.com, xbox.com)"
 
 #: src/constants.ts:459
 msgid ""
@@ -29205,6 +29359,9 @@ msgid ""
 "Direct] Магазин приложений Android и серверы скачивания APK (play.google."
 "com, gvt1.com, gvt2.com)"
 msgstr ""
+"[Маршрут: В Прокси / VPN (для платных приложений и смены региона) или "
+"Direct] Магазин приложений Android и серверы скачивания APK (play.google."
+"com, gvt1.com, gvt2.com)"
 
 #: src/constants.ts:393
 msgid ""
@@ -29212,6 +29369,9 @@ msgid ""
 "Fortnite, Rocket League, Unreal Engine и античит EasyAntiCheat (epicgames."
 "com, unrealengine.com, fortnite.com, easy.ac)"
 msgstr ""
+"[Маршрут: В Прокси / VPN (для раздач/покупок) или Direct] Epic Games Store, "
+"Fortnite, Rocket League, Unreal Engine и античит EasyAntiCheat (epicgames."
+"com, unrealengine.com, fortnite.com, easy.ac)"
 
 #: src/constants.ts:518
 msgid ""
@@ -29220,6 +29380,10 @@ msgid ""
 "Speedtest (speedtest.net, ookla.com), Fast.com, Cloudflare Speed, 2ip.ru / "
 "2ip.io, Whoer.net, BrowserLeaks, IPLeak, IPinfo, Check-Host и Ping.pe"
 msgstr ""
+"[Маршрут: В Прокси / VPN (для теста скорости туннеля) или Direct] Сервисы "
+"замера скорости интернета, проверки внешнего IP-адреса и DNS-утечек: "
+"Speedtest (speedtest.net, ookla.com), Fast.com, Cloudflare Speed, 2ip.ru / "
+"2ip.io, Whoer.net, BrowserLeaks, IPLeak, IPinfo, Check-Host и Ping.pe"
 
 #: src/constants.ts:520
 msgid ""
@@ -29229,6 +29393,11 @@ msgid ""
 "Jupiter, Polymarket, TradingView, CoinMarketCap, CoinGecko, DeFiLlama, "
 "MetaMask, Phantom, Tonkeeper"
 msgstr ""
+"[Маршрут: В Прокси / VPN (на статичный зарубежный IP) или Direct] Ведущие "
+"криптобиржи, DEX, графики, аналитика и кошельки: Binance, Bybit, OKX, "
+"Bitget, BingX, KuCoin, Gate.io, HTX, MEXC, Kraken, Coinbase, Uniswap, "
+"Jupiter, Polymarket, TradingView, CoinMarketCap, CoinGecko, DeFiLlama, "
+"MetaMask, Phantom, Tonkeeper"
 
 #: src/constants.ts:497
 msgid ""
@@ -29239,6 +29408,12 @@ msgid ""
 "Google (8.8.8.8, dns.google), Quad9 (9.9.9.9, dns.quad9.net), AdGuard DNS, "
 "NextDNS, OpenDNS, Control D и Mullvad DNS"
 msgstr ""
+"[Маршрут: В Прокси / VPN (при ограничениях DoH) или Блокировать (Block — "
+"чтобы запретить устройствам направлять DNS-запросы мимо роутера)] Полная "
+"база публичных серверов DNS-over-HTTPS (DoH) и DNS-over-TLS (DoT), включая "
+"домены и IP-адреса резолверов Cloudflare (1.1.1.1, cloudflare-dns.com), "
+"Google (8.8.8.8, dns.google), Quad9 (9.9.9.9, dns.quad9.net), AdGuard DNS, "
+"NextDNS, OpenDNS, Control D и Mullvad DNS"
 
 #: src/constants.ts:441
 msgid ""
@@ -29251,6 +29426,14 @@ msgid ""
 "(playfabapi.com — Helldivers 2, Sea of Thieves, Minecraft) и Epic Online "
 "Services (epicgames.dev)"
 msgstr ""
+"[Маршрут: В Прокси / VPN (с UDP) или Desync] Сетевая инфраструктура сотен "
+"мультиплеерных игр и внутриигрового голосового чата: войс-движок Vivox "
+"(vivox.com, unity3d.com — чинит голосовой чат в Valorant, PUBG, LoL, "
+"Fortnite, Overwatch 2, Rainbow Six), облако кооп-игр Photon Engine "
+"(photonengine.com, exitgames.com + UDP-подсети — чинит Phasmophobia, R.E.P."
+"O., Content Warning, Lethal Company, VRChat, Among Us), Azure PlayFab "
+"(playfabapi.com — Helldivers 2, Sea of Thieves, Minecraft) и Epic Online "
+"Services (epicgames.dev)"
 
 #: src/constants.ts:401
 msgid ""
@@ -29262,6 +29445,13 @@ msgid ""
 "net, fastdl/content.callofduty.com, cod-live-updates.activision.com, "
 "blzstatic.com) и игровые серверы Warzone"
 msgstr ""
+"[Маршрут: В Прокси / VPN (устраняет ошибки HUENEME-NEGEV / TRAVIS-RILEA и "
+"вечный цикл «Обновление завершено. Требуется перезапуск»)] Полный список "
+"доменов и 805 IP-подсетей матчей Call of Duty для Steam, Battle.net, Xbox "
+"Game Pass и PlayStation: шлюзы матчмейкинга и лобби Demonware (demonware.net "
+"+ AS60229), CDN микропатчей и шейдеров Beenox (d2cyf1jgpkmugk.cloudfront."
+"net, fastdl/content.callofduty.com, cod-live-updates.activision.com, "
+"blzstatic.com) и игровые серверы Warzone"
 
 #: src/constants.ts:499
 msgid ""
@@ -29269,6 +29459,9 @@ msgid ""
 "CDN (десинхронизация пакетов для TLS ECH и сайтов за Cloudflare на "
 "транзитных узлах)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] IPv4/IPv6-подсети и домены Cloudflare "
+"CDN (десинхронизация пакетов для TLS ECH и сайтов за Cloudflare на "
+"транзитных узлах)"
 
 #: src/constants.ts:352
 msgid ""
@@ -29279,6 +29472,12 @@ msgid ""
 "(libgen.is), Sci-Hub, Project Gutenberg, ResearchGate, Academia.edu и AO3 "
 "(archiveofourown.org)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Архив интернета (archive.org / Wayback "
+"Machine — ограничен в РФ), архивы веб-страниц (archive.is, archive.ph, "
+"ghostarchive.org), крупнейшие библиотеки книг, фанфиков и научных статей: "
+"Anna's Archive, Z-Library (z-lib.gs, singlelogin.re), Library Genesis "
+"(libgen.is), Sci-Hub, Project Gutenberg, ResearchGate, Academia.edu и AO3 "
+"(archiveofourown.org)"
 
 #: src/constants.ts:348
 msgid ""
@@ -29288,6 +29487,11 @@ msgid ""
 "Jellyfin и Infuse пропадают постеры!), TheTVDB, IMDb, Trakt.tv, Fanart.tv, "
 "OpenSubtitles, Last.fm, MusicBrainz и Discogs"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Базы метаданных, обложек, актёров и "
+"описаний фильмов и музыки: The Movie Database (themoviedb.org, image.tmdb."
+"org, api.themoviedb.org — ограничены в РФ, из-за чего в Lampa, Plex, Kodi, "
+"Jellyfin и Infuse пропадают постеры!), TheTVDB, IMDb, Trakt.tv, Fanart.tv, "
+"OpenSubtitles, Last.fm, MusicBrainz и Discogs"
 
 #: src/constants.ts:362
 msgid ""
@@ -29295,6 +29499,9 @@ msgid ""
 "(pinterest.com, pin.it, i.pinimg.com — лечит незагрузку фото на транзитных "
 "узлах)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Визуальная соцсеть и серверы картинок "
+"(pinterest.com, pin.it, i.pinimg.com — лечит незагрузку фото на транзитных "
+"узлах)"
 
 #: src/constants.ts:377
 msgid ""
@@ -29302,12 +29509,17 @@ msgid ""
 "Reddit: reddit.com, redd.it, v.redd.it, i.redd.it, redditmedia.com и "
 "redditstatic.com (устраняет зависание видео и картинок)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Все домены и медиа-CDN платформы "
+"Reddit: reddit.com, redd.it, v.redd.it, i.redd.it, redditmedia.com и "
+"redditstatic.com (устраняет зависание видео и картинок)"
 
 #: src/constants.ts:267
 msgid ""
 "[Маршрут: В Прокси / VPN или Desync] Домены и сайты из официальной сводной "
 "выгрузки ограниченных в РФ ресурсов"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Домены и сайты из официальной сводной "
+"выгрузки ограниченных в РФ ресурсов"
 
 #: src/constants.ts:483
 msgid ""
@@ -29318,24 +29530,36 @@ msgid ""
 "Pixeldrain (pixeldrain.com), GoFile (gofile.io), Catbox (catbox.moe), "
 "MediaFire, Box.com, pCloud, Sync.com и TeraBox"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Зарубежные облачные диски и популярные "
+"файлообменники, где публикуют прошивки, моды и рабочие архивы (многие "
+"ограничены на маршруте или закрыли доступ из РФ): MEGA (mega.nz, mega.co.nz, "
+"mega.io), Dropbox (dropbox.com), WeTransfer (wetransfer.com, we.tl), "
+"Pixeldrain (pixeldrain.com), GoFile (gofile.io), Catbox (catbox.moe), "
+"MediaFire, Box.com, pCloud, Sync.com и TeraBox"
 
 #: src/constants.ts:445
 msgid ""
 "[Маршрут: В Прокси / VPN или Desync] Игровая платформа, лаунчер, Roblox "
 "Studio и игровые IP-подсети (roblox.com, rbxcdn.com, robloxlabs.com)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Игровая платформа, лаунчер, Roblox "
+"Studio и игровые IP-подсети (roblox.com, rbxcdn.com, robloxlabs.com)"
 
 #: src/constants.ts:451
 msgid ""
 "[Маршрут: В Прокси / VPN или Desync] Киберспортивная платформа CS2, античит "
 "и матчмейкинг (faceit.com, faceit-cdn.net)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Киберспортивная платформа CS2, античит "
+"и матчмейкинг (faceit.com, faceit-cdn.net)"
 
 #: src/constants.ts:537
 msgid ""
 "[Маршрут: В Прокси / VPN или Desync] Крупнейшие сайты и видео-CDN 18+: "
 "Pornhub, XVideos, xHamster, OnlyFans, Fansly, Chaturbate"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Крупнейшие сайты и видео-CDN 18+: "
+"Pornhub, XVideos, xHamster, OnlyFans, Fansly, Chaturbate"
 
 #: src/constants.ts:439
 msgid ""
@@ -29345,6 +29569,11 @@ msgid ""
 "настольных и ролевых игр D&D Beyond (dndbeyond.com, wizards.com), Roll20 "
 "(roll20.net), Foundry VTT, BoardGameArena и Tabletopia"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Крупнейший шахматный портал Chess.com "
+"(ограничен в РФ: chess.com, chesscomfiles.com), Lichess (lichess.org), "
+"географическая игра GeoGuessr (geoguessr.com), виртуальные столы для "
+"настольных и ролевых игр D&D Beyond (dndbeyond.com, wizards.com), Roll20 "
+"(roll20.net), Foundry VTT, BoardGameArena и Tabletopia"
 
 #: src/constants.ts:364
 msgid ""
@@ -29352,6 +29581,9 @@ msgid ""
 "вложений и голосовые шлюзы (discord.com, discord.gg, discordapp.net, discord."
 "media + подсети)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Мессенджер, текстовые чаты, CDN "
+"вложений и голосовые шлюзы (discord.com, discord.gg, discordapp.net, discord."
+"media + подсети)"
 
 #: src/constants.ts:350
 msgid ""
@@ -29360,12 +29592,18 @@ msgid ""
 "плагины Lampa (Filmix, Cub, BWA, Zetflix), а также книжные и научные "
 "библиотеки (Flibusta, Coollib, Z-Library, Anna's Archive, LibGen, Sci-Hub)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Народный набор для дома и Android TV: "
+"зеркала RuTracker, Rutor, NNM-Club, Kinozal, LostFilm, KinoPub, балансеры и "
+"плагины Lampa (Filmix, Cub, BWA, Zetflix), а также книжные и научные "
+"библиотеки (Flibusta, Coollib, Z-Library, Anna's Archive, LibGen, Sci-Hub)"
 
 #: src/constants.ts:273
 msgid ""
 "[Маршрут: В Прокси / VPN или Desync] Народный список доменов и сервисов, "
 "ограниченных на маршруте или замедляемых на транзитных узлах в России"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Народный список доменов и сервисов, "
+"ограниченных на маршруте или замедляемых на транзитных узлах в России"
 
 #: src/constants.ts:533
 msgid ""
@@ -29373,6 +29611,9 @@ msgid ""
 "информационные агентства и медиа с ограничениями доступа (Meduza, BBC, DW, "
 "Euronews, Радио Свобода)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Независимые российские и мировые "
+"информационные агентства и медиа с ограничениями доступа (Meduza, BBC, DW, "
+"Euronews, Радио Свобода)"
 
 #: src/constants.ts:358
 msgid ""
@@ -29380,6 +29621,9 @@ msgid ""
 "балансеры (Voidboost) и актуальные зеркала (rezka.ag, hdrezka.ag, voidboost."
 "cc)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Онлайн-кинотеатр HDRezka, видео-"
+"балансеры (Voidboost) и актуальные зеркала (rezka.ag, hdrezka.ag, voidboost."
+"cc)"
 
 #: src/constants.ts:269
 msgid ""
@@ -29387,6 +29631,9 @@ msgid ""
 "доменов с ограничениями в РФ (сообщество + сводная выгрузка без недоступных "
 "узлов)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Очищенный и дедуплицированный реестр "
+"доменов с ограничениями в РФ (сообщество + сводная выгрузка без недоступных "
+"узлов)"
 
 #: src/constants.ts:271
 msgid ""
@@ -29394,18 +29641,25 @@ msgid ""
 "реестра ограничений РФ (1.3M+ доменов; на роутерах ≤ 512 МБ ОЗУ "
 "автоматически используется оптимизированный ru_blocked для защиты от OOM)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Полная выгрузка доменов и зеркал из "
+"реестра ограничений РФ (1.3M+ доменов; на роутерах ≤ 512 МБ ОЗУ "
+"автоматически используется оптимизированный ru_blocked для защиты от OOM)"
 
 #: src/constants.ts:360
 msgid ""
 "[Маршрут: В Прокси / VPN или Desync] Популярные аниме-порталы и плееры: "
 "Shikimori, AnimeGO, Jut.su, Kodik, Anilibria, Crunchyroll, MyAnimeList"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Популярные аниме-порталы и плееры: "
+"Shikimori, AnimeGO, Jut.su, Kodik, Anilibria, Crunchyroll, MyAnimeList"
 
 #: src/constants.ts:259
 msgid ""
 "[Маршрут: В Прокси / VPN или Desync] Сводный реестр ресурсов с ограничениями "
 "доступа в РФ (соцсети, СМИ, зарубежные платформы и геоблок)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Сводный реестр ресурсов с ограничениями "
+"доступа в РФ (соцсети, СМИ, зарубежные платформы и геоблок)"
 
 #: src/constants.ts:263
 msgid ""
@@ -29416,12 +29670,20 @@ msgid ""
 "также закрытые по геоблоку в РБ LinkedIn, ChatGPT, Claude, Airbnb, Upwork, "
 "Coursera)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Сводный список интернет-ресурсов, "
+"новостных порталов и зарубежных платформ с ограничениями доступа на "
+"территории Республики Беларусь (Zerkalo / TUT.BY, Наша Ніва, Хартия'97, "
+"Белсат, Радыё Свабода, Euroradio, Dev.by, CityDog, Реформация, Трибуна, а "
+"также закрытые по геоблоку в РБ LinkedIn, ChatGPT, Claude, Airbnb, Upwork, "
+"Coursera)"
 
 #: src/constants.ts:261
 msgid ""
 "[Маршрут: В Прокси / VPN или Desync] Сводный список ресурсов и сервисов с "
 "региональными ограничениями в Украине"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Сводный список ресурсов и сервисов с "
+"региональными ограничениями в Украине"
 
 #: src/constants.ts:431
 msgid ""
@@ -29432,18 +29694,28 @@ msgid ""
 "1896 (huntshowdown.com, crytek.com), Helldivers 2, Palworld, ARK, Valheim, "
 "Satisfactory, Deep Rock Galactic, Dune: Awakening и Sea of Thieves"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Серверы входа, инвентаря и матчмейкинга "
+"популярных мультиплеерных экшенов и выживачей, страдающих от фильтрации "
+"подсетей Amazon AWS / GameLift и Hetzner на транзитных узлах: Dead by "
+"Daylight (bhvrdbd.com), Rust (facepunch.com, playrust.com), Hunt: Showdown "
+"1896 (huntshowdown.com, crytek.com), Helldivers 2, Palworld, ARK, Valheim, "
+"Satisfactory, Deep Rock Galactic, Dune: Awakening и Sea of Thieves"
 
 #: src/constants.ts:375
 msgid ""
 "[Маршрут: В Прокси / VPN или Desync] Соцсеть X / Twitter, короткие ссылки и "
 "медиа-CDN (x.com, twitter.com, t.co, twimg.com + подсети)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Соцсеть X / Twitter, короткие ссылки и "
+"медиа-CDN (x.com, twitter.com, t.co, twimg.com + подсети)"
 
 #: src/constants.ts:333
 msgid ""
 "[Маршрут: В Прокси / VPN или Desync] Стриминговая платформа, видеопотоки и "
 "чат (twitch.tv, ttvnw.net, jtvnw.net, live-video.net)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Desync] Стриминговая платформа, видеопотоки и "
+"чат (twitch.tv, ttvnw.net, jtvnw.net, live-video.net)"
 
 #: src/constants.ts:479
 msgid ""
@@ -29454,6 +29726,12 @@ msgid ""
 "funcaptcha.com — капча в Steam, Roblox, EA, GitHub, OpenAI), GeeTest, "
 "DataDome, Auth0, Okta и Clerk"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Direct (в зависимости от сайта)] Виджеты "
+"проверки на робота и провайдеры единой авторизации (SSO / OAuth / Passkeys): "
+"Cloudflare Turnstile (challenges.cloudflare.com), hCaptcha (hcaptcha.com), "
+"Google reCAPTCHA (recaptcha.net), Arkose Labs / FunCaptcha (arkoselabs.com, "
+"funcaptcha.com — капча в Steam, Roblox, EA, GitHub, OpenAI), GeeTest, "
+"DataDome, Auth0, Okta и Clerk"
 
 #: src/constants.ts:402
 msgid ""
@@ -29461,6 +29739,9 @@ msgid ""
 "Client и Vanguard (riotgames.com, playvalorant.com, leagueoflegends.com, pvp."
 "net)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Direct] Valorant, League of Legends, TFT, Riot "
+"Client и Vanguard (riotgames.com, playvalorant.com, leagueoflegends.com, pvp."
+"net)"
 
 #: src/constants.ts:371
 msgid ""
@@ -29469,6 +29750,10 @@ msgid ""
 "маршрутизировать звонки и сообщения WhatsApp без проксирования тяжёлого "
 "видео-трафика Instagram"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Direct] Все домены WhatsApp (whatsapp.com, "
+"whatsapp.net, wa.me) отдельно от Instagram и Facebook: позволяет точечно "
+"маршрутизировать звонки и сообщения WhatsApp без проксирования тяжёлого "
+"видео-трафика Instagram"
 
 #: src/constants.ts:317
 msgid ""
@@ -29476,6 +29761,9 @@ msgid ""
 "Moonshot / ByteDance: kimi.com, kimi.ai, kimi.moonshot.cn, moonshot.cn, "
 "byteoversea.com и volcengine.com"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Direct] Домены ИИ-ассистента Kimi и платформы "
+"Moonshot / ByteDance: kimi.com, kimi.ai, kimi.moonshot.cn, moonshot.cn, "
+"byteoversea.com и volcengine.com"
 
 #: src/constants.ts:397
 msgid ""
@@ -29484,6 +29772,10 @@ msgid ""
 "Crossout (crossout.net), CRSED, Star Conflict, магазин Gaijin.Net и серверы "
 "обновлений"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Direct] Домены игр и лаунчера Gaijin "
+"Entertainment: War Thunder (warthunder.com), Enlisted (enlisted.net), "
+"Crossout (crossout.net), CRSED, Star Conflict, магазин Gaijin.Net и серверы "
+"обновлений"
 
 #: src/constants.ts:420
 msgid ""
@@ -29491,12 +29783,17 @@ msgid ""
 "популярных гача-игр: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, "
 "Honkai Impact 3rd, Wuthering Waves (Kuro Games), Arknights, Azur Lane и NIKKE"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Direct] Домены лаунчера HoYoPlay, HoYoLAB и "
+"популярных гача-игр: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, "
+"Honkai Impact 3rd, Wuthering Waves (Kuro Games), Arknights, Azur Lane и NIKKE"
 
 #: src/constants.ts:336
 msgid ""
 "[Маршрут: В Прокси / VPN или Direct] Домены стриминговой платформы Kick "
 "(kick.com, files.kick.com и CDN видеотрансляций)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Direct] Домены стриминговой платформы Kick "
+"(kick.com, files.kick.com и CDN видеотрансляций)"
 
 #: src/constants.ts:316
 msgid ""
@@ -29504,6 +29801,9 @@ msgid ""
 "qwen.ai, chat.qwen.ai, qwenlm.ai, tongyi.com, dashscope.aliyuncs.com и "
 "modelscope.cn"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Direct] Домены экосистемы ИИ Alibaba Cloud: "
+"qwen.ai, chat.qwen.ai, qwenlm.ai, tongyi.com, dashscope.aliyuncs.com и "
+"modelscope.cn"
 
 #: src/constants.ts:385
 msgid ""
@@ -29514,12 +29814,20 @@ msgid ""
 "Nintendo, GOG, Wargaming, HoYoverse, Minecraft, Rockstar, Roblox, Supercell, "
 "Escape from Tarkov, FACEIT и PUBG"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Direct] Единый сводный список всех популярных "
+"игровых лаунчеров, магазинов, античитов (BattlEye, EasyAntiCheat) и "
+"серверов: Steam, Epic Games, Ubisoft Connect, War Thunder / Gaijin, Battle."
+"net / Blizzard, EA App / Origin, Riot Games, Xbox Live, PlayStation Network, "
+"Nintendo, GOG, Wargaming, HoYoverse, Minecraft, Rockstar, Roblox, Supercell, "
+"Escape from Tarkov, FACEIT и PUBG"
 
 #: src/constants.ts:449
 msgid ""
 "[Маршрут: В Прокси / VPN или Direct] Лаунчер, сайт, API профилей и серверы "
 "Battlestate Games (escapefromtarkov.com, tarkov.com, battlestategames.com)"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Direct] Лаунчер, сайт, API профилей и серверы "
+"Battlestate Games (escapefromtarkov.com, tarkov.com, battlestategames.com)"
 
 #: src/constants.ts:491
 msgid ""
@@ -29531,6 +29839,13 @@ msgid ""
 "rokutime.com), а также медиаплееры Plex, Kodi, Dune HD, Zidoo, Ugoos, "
 "Homatics, Formuler и TiviMate"
 msgstr ""
+"[Маршрут: В Прокси / VPN или Direct] Серверы лаунчеров, прошивок и системных "
+"приложений ТВ-приставок и медиаплееров: Apple TV / tvOS (tv.apple.com, "
+"firecore.com Infuse), Android TV / Google TV / Chromecast "
+"(androidtvlauncherx-pa.googleapis.com, chromecast.com), NVIDIA Shield TV "
+"(shield.nvidia.com, ota.nvidia.com), Amazon Fire TV, Roku (roku.com, "
+"rokutime.com), а также медиаплееры Plex, Kodi, Dune HD, Zidoo, Ugoos, "
+"Homatics, Formuler и TiviMate"
 
 #: src/constants.ts:331
 msgid ""
@@ -29540,6 +29855,11 @@ msgid ""
 "googlevideo.com. Если видео через десинхронизацию (Desync) показывает, но не "
 "грузятся картинки и аватарки — направьте этот список в Прокси!"
 msgstr ""
+"[Маршрут: В Прокси / VPN — для тех, кто отправляет само видео через Desync] "
+"Серверы обложек роликов (i.ytimg.com, i9.ytimg.com), аватарок каналов (yt3."
+"ggpht.com, yt4.ggpht.com) и веб-интерфейса YouTube БЕЗ тяжёлых видеосерверов "
+"googlevideo.com. Если видео через десинхронизацию (Desync) показывает, но не "
+"грузятся картинки и аватарки — направьте этот список в Прокси!"
 
 #: src/constants.ts:415
 msgid ""
@@ -29549,18 +29869,27 @@ msgid ""
 "Vive и Viveport (vive.com, viveport.com), Pimax, DPVR, Varjo, SideQuest, "
 "Bigscreen, Virtual Desktop, ALVR и трекеры SlimeVR"
 msgstr ""
+"[Маршрут: В Прокси / VPN — требуется для активации и магазина VR] Домены VR-"
+"шлемов и сопутствующего ПО: Meta Quest 2 / 3 / 3S / Pro (oculus.com, "
+"oculuscdn.com, meta.com), Pico VR (picoxr.com, pico-interactive.com), HTC "
+"Vive и Viveport (vive.com, viveport.com), Pimax, DPVR, Varjo, SideQuest, "
+"Bigscreen, Virtual Desktop, ALVR и трекеры SlimeVR"
 
 #: src/constants.ts:404
 msgid ""
 "[Маршрут: В Прокси / VPN] EA App (ex-Origin), Apex Legends, Battlefield, EA "
 "Sports FC и The Sims (ea.com, origin.com, tnt-ea.com, apexlegends.com)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] EA App (ex-Origin), Apex Legends, Battlefield, EA "
+"Sports FC и The Sims (ea.com, origin.com, tnt-ea.com, apexlegends.com)"
 
 #: src/constants.ts:501
 msgid ""
 "[Маршрут: В Прокси / VPN] IP-подсети глобальной CDN-сети Amazon CloudFront "
 "(AWS), часто попадающие под веерную фильтрацию"
 msgstr ""
+"[Маршрут: В Прокси / VPN] IP-подсети глобальной CDN-сети Amazon CloudFront "
+"(AWS), часто попадающие под веерную фильтрацию"
 
 #: src/constants.ts:511
 msgid ""
@@ -29568,24 +29897,33 @@ msgid ""
 "Финляндия, США и Сингапур), фильтруемые на транзитных узлах целыми "
 "диапазонами"
 msgstr ""
+"[Маршрут: В Прокси / VPN] IP-подсети датацентров Hetzner (Германия, "
+"Финляндия, США и Сингапур), фильтруемые на транзитных узлах целыми "
+"диапазонами"
 
 #: src/constants.ts:512
 msgid ""
 "[Маршрут: В Прокси / VPN] IP-подсети европейских датацентров OVHcloud, на "
 "которых размещены игровые серверы и веб-проекты"
 msgstr ""
+"[Маршрут: В Прокси / VPN] IP-подсети европейских датацентров OVHcloud, на "
+"которых размещены игровые серверы и веб-проекты"
 
 #: src/constants.ts:514
 msgid ""
 "[Маршрут: В Прокси / VPN] IP-подсети облачного хостинга DigitalOcean, "
 "большая часть которых ограничена или фильтруется в РФ"
 msgstr ""
+"[Маршрут: В Прокси / VPN] IP-подсети облачного хостинга DigitalOcean, "
+"большая часть которых ограничена или фильтруется в РФ"
 
 #: src/constants.ts:369
 msgid ""
 "[Маршрут: В Прокси / VPN] Instagram, Facebook, Threads, Messenger и медиа-"
 "серверы (instagram.com, facebook.com, fbcdn.net, cdninstagram.com + подсети)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Instagram, Facebook, Threads, Messenger и медиа-"
+"серверы (instagram.com, facebook.com, fbcdn.net, cdninstagram.com + подсети)"
 
 #: src/constants.ts:413
 msgid ""
@@ -29596,6 +29934,12 @@ msgid ""
 "(switchbrew.org, hshop.erista.me, tinfoil.io, fortheusers.org) и PlayStation "
 "HEN/патчи (ps3xploit.me, nopaystation.com, orbispatches.com)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Альтернативные онлайн-серверы и сообщества "
+"энтузиастов для классических и модифицированных приставок: Pretendo Network "
+"(Wii U / 3DS), Wiimmfi и RiiConnect24 (Wii / DS), Insignia (Xbox Live), "
+"PSone / PSRewired, руководства hacks.guide, Switch/WiiU/3DS homebrew "
+"(switchbrew.org, hshop.erista.me, tinfoil.io, fortheusers.org) и PlayStation "
+"HEN/патчи (ps3xploit.me, nopaystation.com, orbispatches.com)"
 
 #: src/constants.ts:409
 msgid ""
@@ -29605,18 +29949,27 @@ msgid ""
 "аккаунты accounts.nintendo.com и серии Pokémon, Zelda, Mario, Splatoon, "
 "Metroid и Xenoblade"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Все домены консолей Nintendo Switch, Switch 2, Wii "
+"U и 3DS: магазин eShop, подписка Nintendo Switch Online, серверы "
+"мультиплеера NPLN/NEX (nintendo.net, nintendowifi.net, nintendonetwork.net), "
+"аккаунты accounts.nintendo.com и серии Pokémon, Zelda, Mario, Splatoon, "
+"Metroid и Xenoblade"
 
 #: src/constants.ts:275
 msgid ""
 "[Маршрут: В Прокси / VPN] Выверенный список реальных сетевых ограничений РФ "
 "и геоблока западных сервисов без избыточных доменов"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Выверенный список реальных сетевых ограничений РФ "
+"и геоблока западных сервисов без избыточных доменов"
 
 #: src/constants.ts:315
 msgid ""
 "[Маршрут: В Прокси / VPN] Домены DeepSeek (deepseek.com, chat.deepseek.com, "
 "api.deepseek.com), Manus (manus.im) и Dify"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Домены DeepSeek (deepseek.com, chat.deepseek.com, "
+"api.deepseek.com), Manus (manus.im) и Dify"
 
 #: src/constants.ts:428
 msgid ""
@@ -29624,18 +29977,25 @@ msgid ""
 "Online, Red Dead Online, серверов ролевых проектов FiveM / RedM (cfx.re), а "
 "также 2K Games (Civilization, NBA 2K, Borderlands, Mafia)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Домены Rockstar Games Launcher, Social Club, GTA "
+"Online, Red Dead Online, серверов ролевых проектов FiveM / RedM (cfx.re), а "
+"также 2K Games (Civilization, NBA 2K, Borderlands, Mafia)"
 
 #: src/constants.ts:507
 msgid ""
 "[Маршрут: В Прокси / VPN] Домены и BGP-подсети CDN-провайдера Fastly (fastly."
 "net, fastlylb.net, AS54113), используемого множеством зарубежных сайтов"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Домены и BGP-подсети CDN-провайдера Fastly (fastly."
+"net, fastlylb.net, AS54113), используемого множеством зарубежных сайтов"
 
 #: src/constants.ts:536
 msgid ""
 "[Маршрут: В Прокси / VPN] Домены и узлы сети Tor, каталогов мостов, I2P, "
 "Tails, Whonix и анонимайзеров"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Домены и узлы сети Tor, каталогов мостов, I2P, "
+"Tails, Whonix и анонимайзеров"
 
 #: src/constants.ts:399
 msgid ""
@@ -29643,6 +30003,9 @@ msgid ""
 "Activision Blizzard: battle.net, blizzard.com, activision.com, callofduty."
 "com, worldofwarcraft.com, playoverwatch.com, diablo4.com, playhearthstone.com"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Домены лаунчера Battle.net, магазина и серверов "
+"Activision Blizzard: battle.net, blizzard.com, activision.com, callofduty."
+"com, worldofwarcraft.com, playoverwatch.com, diablo4.com, playhearthstone.com"
 
 #: src/constants.ts:395
 msgid ""
@@ -29650,6 +30013,9 @@ msgid ""
 "авторизации, облачных сохранений, CDN обновлений и античитов (ubisoft.com, "
 "ubi.com, uplay.com, rainbowsix.com, battleye.com)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Домены лаунчера Ubisoft Connect (Uplay), серверов "
+"авторизации, облачных сохранений, CDN обновлений и античитов (ubisoft.com, "
+"ubi.com, uplay.com, rainbowsix.com, battleye.com)"
 
 #: src/constants.ts:416
 msgid ""
@@ -29657,6 +30023,9 @@ msgid ""
 "Galaxy и студий CD Projekt RED (gog.com, gogalaxy.com, gog-statics.com, "
 "cdprojektred.com, cyberpunk.net, thewitcher.com)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Домены магазина без DRM GOG.com, клиента GOG "
+"Galaxy и студий CD Projekt RED (gog.com, gogalaxy.com, gog-statics.com, "
+"cdprojektred.com, cyberpunk.net, thewitcher.com)"
 
 #: src/constants.ts:475
 msgid ""
@@ -29667,6 +30036,12 @@ msgid ""
 "Heroku (heroku.com), MongoDB Atlas (mongodb.com, mongodb.net), Redis Cloud и "
 "Railway / Neon"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Домены облачных платформ развёртывания и "
+"управляемых баз данных с региональными ограничениями доступа: Vercel (vercel."
+"com, vercel.app), Supabase (supabase.com, supabase.co), Fly.io (fly.io, fly."
+"dev), Render (render.com, onrender.com), Netlify (netlify.com, netlify.app), "
+"Heroku (heroku.com), MongoDB Atlas (mongodb.com, mongodb.net), Redis Cloud и "
+"Railway / Neon"
 
 #: src/constants.ts:418
 msgid ""
@@ -29674,6 +30049,9 @@ msgid ""
 "лаунчер Wargaming Game Center, World of Tanks, World of Warships и WoT Blitz "
 "(wargaming.net, worldoftanks.eu, worldofwarships.eu, wotblitz.com)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Европейские и глобальные серверы Wargaming.net, "
+"лаунчер Wargaming Game Center, World of Tanks, World of Warships и WoT Blitz "
+"(wargaming.net, worldoftanks.eu, worldofwarships.eu, wotblitz.com)"
 
 #: src/constants.ts:387
 msgid ""
@@ -29683,6 +30061,11 @@ msgid ""
 "Play), Nintendo Switch и Switch 2 (eShop, Switch Online, NPLN) и VR-"
 "экосистемы (Meta Quest, Pico VR, HTC Vive, Pimax)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Единый сводный список доменов всех основных "
+"игровых консолей и VR-шлемов без ПК-лаунчеров: Xbox Live и Game Pass "
+"(включая вход Microsoft), PlayStation Network (PSN / Sony Account / Remote "
+"Play), Nintendo Switch и Switch 2 (eShop, Switch Online, NPLN) и VR-"
+"экосистемы (Meta Quest, Pico VR, HTC Vive, Pimax)"
 
 #: src/constants.ts:342
 msgid ""
@@ -29693,6 +30076,12 @@ msgid ""
 "Overcast, аудиокниги Audible, Storytel, Bookmate и интернет-радио TuneIn "
 "Radio, DI.FM и Radio Garden"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Зарубежные CDN-хостинги подкастов (megaphone.fm, "
+"art19.com, simplecast.com, acast.com, omny.fm, buzzsprout.com, libsyn.com, "
+"podbean.com — именно из-за их фильтрации не скачиваются выпуски в "
+"стандартном приложении «Подкасты» на iPhone!), плееры Pocket Casts и "
+"Overcast, аудиокниги Audible, Storytel, Bookmate и интернет-радио TuneIn "
+"Radio, DI.FM и Radio Garden"
 
 #: src/constants.ts:422
 msgid ""
@@ -29703,6 +30092,12 @@ msgid ""
 "NIKKE и Strinova (netease.com, easebar.com, loadingbay.com, intlgame.com, "
 "proximabeta.com)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Игровые бэкенды, лаунчеры, античиты и CDN-серверы "
+"глобальных хитов от NetEase Games и Tencent Level Infinite: Marvel Rivals "
+"(marvelrivals.com), Delta Force (playdeltaforce.com), Once Human (oncehuman."
+"game), Arena Breakout: Infinite, Naraka: Bladepoint, FragPunk, PUBG Mobile, "
+"NIKKE и Strinova (netease.com, easebar.com, loadingbay.com, intlgame.com, "
+"proximabeta.com)"
 
 #: src/constants.ts:437
 msgid ""
@@ -29714,6 +30109,13 @@ msgid ""
 "погоды и навигации Microsoft Flight Simulator 2020/2024, X-Plane, Navigraph "
 "и VATSIM"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Лаунчеры, моды и мультиплеер глобальных стратегий "
+"и симуляторов: Paradox Interactive (Hearts of Iron IV, Stellaris, Europa "
+"Universalis IV, Crusader Kings III, Cities: Skylines — paradoxinteractive."
+"com, paradoxplaza.com), Sid Meier's Civilization (2K), Age of Empires, Total "
+"War, Euro Truck Simulator 2 (TruckersMP), а также серверы фотограмметрии, "
+"погоды и навигации Microsoft Flight Simulator 2020/2024, X-Plane, Navigraph "
+"и VATSIM"
 
 #: src/constants.ts:485
 msgid ""
@@ -29724,12 +30126,20 @@ msgid ""
 "сканер VirusTotal и обновления баз зарубежных антивирусов (Malwarebytes, "
 "Avast, AVG, ESET NOD32, Bitdefender, Norton, Avira)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Менеджеры паролей и ключей: Bitwarden (bitwarden."
+"com, bitwarden.eu), 1Password (1password.com), NordPass, Dashlane, Keeper, "
+"Enpass; защищённая экосистема Proton (Proton Mail, Proton Pass, Proton Drive "
+"— proton.me, protonmail.com, ограничена в РФ), Tuta (tuta.com); облачный "
+"сканер VirusTotal и обновления баз зарубежных антивирусов (Malwarebytes, "
+"Avast, AVG, ESET NOD32, Bitdefender, Norton, Avira)"
 
 #: src/constants.ts:368
 msgid ""
 "[Маршрут: В Прокси / VPN] Мессенджер, веб-клиенты, Telegraph и IPv4/IPv6-"
 "подсети всех датацентров DC1–DC5 (telegram.org, t.me, telesco.pe)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Мессенджер, веб-клиенты, Telegraph и IPv4/IPv6-"
+"подсети всех датацентров DC1–DC5 (telegram.org, t.me, telesco.pe)"
 
 #: src/constants.ts:373
 msgid ""
@@ -29738,6 +30148,10 @@ msgid ""
 "org), Viber (viber.com), TeamSpeak 3/5 (teamspeak.com, myteamspeak.com), "
 "Guilded, Element / Matrix, Threema, Session, SimpleX и Wire"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Мессенджеры и голосовые серверы, ограниченные в РФ "
+"или используемые как замена Discord: Signal (signal.org, whispersystems."
+"org), Viber (viber.com), TeamSpeak 3/5 (teamspeak.com, myteamspeak.com), "
+"Guilded, Element / Matrix, Threema, Session, SimpleX и Wire"
 
 #: src/constants.ts:340
 msgid ""
@@ -29746,6 +30160,10 @@ msgid ""
 "Deezer (deezer.com, dzcdn.net), Tidal (tidal.com), Qobuz, Bandcamp, Genius "
 "(genius.com), Last.fm, Mixcloud, TuneIn и Discogs"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Музыкальные сервисы и энциклопедии, ограниченные "
+"на маршруте или закрытые геоблоком: SoundCloud (soundcloud.com, sndcdn.com), "
+"Deezer (deezer.com, dzcdn.net), Tidal (tidal.com), Qobuz, Bandcamp, Genius "
+"(genius.com), Last.fm, Mixcloud, TuneIn и Discogs"
 
 #: src/constants.ts:487
 msgid ""
@@ -29757,6 +30175,13 @@ msgid ""
 "zigbee2mqtt.io); глобальные облака Tuya / Smart Life, eWeLink (Sonoff), "
 "Aqara, Roborock, Dreame и Philips Hue"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Облачные сервисы и репозитории умного дома и 3D-"
+"принтеров: облако 3D-печати Bambu Lab / MakerWorld (bambulab.com, bblmw.com, "
+"makerworld.com — отправка печати из Bambu Studio и видео с камеры через AWS "
+"часто фильтруются на транзитных узлах!), Creality Cloud, Prusa; экосистема "
+"Home Assistant и Nabu Casa (home-assistant.io, nabu.casa, esphome.io, "
+"zigbee2mqtt.io); глобальные облака Tuya / Smart Life, eWeLink (Sonoff), "
+"Aqara, Roborock, Dreame и Philips Hue"
 
 #: src/constants.ts:528
 msgid ""
@@ -29767,6 +30192,12 @@ msgid ""
 "также алгоритмические и Data Science платформы LeetCode (leetcode.com), "
 "Kaggle (kaggle.com), HackerRank, Codewars и freeCodeCamp"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Образовательные платформы, языковые сервисы и "
+"тренажёры для программистов: Coursera (coursera.org), Udemy (udemy.com), "
+"edX, Udacity, Khan Academy, карточки для запоминания слов Quizlet (quizlet."
+"com — ограничен в РФ!), Duolingo (duolingo.com), Babbel, Busuu, AnkiWeb, а "
+"также алгоритмические и Data Science платформы LeetCode (leetcode.com), "
+"Kaggle (kaggle.com), HackerRank, Codewars и freeCodeCamp"
 
 #: src/constants.ts:424
 msgid ""
@@ -29777,12 +30208,20 @@ msgid ""
 "Capcom ID — capcom.com), SEGA и Atlus (Sonic, Like a Dragon, Persona — sega."
 "com), Square Enix и Konami (eFootball, Yu-Gi-Oh!, Metal Gear)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Онлайн-сервисы и серверы коопа/матчмейкинга "
+"японских игровых издателей: FromSoftware и Bandai Namco (Elden Ring, Elden "
+"Ring Nightreign, Dark Souls, Armored Core VI — fromsoftware-game.jp, "
+"bandainamcoent.com), Capcom (Monster Hunter Wilds / World, Resident Evil, "
+"Capcom ID — capcom.com), SEGA и Atlus (Sonic, Like a Dragon, Persona — sega."
+"com), Square Enix и Konami (eFootball, Yu-Gi-Oh!, Metal Gear)"
 
 #: src/constants.ts:503
 msgid ""
 "[Маршрут: В Прокси / VPN] Официальные IPv4/IPv6-подсети облачной платформы "
 "Google Cloud Platform (cloud.json + AS396982)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Официальные IPv4/IPv6-подсети облачной платформы "
+"Google Cloud Platform (cloud.json + AS396982)"
 
 #: src/constants.ts:502
 msgid ""
@@ -29790,6 +30229,9 @@ msgid ""
 "инфраструктуры Amazon Web Services (EC2, S3 и др.) за вычетом диапазонов "
 "CloudFront"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Официальные публичные IPv4/IPv6-подсети облачной "
+"инфраструктуры Amazon Web Services (EC2, S3 и др.) за вычетом диапазонов "
+"CloudFront"
 
 #: src/constants.ts:426
 msgid ""
@@ -29798,6 +30240,10 @@ msgid ""
 "также платформы модов и лаунчеров: CurseForge, Modrinth, NexusMods, "
 "PrismLauncher, Lunar/Badlion, Fabric, Forge, PaperMC"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Официальные серверы авторизации и скинов "
+"Minecraft / Mojang (minecraft.net, mojang.com, minecraftservices.com), а "
+"также платформы модов и лаунчеров: CurseForge, Modrinth, NexusMods, "
+"PrismLauncher, Lunar/Badlion, Fabric, Forge, PaperMC"
 
 #: src/constants.ts:477
 msgid ""
@@ -29809,6 +30255,13 @@ msgid ""
 "Proxmox VE (proxmox.com), Red Hat (redhat.com), Fedora, Debian, Alpine, Kali "
 "и NixOS"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Пакетные репозитории, магазины приложений Linux и "
+"серверные дистрибутивы, которые ограничивают доступ с российских IP (Red "
+"Hat, Fedora, Canonical Launchpad) или замедляются из-за фильтрации CDN "
+"(Flathub): Flathub / Flatpak (flathub.org), Snapcraft (snapcraft.io), "
+"Ubuntu / Launchpad PPA (launchpad.net), Arch Linux & AUR (archlinux.org), "
+"Proxmox VE (proxmox.com), Red Hat (redhat.com), Fedora, Debian, Alpine, Kali "
+"и NixOS"
 
 #: src/constants.ts:443
 msgid ""
@@ -29819,6 +30272,12 @@ msgid ""
 "GameBanana, SteamDB, Tracker.gg, OP.GG, U.GG, Mobalytics, Dotabuff, "
 "OpenDota, Stratz, Leetify, Maxroll, Wowhead, Poe.ninja и HLTV.org"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Платформы моддинга, игровых оверлеев, трейнеров и "
+"киберспортивной статистики, часто недоступные из РФ из-за фильтрации "
+"Cloudflare и геоблока: Thunderstore Mod Manager / r2modman (thunderstore.io, "
+"gcdn.thunderstore.io), Overwolf (overwolf.com), Wand (ex-WeMod), ModDB, "
+"GameBanana, SteamDB, Tracker.gg, OP.GG, U.GG, Mobalytics, Dotabuff, "
+"OpenDota, Stratz, Leetify, Maxroll, Wowhead, Poe.ninja и HLTV.org"
 
 #: src/constants.ts:354
 msgid ""
@@ -29827,6 +30286,10 @@ msgid ""
 "(medium.com), Substack, DeviantArt, ArtStation, Pixiv (pixiv.net, pximg."
 "net), Gumroad, Ko-fi, AO3, Ficbook, Goodreads и Letterboxd"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Платформы поддержки авторов, блогов и цифрового "
+"арта с ограничениями в РФ или геоблоком: Patreon (patreon.com), Medium "
+"(medium.com), Substack, DeviantArt, ArtStation, Pixiv (pixiv.net, pximg."
+"net), Gumroad, Ko-fi, AO3, Ficbook, Goodreads и Letterboxd"
 
 #: src/constants.ts:325
 msgid ""
@@ -29836,6 +30299,11 @@ msgid ""
 "(fal.ai, fal.run), Together AI, Fireworks AI, Modal, Lambda Labs, Baseten, "
 "DeepInfra и Chutes AI"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Платформы почасовой аренды GPU (A100/H100/RTX "
+"4090) под Stable Diffusion / Flux / LLM и бессерверного API-инференса: "
+"RunPod (runpod.io), Vast.ai (vast.ai), Replicate (replicate.com), Fal.ai "
+"(fal.ai, fal.run), Together AI, Fireworks AI, Modal, Lambda Labs, Baseten, "
+"DeepInfra и Chutes AI"
 
 #: src/constants.ts:429
 msgid ""
@@ -29844,6 +30312,10 @@ msgid ""
 "Path of Exile, Warframe, Guild Wars 2, Albion Online, Rust, Squad, Mortal "
 "Kombat, osu! и BattlEye / EasyAntiCheat"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Популярные сетевые игры и античит-системы: PUBG / "
+"Krafton, THE FINALS и ARC Raiders, DayZ и Arma, VRChat, Dead by Daylight, "
+"Path of Exile, Warframe, Guild Wars 2, Albion Online, Rust, Squad, Mortal "
+"Kombat, osu! и BattlEye / EasyAntiCheat"
 
 #: src/constants.ts:411
 msgid ""
@@ -29854,6 +30326,12 @@ msgid ""
 "(RetroArch, EmuDeck, RPCS3, Ryujinx, Dolphin, PCSX2, Cemu, PPSSPP, "
 "RetroAchievements)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Портативные консоли и эмуляция: образы и "
+"репозитории Steam Deck / SteamOS (steamos.cloud, flathub.org, decky.xyz, "
+"protondb.com), ASUS ROG Ally, Lenovo Legion Go, Ayaneo, GPD, Anbernic, "
+"Retroid, AYN, ОС Bazzite / Batocera / ROCKNIX / muOS / OnionOS и эмуляторы "
+"(RetroArch, EmuDeck, RPCS3, Ryujinx, Dolphin, PCSX2, Cemu, PPSSPP, "
+"RetroAchievements)"
 
 #: src/constants.ts:383
 msgid ""
@@ -29861,6 +30339,9 @@ msgid ""
 "licdn.com, lnkd.in, slideshare.net), ограниченная в РФ, а также "
 "международные карьерные порталы Glassdoor, Indeed, Wellfound и Levels.fyi"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Профессиональная соцсеть LinkedIn (linkedin.com, "
+"licdn.com, lnkd.in, slideshare.net), ограниченная в РФ, а также "
+"международные карьерные порталы Glassdoor, Indeed, Wellfound и Levels.fyi"
 
 #: src/constants.ts:509
 msgid ""
@@ -29868,12 +30349,17 @@ msgid ""
 "библиотек и шрифтов (jsDelivr, cdnjs, unpkg, Google Fonts, esm.sh) для "
 "корректной загрузки интерфейса зарубежных сайтов"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Публичные CDN статических веб-ресурсов, JavaScript-"
+"библиотек и шрифтов (jsDelivr, cdnjs, unpkg, Google Fonts, esm.sh) для "
+"корректной загрузки интерфейса зарубежных сайтов"
 
 #: src/constants.ts:505
 msgid ""
 "[Маршрут: В Прокси / VPN] Публичные IPv4/IPv6-подсети сети доставки контента "
 "Akamai Technologies по данным BGP (AS20940, AS16625)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Публичные IPv4/IPv6-подсети сети доставки контента "
+"Akamai Technologies по данным BGP (AS20940, AS16625)"
 
 #: src/constants.ts:327
 msgid ""
@@ -29882,6 +30368,10 @@ msgid ""
 "openwebui.com), платформы ролевых ИИ-персонажей (Character.AI, JanitorAI, "
 "Chub, NovelAI) и ML-инфраструктура (Weights & Biases, Kaggle, LangChain)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Репозитории моделей и датасетов Hugging Face "
+"(huggingface.co, hf.co), каталоги локальных LLM (ollama.com, lmstudio.ai, "
+"openwebui.com), платформы ролевых ИИ-персонажей (Character.AI, JanitorAI, "
+"Chub, NovelAI) и ML-инфраструктура (Weights & Biases, Kaggle, LangChain)"
 
 #: src/constants.ts:473
 msgid ""
@@ -29891,6 +30381,11 @@ msgid ""
 "Packagist, Homebrew, GHCR, Quay.io, k8s.io, Arch, Alpine, Debian/Ubuntu и "
 "OpenWrt"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Репозитории пакетов, библиотек и дистрибутивов: "
+"HashiCorp (Terraform, Vagrant, Vault — геоблок РФ), npm, Yarn, pnpm, Bun, "
+"Deno, jsDelivr, PyPI, Anaconda, PyTorch, Rust Crates.io, Go Proxy, NuGet, "
+"Packagist, Homebrew, GHCR, Quay.io, k8s.io, Arch, Alpine, Debian/Ubuntu и "
+"OpenWrt"
 
 #: src/constants.ts:516
 msgid ""
@@ -29901,6 +30396,12 @@ msgid ""
 "фильтруются или ограничиваются на транзитных узлах в РФ (в дополнение к "
 "спискам Hetzner, OVH и DigitalOcean)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Сводные IPv4/IPv6-подсети популярных зарубежных "
+"облачных провайдеров и VPS-хостингов: Oracle Cloud (AS31898), Vultr / "
+"Constant (AS20473), Linode / Akamai Connected Cloud (AS63949), Scaleway / "
+"Online.net (AS12876) и GCore Labs (AS199524), диапазоны которых массово "
+"фильтруются или ограничиваются на транзитных узлах в РФ (в дополнение к "
+"спискам Hetzner, OVH и DigitalOcean)"
 
 #: src/constants.ts:433
 msgid ""
@@ -29911,6 +30412,12 @@ msgid ""
 "(elderscrollsonline.com), Albion Online (albiononline.com), Black Desert, "
 "EVE Online, Star Citizen, Lost Ark и RuneScape"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Серверы авторизации, патчеры и торговые площадки "
+"ведущих MMORPG: Path of Exile 1 и PoE 2 (pathofexile.com, poecdn.com, "
+"grindinggear.com), Guild Wars 2 (guildwars2.com, arena.net, ncsoft.com), "
+"Final Fantasy XIV (finalfantasyxiv.com, sqex.com), The Elder Scrolls Online "
+"(elderscrollsonline.com), Albion Online (albiononline.com), Black Desert, "
+"EVE Online, Star Citizen, Lost Ark и RuneScape"
 
 #: src/constants.ts:495
 msgid ""
@@ -29919,6 +30426,10 @@ msgid ""
 "IdenTrust и SSL.com (устраняет зависания HTTPS при региональных ограничениях "
 "OCSP)"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Серверы проверки отзыва SSL-сертификатов (OCSP / "
+"CRL): DigiCert, Sectigo, GlobalSign, Entrust, Let’s Encrypt, Amazon Trust, "
+"IdenTrust и SSL.com (устраняет зависания HTTPS при региональных ограничениях "
+"OCSP)"
 
 #: src/constants.ts:481
 msgid ""
@@ -29929,6 +30440,12 @@ msgid ""
 "(ограничил РФ по IP), AnyDesk (anydesk.com — часто фильтруется на транзитных "
 "узлах), RustDesk, NoMachine, Tailscale и ZeroTier"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Сервисы облачного гейминга и удалённого управления "
+"ПК: NVIDIA GeForce NOW (geforcenow.com, nvidiagrid.net — проверяет "
+"зарубежный IP только при входе и старте игры, после чего видеопоток идёт "
+"напрямую!), Boosteroid, Parsec (parsec.app), Shadow, а также TeamViewer "
+"(ограничил РФ по IP), AnyDesk (anydesk.com — часто фильтруется на транзитных "
+"узлах), RustDesk, NoMachine, Tailscale и ZeroTier"
 
 #: src/constants.ts:407
 msgid ""
@@ -29938,6 +30455,11 @@ msgid ""
 "sony.com / my.account.sony.com, Remote Play и Cloud Streaming (gaikai.com, "
 "playstation-cloud.com), CDN dl.playstation.net и студии PSN"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Сетевые сервисы и подсети Sony Interactive "
+"Entertainment (AS33353): playstation.com, playstation.net, "
+"playstationnetwork.com, sonyentertainmentnetwork.com, авторизация ca.account."
+"sony.com / my.account.sony.com, Remote Play и Cloud Streaming (gaikai.com, "
+"playstation-cloud.com), CDN dl.playstation.net и студии PSN"
 
 #: src/constants.ts:405
 msgid ""
@@ -29947,12 +30469,19 @@ msgid ""
 "com, account.live.com, account.microsoft.com, login.microsoftonline.com, "
 "msauth.net), Forza, Halo, Sea of Thieves, Flight Simulator и Bethesda"
 msgstr ""
+"[Маршрут: В Прокси / VPN] Экосистема Xbox и игровых студий Microsoft / "
+"Bethesda: xbox.com, xboxlive.com, xboxlive.net, gamepass.com, xboxservices."
+"com, xboxcloudgaming.com, домены входа Microsoft для консоли (login.live."
+"com, account.live.com, account.microsoft.com, login.microsoftonline.com, "
+"msauth.net), Forza, Halo, Sea of Thieves, Flight Simulator и Bethesda"
 
 #: src/constants.ts:277
 msgid ""
 "[Маршрут: В Прокси с IP РФ (из-за рубежа) или Direct (в РФ)] Сервисы РФ: "
 "Госуслуги, банки, Ozon, WB, Кинопоиск, Иви, Wink, РЖД"
 msgstr ""
+"[Маршрут: В Прокси с IP РФ (из-за рубежа) или Direct (в РФ)] Сервисы РФ: "
+"Госуслуги, банки, Ozon, WB, Кинопоиск, Иви, Wink, РЖД"
 
 #: src/constants.ts:391
 msgid ""
@@ -29962,6 +30491,11 @@ msgid ""
 "координатор (CS2, Dota 2, Deadlock, TF2) — без тяжёлого магазина и "
 "скачивания игр Steam"
 msgstr ""
+"[Маршрут: В игровой Прокси с минимальным пингом или Direct] Только "
+"соревновательные серверы матчей Valve, релеи Steam Datagram Relay "
+"(steamdatagram.com, valve.net и подсети AS32590 Valve Corporation) и игровой "
+"координатор (CS2, Dota 2, Deadlock, TF2) — без тяжёлого магазина и "
+"скачивания игр Steam"
 
 #: src/constants.ts:366
 msgid ""
@@ -29971,6 +30505,11 @@ msgid ""
 "экрана через самый быстрый узел с минимальным пингом отдельно от основного "
 "чата и картинок Discord"
 msgstr ""
+"[Маршрут: В низкопинговый игровой Прокси / VPN с поддержкой UDP или Desync] "
+"Узкий список голосовых и видео-шлюзов Discord (*.discord.media и UDP-подсети "
+"голосовых серверов Discord). Позволяет направить голосовые каналы и стриминг "
+"экрана через самый быстрый узел с минимальным пингом отдельно от основного "
+"чата и картинок Discord"
 
 #: src/constants.ts:287
 msgid ""
@@ -29978,6 +30517,9 @@ msgid ""
 "банки (Kaspi, Halyk, Freedom), государственные порталы (eGov), операторы "
 "связи и популярные онлайн-сервисы Республики Казахстан"
 msgstr ""
+"[Маршрут: Напрямую (Direct — для пользователей в Казахстане)] Локальные "
+"банки (Kaspi, Halyk, Freedom), государственные порталы (eGov), операторы "
+"связи и популярные онлайн-сервисы Республики Казахстан"
 
 #: src/constants.ts:457
 msgid ""
@@ -29988,6 +30530,12 @@ msgid ""
 "YouTube (youtube.com, googlevideo.com) и нейросетей Google AI (gemini.google."
 "com, aistudio.google.com)"
 msgstr ""
+"[Маршрут: Напрямую (Direct) или В Прокси / VPN по выбору] Основная "
+"экосистема поиска и офисных сервисов Google (google.com, gmail.com, drive."
+"google.com, docs.google.com, maps.google.com, translate.google.com, gstatic."
+"com, googleapis.com, googleusercontent.com), из которой исключены домены "
+"YouTube (youtube.com, googlevideo.com) и нейросетей Google AI (gemini.google."
+"com, aistudio.google.com)"
 
 #: src/constants.ts:453
 msgid ""
@@ -29995,6 +30543,9 @@ msgid ""
 "iCloud, обновления iOS/macOS, Apple Music, TV+ и Apple Intelligence (apple."
 "com, icloud.com, mzstatic.com, cdn-apple.com)"
 msgstr ""
+"[Маршрут: Напрямую (Direct) или в Прокси для Apple Intelligence] App Store, "
+"iCloud, обновления iOS/macOS, Apple Music, TV+ и Apple Intelligence (apple."
+"com, icloud.com, mzstatic.com, cdn-apple.com)"
 
 #: src/constants.ts:389
 msgid ""
@@ -30002,6 +30553,9 @@ msgid ""
 "Магазин, сообщество, инвентарь, чат и CDN загрузок Valve (steampowered.com, "
 "steamcommunity.com, steamstatic.com, steamcontent.com)"
 msgstr ""
+"[Маршрут: Напрямую (Direct) или в Прокси для смены региона магазина] "
+"Магазин, сообщество, инвентарь, чат и CDN загрузок Valve (steampowered.com, "
+"steamcommunity.com, steamstatic.com, steamcontent.com)"
 
 #: src/constants.ts:379
 msgid ""
@@ -30010,12 +30564,18 @@ msgid ""
 "TURN подсети), Microsoft Teams, Cisco Webex, Slack (slack.com), Loom, "
 "Gather, Whereby и Jitsi"
 msgstr ""
+"[Маршрут: Напрямую (Direct) или в Прокси при геоблоке] Платформы удалённой "
+"работы и видеозвонков: Zoom (zoom.us), Google Meet (meet.google.com + STUN/"
+"TURN подсети), Microsoft Teams, Cisco Webex, Slack (slack.com), Loom, "
+"Gather, Whereby и Jitsi"
 
 #: src/constants.ts:381
 msgid ""
 "[Маршрут: Напрямую (Direct) или в Прокси] Домены и медиа-подсети "
 "видеоконференций Google Meet (meet.google.com, stun.l.google.com)"
 msgstr ""
+"[Маршрут: Напрямую (Direct) или в Прокси] Домены и медиа-подсети "
+"видеоконференций Google Meet (meet.google.com, stun.l.google.com)"
 
 #: src/constants.ts:493
 msgid ""
@@ -30027,6 +30587,13 @@ msgid ""
 "(MyBMW / ConnectedDrive) и Mercedes me. Позволяет на роутере в авто не "
 "пускать китайскую телематику в европейский VPN во избежание геоблока экранов!"
 msgstr ""
+"[Маршрут: Напрямую (Direct) или в китайский/целевой прокси] Серверы "
+"телематики, OTA-обновлений, мастер-аккаунтов и штатной навигации современных "
+"автомобилей: китайские электрокары и гибриды LiXiang / Li Auto (lixiang.com, "
+"chj.com), Zeekr (zeekrlife.com, zeekr.com), BYD, Voyah, Geely, Changan, "
+"Xiaomi SU7, NIO, XPeng, а также приложения и облака Tesla (tesla.com), BMW "
+"(MyBMW / ConnectedDrive) и Mercedes me. Позволяет на роутере в авто не "
+"пускать китайскую телематику в европейский VPN во избежание геоблока экранов!"
 
 #: src/constants.ts:292
 msgid ""
@@ -30038,6 +30605,13 @@ msgid ""
 "гигабайтные игры будут качаться напрямую на полной скорости вашего "
 "провайдера!"
 msgstr ""
+"[Маршрут: Напрямую (Direct) — ставить ВЫШЕ правила Steam!] Контент-серверы "
+"скачивания игр и обновлений Steam (steamcontent.com, steampipe.akamaized."
+"net, dl.steam.ksyna.com, steamserver.net) и других игровых лаунчеров. "
+"Поставьте этот список в Direct выше основного списка Steam (Proxy): магазин, "
+"смена региона, инвентарь и торговая площадка будут работать через VPN, а 100-"
+"гигабайтные игры будут качаться напрямую на полной скорости вашего "
+"провайдера!"
 
 #: src/constants.ts:294
 msgid ""
@@ -30047,18 +30621,27 @@ msgid ""
 "net, update.playstation.net), Nintendo (ctest.cdn.nintendo.net, d4c.nintendo."
 "net), Meta Quest (oculuscdn.com) и Steam Deck (steamos.cloud)"
 msgstr ""
+"[Маршрут: Напрямую (Direct) — ставить выше правил приставок] Выделенные "
+"серверы загрузки дистрибутивов игр, патчей и прошивок для консолей: Xbox "
+"(assets1/2.xboxlive.com, xvcf1/2.xboxlive.com), PlayStation (dl.playstation."
+"net, update.playstation.net), Nintendo (ctest.cdn.nintendo.net, d4c.nintendo."
+"net), Meta Quest (oculuscdn.com) и Steam Deck (steamos.cloud)"
 
 #: src/constants.ts:283
 msgid ""
 "[Маршрут: Напрямую (Direct)] Все национальные зоны (.ru, .рф, .su, .by, .kz) "
 "и домены компаний РФ (Яндекс, VK, Mail.ru, Kaspersky, 1С, 2ГИС)"
 msgstr ""
+"[Маршрут: Напрямую (Direct)] Все национальные зоны (.ru, .рф, .su, .by, .kz) "
+"и домены компаний РФ (Яндекс, VK, Mail.ru, Kaspersky, 1С, 2ГИС)"
 
 #: src/constants.ts:279
 msgid ""
 "[Маршрут: Напрямую (Direct)] Госуслуги, ФНС, банки РФ (Сбер, Т-Банк, Альфа, "
 "ВТБ), Ozon, WB, Авито, Яндекс, VK, РЖД, капчи и корневые сертификаты"
 msgstr ""
+"[Маршрут: Напрямую (Direct)] Госуслуги, ФНС, банки РФ (Сбер, Т-Банк, Альфа, "
+"ВТБ), Ozon, WB, Авито, Яндекс, VK, РЖД, капчи и корневые сертификаты"
 
 #: src/constants.ts:290
 msgid ""
@@ -30066,6 +30649,9 @@ msgid ""
 "Apple iOS/macOS Software Update и Android OTA для прямой загрузки крупных "
 "системных пакетов без нагрузки на туннель"
 msgstr ""
+"[Маршрут: Напрямую (Direct)] Домены серверов обновлений Windows Update, "
+"Apple iOS/macOS Software Update и Android OTA для прямой загрузки крупных "
+"системных пакетов без нагрузки на туннель"
 
 #: src/constants.ts:281
 msgid ""
@@ -30073,12 +30659,17 @@ msgid ""
 "государственных порталов и крупных площадок (Ozon, Wildberries, Авито) для "
 "роутеров с ограниченным объёмом памяти"
 msgstr ""
+"[Маршрут: Напрямую (Direct)] Компактный список ключевых банков РФ, СБП, "
+"государственных порталов и крупных площадок (Ozon, Wildberries, Авито) для "
+"роутеров с ограниченным объёмом памяти"
 
 #: src/constants.ts:288
 msgid ""
 "[Маршрут: Напрямую (Direct)] Серверы мобильных и системных push-уведомлений: "
 "Apple APNs, Google FCM, Huawei, Xiaomi, Samsung, Windows WNS"
 msgstr ""
+"[Маршрут: Напрямую (Direct)] Серверы мобильных и системных push-уведомлений: "
+"Apple APNs, Google FCM, Huawei, Xiaomi, Samsung, Windows WNS"
 
 #: src/constants.ts:296
 msgid ""
@@ -30088,12 +30679,19 @@ msgid ""
 "ntp.org, time.cloudflare.com — критично для запуска VLESS/Reality и "
 "WireGuard на роутерах без RTC!) и публичные STUN-серверы"
 msgstr ""
+"[Маршрут: Напрямую (Direct)] Системные домены проверки наличия интернета на "
+"iOS, Android, Windows и macOS (captive.apple.com, connectivitycheck.gstatic."
+"com, msftconnecttest.com), серверы синхронизации точного времени NTP (pool."
+"ntp.org, time.cloudflare.com — критично для запуска VLESS/Reality и "
+"WireGuard на роутерах без RTC!) и публичные STUN-серверы"
 
 #: src/constants.ts:285
 msgid ""
 "[Маршрут: Строго Напрямую (Direct)] Госпорталы, банки, суды, ЕМИАС и сервисы "
 "ЖКХ РФ, жёстко блокирующие вход с зарубежных и VPN IP-адресов"
 msgstr ""
+"[Маршрут: Строго Напрямую (Direct)] Госпорталы, банки, суды, ЕМИАС и сервисы "
+"ЖКХ РФ, жёстко блокирующие вход с зарубежных и VPN IP-адресов"
 
 #: src/constants.ts:489
 msgid ""
@@ -30104,6 +30702,12 @@ msgid ""
 "Store: lgappstv.com, lgtvsdp.com, lgtvcommon.com). Незаменимо для активации "
 "«серых» телевизоров параллельного импорта"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN (на нужный регион при настройке/активации "
+"ТВ)] Серверы проверки геолокации, активации Smart Hub и каталогов приложений "
+"телевизоров Samsung Smart TV (Tizen OS: samsungcloudsolution.com, samsungotn."
+"net, samsungqbe.com, samsungosp.com) и LG Smart TV (webOS / LG Content "
+"Store: lgappstv.com, lgtvsdp.com, lgtvcommon.com). Незаменимо для активации "
+"«серых» телевизоров параллельного импорта"
 
 #: src/constants.ts:435
 msgid ""
@@ -30115,6 +30719,13 @@ msgid ""
 "(lowfuelmotorsport.com), Le Mans Ultimate, RaceRoom, Fanatec, Moza Racing и "
 "Simagic"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — WB Games ограничивает РФ по IP] Серверы "
+"онлайна и профилей файтингов и гоночных симуляторов: Mortal Kombat 1 / 11 и "
+"игры Warner Bros. Games (wbgames.com, wbplay.com, agoragames.com — закрыты "
+"для российских IP!), Tekken 8, Street Fighter 6 (buckler.capcom.com), Guilty "
+"Gear Strive, а также симрейсинг iRacing (iracing.com), Assetto Corsa / LFM "
+"(lowfuelmotorsport.com), Le Mans Ultimate, RaceRoom, Fanatec, Moza Racing и "
+"Simagic"
 
 #: src/constants.ts:265
 msgid ""
@@ -30122,6 +30733,9 @@ msgid ""
 "закрывших доступ с российских IP: PayPal, Notion, Canva, Trello, Jira, Zoom, "
 "Intel, Dell, Coursera, JetBrains, Adobe, GitLab"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] 150+ зарубежных сервисов, "
+"закрывших доступ с российских IP: PayPal, Notion, Canva, Trello, Jira, Zoom, "
+"Intel, Dell, Coursera, JetBrains, Adobe, GitLab"
 
 #: src/constants.ts:447
 msgid ""
@@ -30129,6 +30743,9 @@ msgid ""
 "Clash of Clans, Hay Day, mo.co и авторизация Supercell ID (маршрутизация "
 "через внешний регион для РФ и РБ)"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Brawl Stars, Clash Royale, "
+"Clash of Clans, Hay Day, mo.co и авторизация Supercell ID (маршрутизация "
+"через внешний регион для РФ и РБ)"
 
 #: src/constants.ts:300
 msgid ""
@@ -30136,6 +30753,9 @@ msgid ""
 "o3 и статика (chatgpt.com, openai.com, sora.com, oaistatic.com, "
 "oaiusercontent.com)"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] ChatGPT, Sora, GPT API, o1/"
+"o3 и статика (chatgpt.com, openai.com, sora.com, oaistatic.com, "
+"oaiusercontent.com)"
 
 #: src/constants.ts:463
 msgid ""
@@ -30143,6 +30763,9 @@ msgid ""
 "контейнеров и пакеты (docker.com, docker.io, registry-1.docker.io, download."
 "docker.com)"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Docker Hub, реестр "
+"контейнеров и пакеты (docker.com, docker.io, registry-1.docker.io, download."
+"docker.com)"
 
 #: src/constants.ts:304
 msgid ""
@@ -30150,6 +30773,9 @@ msgid ""
 "NotebookLM, DeepMind и Vertex AI (gemini.google.com, aistudio.google.com, "
 "notebooklm.google.com)"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Gemini, AI Studio, "
+"NotebookLM, DeepMind и Vertex AI (gemini.google.com, aistudio.google.com, "
+"notebooklm.google.com)"
 
 #: src/constants.ts:307
 msgid ""
@@ -30158,6 +30784,10 @@ msgid ""
 "Groq (groq.com), Mistral AI (mistral.ai), Together AI, Fireworks AI, "
 "DeepInfra, Cerebras, Replicate, Fal.ai, Chutes, Cohere и LMSYS Arena"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Агрегаторы нейросетей и "
+"провайдеры облачного инференса: OpenRouter (openrouter.ai), Poe (poe.com), "
+"Groq (groq.com), Mistral AI (mistral.ai), Together AI, Fireworks AI, "
+"DeepInfra, Cerebras, Replicate, Fal.ai, Chutes, Cohere и LMSYS Arena"
 
 #: src/constants.ts:323
 msgid ""
@@ -30167,6 +30797,11 @@ msgid ""
 "(pika.art), HeyGen (heygen.com), Synthesia, Vidu, PixVerse, Higgsfield AI, "
 "Hedra, Topaz Labs и Magnific AI"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Ведущие нейросети генерации "
+"видео, анимации, говорящих аватаров и VFX: Kling AI (klingai.com), Hailuo "
+"AI / MiniMax (hailuoai.video), Luma Dream Machine (lumalabs.ai), Pika Art "
+"(pika.art), HeyGen (heygen.com), Synthesia, Vidu, PixVerse, Higgsfield AI, "
+"Hedra, Topaz Labs и Magnific AI"
 
 #: src/constants.ts:313
 msgid ""
@@ -30175,6 +30810,10 @@ msgid ""
 "и ассистента Microsoft Copilot в Windows, Edge и Office 365 (copilot."
 "microsoft.com, sydney.bing.com)"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Все домены автодополнения "
+"кода GitHub Copilot (githubcopilot.com, copilot-proxy.githubusercontent.com) "
+"и ассистента Microsoft Copilot в Windows, Edge и Office 365 (copilot."
+"microsoft.com, sydney.bing.com)"
 
 #: src/constants.ts:465
 msgid ""
@@ -30183,6 +30822,10 @@ msgid ""
 "kotlinlang.org), загрузки Android Studio / SDK (dl.google.com, developer."
 "android.com), Gradle и Maven Central"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Все домены экосистемы "
+"JetBrains (jetbrains.com, marketplace.jetbrains.com, download.jetbrains.com, "
+"kotlinlang.org), загрузки Android Studio / SDK (dl.google.com, developer."
+"android.com), Gradle и Maven Central"
 
 #: src/constants.ts:298
 msgid ""
@@ -30190,6 +30833,9 @@ msgid ""
 "(ChatGPT, Sora), Claude, Gemini, Grok, Perplexity, Copilot, Cursor, "
 "Midjourney, ElevenLabs, Suno, DeepSeek, Qwen, Kimi, Hugging Face"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Все зарубежные ИИ: OpenAI "
+"(ChatGPT, Sora), Claude, Gemini, Grok, Perplexity, Copilot, Cursor, "
+"Midjourney, ElevenLabs, Suno, DeepSeek, Qwen, Kimi, Hugging Face"
 
 #: src/constants.ts:346
 msgid ""
@@ -30199,6 +30845,11 @@ msgid ""
 "Paramount+, Peacock, MUBI и облако домашнего медиасервера Plex (plex.tv, "
 "plex.direct)"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Западные стриминговые "
+"сервисы и медиасерверы: Disney+ (disneyplus.com, bamgrid.com), HBO Max (max."
+"com, hbomax.com), Amazon Prime Video (primevideo.com, aiv-cdn.net), Hulu, "
+"Paramount+, Peacock, MUBI и облако домашнего медиасервера Plex (plex.tv, "
+"plex.direct)"
 
 #: src/constants.ts:522
 msgid ""
@@ -30208,6 +30859,11 @@ msgid ""
 "Payoneer, Skrill, Neteller, N26, Monzo, Interactive Brokers, Investing.com и "
 "Bloomberg"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Зарубежные финансовые "
+"сервисы, платёжные шлюзы и брокеры, блокирующие вход с российских IP: PayPal "
+"(paypal.com), Wise (wise.com), Revolut (revolut.com), Stripe (stripe.com), "
+"Payoneer, Skrill, Neteller, N26, Monzo, Interactive Brokers, Investing.com и "
+"Bloomberg"
 
 #: src/constants.ts:309
 msgid ""
@@ -30217,6 +30873,11 @@ msgid ""
 "(grazie.ai, jetbrains.ai), Trae, Cline, Roo Code, Kilo Code, Aider, Lovable, "
 "Bolt.new, v0.dev, Devin, Replit, CodeRabbit и Context7"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Инструменты ИИ-разработки и "
+"кодинг-агенты: Cursor (cursor.com, cursorapi.com), OpenCode (opencode.ai, "
+"models.dev), Windsurf / Codeium (windsurf.com, codeium.com), JetBrains AI "
+"(grazie.ai, jetbrains.ai), Trae, Cline, Roo Code, Kilo Code, Aider, Lovable, "
+"Bolt.new, v0.dev, Devin, Replit, CodeRabbit и Context7"
 
 #: src/constants.ts:524
 msgid ""
@@ -30227,24 +30888,36 @@ msgid ""
 "Hostelworld, Expedia, Hotels.com, Trip.com, Skyscanner, Kayak, Momondo, "
 "TripAdvisor, а также радар полётов Flightradar24 и MarineTraffic"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Международные системы "
+"бронирования отелей, жилья и поиска авиабилетов: Booking.com (booking.com, "
+"bstatic.com — не показывает объекты размещения при входе с российских IP!), "
+"Airbnb (airbnb.com, muscache.com — блокирует доступ из РФ и РБ), Agoda, "
+"Hostelworld, Expedia, Hotels.com, Trip.com, Skyscanner, Kayak, Momondo, "
+"TripAdvisor, а также радар полётов Flightradar24 и MarineTraffic"
 
 #: src/constants.ts:338
 msgid ""
 "[Маршрут: Только в Прокси / VPN — геоблок по IP] Музыкальный стриминг, аудио-"
 "CDN и клиентские API (spotify.com, scdn.co, spotifycdn.com, akamaized.net)"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Музыкальный стриминг, аудио-"
+"CDN и клиентские API (spotify.com, scdn.co, spotifycdn.com, akamaized.net)"
 
 #: src/constants.ts:302
 msgid ""
 "[Маршрут: Только в Прокси / VPN — геоблок по IP] Нейросеть Claude AI, Claude "
 "Code, Console и API (claude.ai, anthropic.com, claudeusercontent.com)"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Нейросеть Claude AI, Claude "
+"Code, Console и API (claude.ai, anthropic.com, claudeusercontent.com)"
 
 #: src/constants.ts:305
 msgid ""
 "[Маршрут: Только в Прокси / VPN — геоблок по IP] Нейросеть Grok от xAI (grok."
 "com, x.ai, api.x.ai и медиа-CDN)"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Нейросеть Grok от xAI (grok."
+"com, x.ai, api.x.ai и медиа-CDN)"
 
 #: src/constants.ts:344
 msgid ""
@@ -30252,6 +30925,9 @@ msgid ""
 "видеопотоки и статика (netflix.com, nflxvideo.net, nflximg.net, nflxext.com, "
 "fast.com)"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Онлайн-кинотеатр, "
+"видеопотоки и статика (netflix.com, nflxvideo.net, nflximg.net, nflxext.com, "
+"fast.com)"
 
 #: src/constants.ts:469
 msgid ""
@@ -30260,6 +30936,10 @@ msgid ""
 "& Firefly AI (adobe.com, adobe.io, behance.net), Framer, Webflow, Dribbble, "
 "Freepik, Flaticon, Envato, Shutterstock, Unsplash и Autodesk"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Платформы UI/UX-дизайна, "
+"графики и стоков: Figma (figma.com), Canva (canva.com), Adobe Creative Cloud "
+"& Firefly AI (adobe.com, adobe.io, behance.net), Framer, Webflow, Dribbble, "
+"Freepik, Flaticon, Envato, Shutterstock, Unsplash и Autodesk"
 
 #: src/constants.ts:319
 msgid ""
@@ -30268,6 +30948,10 @@ msgid ""
 "Black Forest Labs / Flux (bfl.ai), Leonardo.ai, Ideogram, Krea, Recraft, "
 "Magnific, Stability AI, ComfyUI Registry, OpenArt, Tripo3D и Meshy"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Платформы генерации "
+"графики, дизайна и 3D: Midjourney (midjourney.com), Civitai (civitai.com), "
+"Black Forest Labs / Flux (bfl.ai), Leonardo.ai, Ideogram, Krea, Recraft, "
+"Magnific, Stability AI, ComfyUI Registry, OpenArt, Tripo3D и Meshy"
 
 #: src/constants.ts:311
 msgid ""
@@ -30275,6 +30959,9 @@ msgid ""
 "исследовательские ИИ-системы: Perplexity (perplexity.ai, pplx.ai), You.com, "
 "Genspark, Consensus, Elicit и Scite"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Поисковые и "
+"исследовательские ИИ-системы: Perplexity (perplexity.ai, pplx.ai), You.com, "
+"Genspark, Consensus, Elicit и Scite"
 
 #: src/constants.ts:471
 msgid ""
@@ -30286,6 +30973,13 @@ msgid ""
 "SideFX Houdini, Quixel Megascans / Fab.com, Sketchfab, ArtStation, Poly "
 "Haven и Printables"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Профессиональный софт для "
+"3D-моделирования, рендера, CAD и разработки игр: Unity Engine, Unity Hub и "
+"Asset Store (unity.com, unity3d.com — закрыты для RU IP), Autodesk (AutoCAD, "
+"3ds Max, Maya, Revit, Fusion 360 — autodesk.com), Chaos Group (V-Ray, "
+"Corona, Enscape), Maxon (Cinema 4D, Redshift, ZBrush), Blender, Godot, "
+"SideFX Houdini, Quixel Megascans / Fab.com, Sketchfab, ArtStation, Poly "
+"Haven и Printables"
 
 #: src/constants.ts:467
 msgid ""
@@ -30295,6 +30989,11 @@ msgid ""
 "Miro, Linear, Asana, ClickUp, Airtable, Postman, Sentry, Datadog и Grafana "
 "Cloud"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Рабочие пространства, "
+"репозитории и сервисы мониторинга, закрывшие доступ из РФ: GitLab (gitlab."
+"com), Atlassian (Jira, Confluence, Bitbucket, Trello), Notion (notion.so), "
+"Miro, Linear, Asana, ClickUp, Airtable, Postman, Sentry, Datadog и Grafana "
+"Cloud"
 
 #: src/constants.ts:321
 msgid ""
@@ -30303,6 +31002,10 @@ msgid ""
 "com), Udio (udio.com), Runway (runwayml.com), Kling AI (klingai.com), Luma "
 "Dream Machine, Pika, Hailuo Video, HeyGen, Synthesia, Vidu и PixVerse"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — геоблок по IP] Сервисы генерации звука, "
+"клонирования голоса, музыки и видео: ElevenLabs (elevenlabs.io), Suno (suno."
+"com), Udio (udio.com), Runway (runwayml.com), Kling AI (klingai.com), Luma "
+"Dream Machine, Pika, Hailuo Video, HeyGen, Synthesia, Vidu и PixVerse"
 
 #: src/constants.ts:526
 msgid ""
@@ -30313,6 +31016,12 @@ msgid ""
 "StockX, GOAT, Chrono24, Farfetch, ASOS, Yoox, Net-a-Porter, Nike, Adidas, "
 "Uniqlo, Zara и IKEA"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — ограничения РФ и геоблок] Иностранные "
+"интернет-магазины, витамины и фэшн-платформы: iHerb (iherb.com — ограничен в "
+"РФ), Amazon (amazon.com), eBay (ebay.com), китайский маркетплейс "
+"оригинальных кроссовок и брендов Poizon / Dewu (dewu.com, poizon.com), "
+"StockX, GOAT, Chrono24, Farfetch, ASOS, Yoox, Net-a-Porter, Nike, Adidas, "
+"Uniqlo, Zara и IKEA"
 
 #: src/constants.ts:356
 msgid ""
@@ -30320,6 +31029,9 @@ msgid ""
 "версия и медиа-CDN ByteDance (tiktok.com, tiktokv.com, tiktokcdn.com) для "
 "снятия ограничений на новые видео"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — региональный блок РФ] Приложение, веб-"
+"версия и медиа-CDN ByteDance (tiktok.com, tiktokv.com, tiktokcdn.com) для "
+"снятия ограничений на новые видео"
 
 #: src/constants.ts:530
 msgid ""
@@ -30330,6 +31042,12 @@ msgid ""
 "оформления контрактов и выплат удалённым сотрудникам Deel (deel.com), Remote."
 "com, Oyster HR и Payoneer"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN — строгий геоблок по IP] Международные биржи "
+"фриланса, контрактов и глобального найма (требуют постоянный не-российский "
+"IP): Upwork (upwork.com), Fiverr (fiverr.com), Freelancer.com, Toptal, "
+"PeoplePerHour, Guru, 99designs, Behance, Dribbble, а также платформы "
+"оформления контрактов и выплат удалённым сотрудникам Deel (deel.com), Remote."
+"com, Oyster HR и Payoneer"
 
 #: src/constants.ts:335
 msgid ""
@@ -30337,6 +31055,9 @@ msgid ""
 "Twitch (usher.ttvnw.net, gql.twitch.tv) — отключает рекламу и разблокирует "
 "1080p60/1440p без проксирования видеопотока"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN] Серверы манифестов качества видео и рекламы "
+"Twitch (usher.ttvnw.net, gql.twitch.tv) — отключает рекламу и разблокирует "
+"1080p60/1440p без проксирования видеопотока"
 
 #: src/constants.ts:532
 msgid ""
@@ -30347,6 +31068,12 @@ msgid ""
 "Wahoo, Whoop, MyFitnessPal, результаты матчей Flashscore (flashscore.com — "
 "ограничен в РФ), Sofascore, Transfermarkt, F1 TV, UFC Fight Pass, NBA и NHL"
 msgstr ""
+"[Маршрут: Только в Прокси / VPN] Спортивные трекеры, умные часы, велостанки "
+"и результаты матчей: Strava (strava.com — закрыла доступ и синхронизацию "
+"тренировок с российских IP!), Garmin Connect (garmin.com, connect.garmin."
+"com), виртуальный велотренажёр Zwift (zwift.com), велонавигатор Komoot, "
+"Wahoo, Whoop, MyFitnessPal, результаты матчей Flashscore (flashscore.com — "
+"ограничен в РФ), Sofascore, Transfermarkt, F1 TV, UFC Fight Pass, NBA и NHL"
 
 #: src/tachyon/configHistoryModal.ts:813 src/tachyon/configHistoryModal.ts:871
 msgid "absent"
@@ -30697,11 +31424,11 @@ msgstr "записей"
 
 #: src/views/outbounds.ts:1880
 msgid "error"
-msgstr ""
+msgstr "ошибка"
 
 #: src/views/outbounds.ts:1858
 msgid "expired"
-msgstr ""
+msgstr "истекла"
 
 #: src/tachyon/tabs/diagnostic/checks/runInboundsCheck.ts:191
 msgid "external port"
@@ -30848,7 +31575,7 @@ msgstr "лимит"
 
 #: src/views/outbounds.ts:1876
 msgid "loc."
-msgstr ""
+msgstr "лок."
 
 #: src/tachyon/tabs/monitoring/filters.ts:936
 #: src/tachyon/tabs/monitoring/filters.ts:991
@@ -31301,7 +32028,7 @@ msgstr "неизвестно"
 
 #: src/views/outbounds.ts:1761 src/views/outbounds.ts:1864
 msgid "until"
-msgstr ""
+msgstr "до"
 
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:2342
 msgid "use TCP multi-port mode if UDP is unstable or blocked"
@@ -31355,7 +32082,7 @@ msgstr "рабочих стратегий"
 
 #: src/constants.ts:63
 msgid "xAI (Grok)"
-msgstr ""
+msgstr "xAI (Grok)"
 
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:2227
 msgid ""
@@ -31396,19 +32123,19 @@ msgstr "Auto (by name)"
 
 #: src/constants.ts:92
 msgid "Аниме"
-msgstr ""
+msgstr "Аниме"
 
 #: src/constants.ts:49
 msgid "Банки РФ, Госуслуги и маркетплейсы — компактный (Direct)"
-msgstr ""
+msgstr "Банки РФ, Госуслуги и маркетплейсы — компактный (Direct)"
 
 #: src/constants.ts:40
 msgid "Беларусь (внутри)"
-msgstr ""
+msgstr "Беларусь (внутри)"
 
 #: src/constants.ts:48
 msgid "Белый список РФ (Direct)"
-msgstr ""
+msgstr "Белый список РФ (Direct)"
 
 #: src/views/section.ts:5162
 msgid "Белый — #ffffff"
@@ -31428,7 +32155,7 @@ msgstr "Quick color palette"
 
 #: src/constants.ts:184
 msgid "Веб-CDN, шрифты и статика (jsDelivr, cdnjs, unpkg, Google Fonts)"
-msgstr ""
+msgstr "Веб-CDN, шрифты и статика (jsDelivr, cdnjs, unpkg, Google Fonts)"
 
 #: src/views/section.ts:5152
 msgid ""
@@ -31456,7 +32183,7 @@ msgstr "Pick background color"
 
 #: src/constants.ts:41
 msgid "Геоблок (зарубежные сервисы)"
-msgstr ""
+msgstr "Геоблок (зарубежные сервисы)"
 
 #: src/views/section.ts:5163
 msgid "Голубой — #93c5fd"
@@ -31472,7 +32199,7 @@ msgstr "Slate (Dark Gray) — #334155"
 
 #: src/constants.ts:196
 msgid "Зарубежный шопинг и маркетплейсы (iHerb, Amazon, eBay, Poizon, StockX)"
-msgstr ""
+msgstr "Зарубежный шопинг и маркетплейсы (iHerb, Amazon, eBay, Poizon, StockX)"
 
 #: src/views/section.ts:5165
 msgid "Золотистый — #fcd34d"
@@ -31480,11 +32207,11 @@ msgstr "Amber Gold — #fcd34d"
 
 #: src/constants.ts:106
 msgid "Игровые приставки (все: Xbox, PSN, Nintendo, VR)"
-msgstr ""
+msgstr "Игровые приставки (все: Xbox, PSN, Nintendo, VR)"
 
 #: src/constants.ts:105
 msgid "Игры и лаунчеры (все)"
-msgstr ""
+msgstr "Игры и лаунчеры (все)"
 
 #: src/views/section.ts:5194
 msgid "Изумруд"
@@ -31496,15 +32223,15 @@ msgstr "Emerald (Green) — #065f46"
 
 #: src/constants.ts:52
 msgid "Казахстан (внутри): Kaspi, Halyk, eGov (Direct)"
-msgstr ""
+msgstr "Казахстан (внутри): Kaspi, Halyk, eGov (Direct)"
 
 #: src/constants.ts:212
 msgid "Казино, букмекеры и слоты (Block)"
-msgstr ""
+msgstr "Казино, букмекеры и слоты (Block)"
 
 #: src/constants.ts:160
 msgid "Капчи и единый вход SSO (Turnstile, reCAPTCHA, hCaptcha, Arkose)"
-msgstr ""
+msgstr "Капчи и единый вход SSO (Turnstile, reCAPTCHA, hCaptcha, Arkose)"
 
 #: src/views/section.ts:5200
 msgid "Красный"
@@ -31516,7 +32243,7 @@ msgstr "Red — #7f1d1d"
 
 #: src/constants.ts:191
 msgid "Криптовалюты и Web3 (Bybit, Binance, OKX, TradingView)"
-msgstr ""
+msgstr "Криптовалюты и Web3 (Bybit, Binance, OKX, TradingView)"
 
 #: src/views/section.ts:5166
 msgid "Лавандовый — #c4b5fd"
@@ -31526,11 +32253,13 @@ msgstr "Lavender — #c4b5fd"
 msgid ""
 "Менеджеры модов, оверлеи и стат-трекеры (Thunderstore, Overwolf, Wand, OP.GG)"
 msgstr ""
+"Менеджеры модов, оверлеи и стат-трекеры (Thunderstore, Overwolf, Wand, OP.GG)"
 
 #: src/constants.ts:166
 msgid ""
 "Менеджеры паролей, Proton и антивирусы (Bitwarden, 1Password, VirusTotal)"
 msgstr ""
+"Менеджеры паролей, Proton и антивирусы (Bitwarden, 1Password, VirusTotal)"
 
 #: src/views/section.ts:5164
 msgid "Мятно-зелёный — #6ee7b7"
@@ -31545,7 +32274,7 @@ msgstr ""
 
 #: src/constants.ts:59
 msgid "Нейросети и ИИ (все)"
-msgstr ""
+msgstr "Нейросети и ИИ (все)"
 
 #: src/tachyon/tabs/diagnostic/partials/renderServiceCheckModal.ts:343
 msgid "Нет результата"
@@ -31553,26 +32282,29 @@ msgstr "Нет результата"
 
 #: src/constants.ts:189
 msgid "Облачные хостинги VPS (Oracle Cloud, Vultr, Linode, Scaleway, GCore)"
-msgstr ""
+msgstr "Облачные хостинги VPS (Oracle Cloud, Vultr, Linode, Scaleway, GCore)"
 
 #: src/constants.ts:164
 msgid ""
 "Облачные хранилища и файлообменники (MEGA, Dropbox, WeTransfer, Pixeldrain)"
 msgstr ""
+"Облачные хранилища и файлообменники (MEGA, Dropbox, WeTransfer, Pixeldrain)"
 
 #: src/constants.ts:162
 msgid ""
 "Облачный гейминг и удалённый ПК (GeForce NOW, Parsec, AnyDesk, TeamViewer)"
 msgstr ""
+"Облачный гейминг и удалённый ПК (GeForce NOW, Parsec, AnyDesk, TeamViewer)"
 
 #: src/constants.ts:54
 msgid "Обновления ОС и OTA: Windows, Apple, Android (Direct)"
-msgstr ""
+msgstr "Обновления ОС и OTA: Windows, Apple, Android (Direct)"
 
 #: src/constants.ts:198
 msgid ""
 "Обучение, курсы и IT-платформы (Coursera, Udemy, Quizlet, Duolingo, LeetCode)"
 msgstr ""
+"Обучение, курсы и IT-платформы (Coursera, Udemy, Quizlet, Duolingo, LeetCode)"
 
 #: src/views/section.ts:5199
 msgid "Оранж"
@@ -31584,7 +32316,7 @@ msgstr "Orange — #7c2d12"
 
 #: src/constants.ts:155
 msgid "Пакетные менеджеры (HashiCorp, npm, PyPI, Crates, Go)"
-msgstr ""
+msgstr "Пакетные менеджеры (HashiCorp, npm, PyPI, Crates, Go)"
 
 #: src/views/section.ts:5169
 msgid "Персиковый — #fdba74"
@@ -31600,15 +32332,15 @@ msgstr "Background"
 
 #: src/constants.ts:83
 msgid "Подкасты, онлайн-радио и Audible"
-msgstr ""
+msgstr "Подкасты, онлайн-радио и Audible"
 
 #: src/constants.ts:120
 msgid "Портативные приставки и эмуляторы (Steam Deck, ROG Ally, RetroArch)"
-msgstr ""
+msgstr "Портативные приставки и эмуляторы (Steam Deck, ROG Ally, RetroArch)"
 
 #: src/constants.ts:86
 msgid "Постеры и базы фильмов (TMDB, IMDb, TheTVDB)"
-msgstr ""
+msgstr "Постеры и базы фильмов (TMDB, IMDb, TheTVDB)"
 
 #: src/views/section.ts:5318
 msgid "Предпросмотр:"
@@ -31622,51 +32354,53 @@ msgstr "Prefix"
 #: src/constants.ts:176
 msgid "Публичные шифрованные DNS (DoH / DoT: 1.1.1.1, 8.8.8.8, Quad9, AdGuard)"
 msgstr ""
+"Публичные шифрованные DNS (DoH / DoT: 1.1.1.1, 8.8.8.8, Quad9, AdGuard)"
 
 #: src/constants.ts:194
 msgid ""
 "Путешествия, отели и авиабилеты (Booking, Airbnb, TripAdvisor, Flightradar24)"
 msgstr ""
+"Путешествия, отели и авиабилеты (Booking, Airbnb, TripAdvisor, Flightradar24)"
 
 #: src/constants.ts:42
 msgid "Реестр сетевых ограничений РФ"
-msgstr ""
+msgstr "Реестр сетевых ограничений РФ"
 
 #: src/constants.ts:44
 msgid "Реестр сетевых ограничений РФ (полный)"
-msgstr ""
+msgstr "Реестр сетевых ограничений РФ (полный)"
 
 #: src/constants.ts:216
 msgid "Реклама Xiaomi HyperOS/MIUI и Smart TV (Block)"
-msgstr ""
+msgstr "Реклама Xiaomi HyperOS/MIUI и Smart TV (Block)"
 
 #: src/constants.ts:211
 msgid "Реклама в играх и приложениях Android (Block)"
-msgstr ""
+msgstr "Реклама в играх и приложениях Android (Block)"
 
 #: src/constants.ts:207
 msgid "Реклама и трекеры (Block)"
-msgstr ""
+msgstr "Реклама и трекеры (Block)"
 
 #: src/constants.ts:209
 msgid "Реклама и трекеры — Hagezi Light (Block)"
-msgstr ""
+msgstr "Реклама и трекеры — Hagezi Light (Block)"
 
 #: src/constants.ts:208
 msgid "Реклама и трекеры — Hagezi Multi ULTIMATE (Block)"
-msgstr ""
+msgstr "Реклама и трекеры — Hagezi Multi ULTIMATE (Block)"
 
 #: src/constants.ts:210
 msgid "Реклама и трекеры — OISD Big (Block)"
-msgstr ""
+msgstr "Реклама и трекеры — OISD Big (Block)"
 
 #: src/constants.ts:158
 msgid "Репозитории и пакеты Linux (Flathub, Snap, PPA, AUR, Proxmox)"
-msgstr ""
+msgstr "Репозитории и пакеты Linux (Flathub, Snap, PPA, AUR, Proxmox)"
 
 #: src/constants.ts:122
 msgid "Ретро-сети и Homebrew приставок (Pretendo, Wiimmfi, Insignia, CFW)"
-msgstr ""
+msgstr "Ретро-сети и Homebrew приставок (Pretendo, Wiimmfi, Insignia, CFW)"
 
 #: src/views/section.ts:5197
 msgid "Розовый"
@@ -31678,23 +32412,23 @@ msgstr "Rose (Pink) — #831843"
 
 #: src/constants.ts:38
 msgid "Россия (внутри)"
-msgstr ""
+msgstr "Россия (внутри)"
 
 #: src/constants.ts:47
 msgid "Россия (снаружи)"
-msgstr ""
+msgstr "Россия (снаружи)"
 
 #: src/constants.ts:50
 msgid "Рунет и СНГ (Direct)"
-msgstr ""
+msgstr "Рунет и СНГ (Direct)"
 
 #: src/constants.ts:203
 msgid "СМИ и новости"
-msgstr ""
+msgstr "СМИ и новости"
 
 #: src/constants.ts:206
 msgid "Сайты 18+ (Adult)"
-msgstr ""
+msgstr "Сайты 18+ (Adult)"
 
 #: src/views/section.ts:5170
 msgid "Светло-красный — #fca5a5"
@@ -31710,15 +32444,15 @@ msgstr "Light Silver — #e2e8f0"
 
 #: src/constants.ts:43
 msgid "Сводный реестр ограничений РФ (очищенный)"
-msgstr ""
+msgstr "Сводный реестр ограничений РФ (очищенный)"
 
 #: src/constants.ts:147
 msgid "Сервисы Google (Почта, Диск, Документы, Карты — без YouTube)"
-msgstr ""
+msgstr "Сервисы Google (Почта, Диск, Документы, Карты — без YouTube)"
 
 #: src/constants.ts:137
 msgid "Сетевые движки игр и войс-чат (Photon, Vivox, PlayFab)"
-msgstr ""
+msgstr "Сетевые движки игр и войс-чат (Photon, Vivox, PlayFab)"
 
 #: src/views/section.ts:5193
 msgid "Синий"
@@ -31731,47 +32465,49 @@ msgstr "Blue (Indigo) — #1e3a8a"
 #: src/constants.ts:202
 msgid "Спорт, велотрекеры и фитнес (Strava, Garmin Connect, Zwift, Flashscore)"
 msgstr ""
+"Спорт, велотрекеры и фитнес (Strava, Garmin Connect, Zwift, Flashscore)"
 
 #: src/constants.ts:135
 msgid "Стратегии и авиасимуляторы (Paradox, Civ, MSFS)"
-msgstr ""
+msgstr "Стратегии и авиасимуляторы (Paradox, Civ, MSFS)"
 
 #: src/constants.ts:171
 msgid ""
 "ТВ-приставки и медиаплееры (Apple TV, Android TV, Shield, Fire TV, Roku)"
 msgstr ""
+"ТВ-приставки и медиаплееры (Apple TV, Android TV, Shield, Fire TV, Roku)"
 
 #: src/constants.ts:215
 msgid "Телеметрия Windows (Block)"
-msgstr ""
+msgstr "Телеметрия Windows (Block)"
 
 #: src/constants.ts:214
 msgid "Телеметрия смартфонов и мобильных SDK (Block)"
-msgstr ""
+msgstr "Телеметрия смартфонов и мобильных SDK (Block)"
 
 #: src/constants.ts:51
 msgid "Только из РФ (Direct)"
-msgstr ""
+msgstr "Только из РФ (Direct)"
 
 #: src/constants.ts:204
 msgid "Торренты и трекеры"
-msgstr ""
+msgstr "Торренты и трекеры"
 
 #: src/constants.ts:39
 msgid "Украина (внутри)"
-msgstr ""
+msgstr "Украина (внутри)"
 
 #: src/constants.ts:173
 msgid "Умные автомобили и электрокары (LiXiang, Zeekr, BYD, Voyah, Tesla)"
-msgstr ""
+msgstr "Умные автомобили и электрокары (LiXiang, Zeekr, BYD, Voyah, Tesla)"
 
 #: src/constants.ts:168
 msgid "Умный дом и 3D-печать (Home Assistant, Bambu Lab, Tuya, Aqara)"
-msgstr ""
+msgstr "Умный дом и 3D-печать (Home Assistant, Bambu Lab, Tuya, Aqara)"
 
 #: src/constants.ts:134
 msgid "Файтинги и симрейсинг (MK1, Tekken 8, SF6, iRacing)"
-msgstr ""
+msgstr "Файтинги и симрейсинг (MK1, Tekken 8, SF6, iRacing)"
 
 #: src/views/section.ts:5196
 msgid "Фиолет"
@@ -31783,11 +32519,11 @@ msgstr "Purple (Violet) — #4c1d95"
 
 #: src/constants.ts:213
 msgid "Фишинг, скам и вредоносные сайты (Block)"
-msgstr ""
+msgstr "Фишинг, скам и вредоносные сайты (Block)"
 
 #: src/constants.ts:200
 msgid "Фриланс и удалённая работа (Upwork, Fiverr, Toptal, Deel, Payoneer)"
-msgstr ""
+msgstr "Фриланс и удалённая работа (Upwork, Fiverr, Toptal, Deel, Payoneer)"
 
 #: src/views/section.ts:5151
 msgid "Цвет текста префикса"
@@ -31799,7 +32535,7 @@ msgstr "Prefix background color"
 
 #: src/constants.ts:174
 msgid "Центры сертификации SSL/TLS (CA)"
-msgstr ""
+msgstr "Центры сертификации SSL/TLS (CA)"
 
 #: src/views/section.ts:5198
 msgid "Циан"
@@ -31843,7 +32579,7 @@ msgstr "● Высокий пинг"
 
 #: src/tachyon/tabs/diagnostic/partials/renderServiceCheckModal.ts:167
 msgid "⚠ мимо прокси"
-msgstr ""
+msgstr "⚠ мимо прокси"
 
 #: src/tachyon/connectionWizard.ts:1717
 msgid "✓ AmneziaWG / WireGuard config detected"
