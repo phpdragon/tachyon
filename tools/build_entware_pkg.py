@@ -15,7 +15,8 @@ import tarfile
 import time
 
 
-VIEW_EXTENSIONS = (".js", ".css", ".svg", ".json")
+VIEW_EXTENSIONS = (".js", ".js.gz", ".css", ".svg", ".json")
+VIEW_TEXT_EXTENSIONS = (".js", ".css", ".svg", ".json")
 LUCI_BASE_EXTENSIONS = (".js", ".css", ".svg", ".png", ".gif", ".woff2", ".json")
 LUCI_TEXT_EXTENSIONS = (".js", ".css", ".svg", ".json")
 
@@ -65,14 +66,24 @@ def _collect_view_assets(views_dir: str) -> list[tuple[str, bytes]]:
         return assets
     for root, dirs, files in os.walk(views_dir):
         dirs.sort()
+        file_set = set(files)
         for entry in sorted(files):
-            if not entry.lower().endswith(VIEW_EXTENSIONS):
+            lower = entry.lower()
+            if not lower.endswith(VIEW_EXTENSIONS):
+                continue
+            if (
+                entry.startswith("i18n_")
+                and entry.endswith(".js")
+                and f"{entry}.gz" in file_set
+            ):
                 continue
             full = os.path.join(root, entry)
             if os.path.isfile(full):
                 rel = os.path.relpath(full, views_dir).replace(os.sep, "/")
                 with open(full, "rb") as f:
-                    raw = f.read().replace(b"\r\n", b"\n")
+                    raw = f.read()
+                if lower.endswith(VIEW_TEXT_EXTENSIONS):
+                    raw = raw.replace(b"\r\n", b"\n")
                 assets.append((rel, raw))
     return sorted(assets, key=lambda item: item[0])
 

@@ -1868,6 +1868,30 @@ pub fn resolve_static_asset(rel_path: &str) -> Option<(PathBuf, &'static str, u6
     resolve_static_asset_in_roots(rel_path, &roots)
 }
 
+/// Resolve a static asset, preferring a precompressed `<rel_path>.gz` sibling when the client accepts gzip.
+/// Returns `(file_path, original_mime_type, size_bytes, etag, is_gzip)`.
+pub fn resolve_static_asset_with_gzip(
+    rel_path: &str,
+    accept_gzip: bool,
+) -> Option<(PathBuf, &'static str, u64, String, bool)> {
+    if accept_gzip {
+        let clean = rel_path
+            .split('?')
+            .next()
+            .unwrap_or(rel_path)
+            .trim_start_matches('/');
+        if !clean.is_empty() && !clean.ends_with(".gz") {
+            let gz_rel = format!("{clean}.gz");
+            if let Some((gz_path, _gz_mime, size, etag)) = resolve_static_asset(&gz_rel) {
+                let orig_mime = guess_mime_type(clean);
+                let gz_etag = format!("\"{}-gz\"", etag.trim_matches('"'));
+                return Some((gz_path, orig_mime, size, gz_etag, true));
+            }
+        }
+    }
+    resolve_static_asset(rel_path).map(|(p, mime, size, etag)| (p, mime, size, etag, false))
+}
+
 fn guess_mime_type(path: &str) -> &'static str {
     if path.ends_with(".js") {
         "application/javascript; charset=utf-8"

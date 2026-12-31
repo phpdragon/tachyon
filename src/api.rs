@@ -577,10 +577,12 @@ async fn handle_conn(
             .or_else(|| path.strip_prefix("/admin/translations/"))
         {
             let norm_lang = crate::store::normalize_ui_lang(lang);
+            let accept_gzip = parse_header(&head_str, "accept-encoding")
+                .is_some_and(|v| v.to_ascii_lowercase().contains("gzip"));
             if norm_lang != "en" {
                 let rel_asset = format!("resources/view/tachyon/i18n_{norm_lang}.js");
-                if let Some((file_path, mime, size, etag)) =
-                    ubus_bridge::resolve_static_asset(&rel_asset)
+                if let Some((file_path, mime, size, etag, is_gzip)) =
+                    ubus_bridge::resolve_static_asset_with_gzip(&rel_asset, accept_gzip)
                 {
                     let inm = parse_header(&head_str, "if-none-match");
                     if inm == Some(etag.as_str()) {
@@ -591,8 +593,16 @@ async fn handle_conn(
                     } else {
                         "public, max-age=300"
                     };
-                    return stream_static_file(&mut stream, &file_path, mime, size, &etag, cache_ctrl)
-                        .await;
+                    return stream_static_file_with_encoding(
+                        &mut stream,
+                        &file_path,
+                        mime,
+                        size,
+                        &etag,
+                        cache_ctrl,
+                        if is_gzip { Some("gzip") } else { None },
+                    )
+                    .await;
                 }
             }
             let etag = ubus_bridge::translations_etag(norm_lang);
@@ -7876,9 +7886,28 @@ async fn stream_static_file(
     etag: &str,
     cache_control: &str,
 ) -> anyhow::Result<()> {
+    stream_static_file_with_encoding(stream, path, content_type, size, etag, cache_control, None)
+        .await
+}
+
+async fn stream_static_file_with_encoding(
+    stream: &mut TcpStream,
+    path: &std::path::Path,
+    content_type: &str,
+    size: u64,
+    etag: &str,
+    cache_control: &str,
+    content_encoding: Option<&str>,
+) -> anyhow::Result<()> {
     let mut file = tokio::fs::File::open(path).await?;
+    let enc_hdr = match content_encoding {
+        Some(enc) if !enc.is_empty() => {
+            format!("Content-Encoding: {enc}\r\nVary: Accept-Encoding\r\n")
+        }
+        _ => String::new(),
+    };
     let head = format!(
-        "HTTP/1.1 200 OK\r\nContent-Type: {content_type}\r\nContent-Length: {size}\r\nETag: {etag}\r\nCache-Control: {cache_control}\r\nConnection: close\r\n\r\n"
+        "HTTP/1.1 200 OK\r\nContent-Type: {content_type}\r\nContent-Length: {size}\r\nETag: {etag}\r\nCache-Control: {cache_control}\r\n{enc_hdr}Connection: close\r\n\r\n"
     );
     stream.write_all(head.as_bytes()).await?;
     let mut chunk = [0u8; 8192];

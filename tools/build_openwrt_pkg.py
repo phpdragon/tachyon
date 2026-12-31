@@ -534,7 +534,15 @@ def _collect_view_assets(views_dir: str) -> list[tuple[str, bytes]]:
         return assets
     for root, dirs, files in os.walk(views_dir):
         dirs.sort()
+        file_set = set(files)
         for entry in sorted(files):
+            # Prefer precompressed i18n_<lang>.js.gz over uncompressed sibling to save router flash.
+            if (
+                entry.startswith("i18n_")
+                and entry.endswith(".js")
+                and f"{entry}.gz" in file_set
+            ):
+                continue
             full = os.path.join(root, entry)
             if os.path.isfile(full):
                 rel = os.path.relpath(full, views_dir).replace(os.sep, "/")
