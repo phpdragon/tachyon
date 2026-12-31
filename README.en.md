@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="README.md">Русский</a> · <b>English</b> · <a href="https://dushnilin.github.io/tachyon/en/">Docs Site</a> · <a href="docs/en/README.md">Markdown</a> · <a href="https://github.com/Dushnilin/tachyon-core">tachyon-core</a> · <a href="https://github.com/Dushnilin/tachyon-lists">tachyon-lists</a> · <a href="https://boosty.to/tachyon">Boosty</a></sub>
+  <sub><a href="README.md">简体中文</a> · <b>English</b> · <a href="README.ru.md">Русский</a> · <a href="https://dushnilin.github.io/tachyon/en/">Docs Site</a> · <a href="docs/en/README.md">Markdown</a> · <a href="https://github.com/Dushnilin/tachyon-core">tachyon-core</a> · <a href="https://github.com/Dushnilin/tachyon-lists">tachyon-lists</a> · <a href="https://boosty.to/tachyon">Boosty</a></sub>
 </p>
 
 ---

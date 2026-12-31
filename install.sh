@@ -5,7 +5,7 @@
 set -u
 
 INSTALLER_USER_AGENT="Tachyon-Installer/2.0"
-REPO_OWNER="rainsmen"
+REPO_OWNER="phpdragon"
 REPO_NAME="tachyon"
 CORE_REPO="Dushnilin/tachyon-core"
 LOG_FILE="/tmp/tachyon-install.log"
