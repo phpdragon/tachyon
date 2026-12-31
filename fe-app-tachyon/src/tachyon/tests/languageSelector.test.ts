@@ -361,11 +361,45 @@ describe('languageSelector', () => {
     expect(waitMock).toHaveBeenCalledWith('job-1', 'tachyon', 'set_language');
   });
 
-  it('exposes extensible language registry starting with English and Russian', () => {
-    expect(TACHYON_LANGUAGES.map((l) => l.code)).toEqual(['en', 'ru']);
+  it('detects Simplified and Traditional Chinese from luciLang and gettext probe', () => {
+    expect(
+      detectActiveLanguageCode({ i18nZhCnInstalled: true, luciLang: 'zh_cn' }),
+    ).toBe('zh_cn');
+    expect(
+      detectActiveLanguageCode({ i18nZhCnInstalled: true, luciLang: 'zh-CN' }),
+    ).toBe('zh_cn');
+    expect(
+      detectActiveLanguageCode({ i18nZhTwInstalled: true, luciLang: 'zh_tw' }),
+    ).toBe('zh_tw');
+    expect(
+      detectActiveLanguageCode({
+        i18nZhTwInstalled: true,
+        luciLang: 'zh-Hant',
+      }),
+    ).toBe('zh_tw');
+
+    (globalThis as unknown as { _: (s: string) => string })._ = (s: string) =>
+      s === 'Settings' ? '设置' : s;
+    expect(detectActiveLanguageCode({ luciLang: 'auto' })).toBe('zh_cn');
+
+    (globalThis as unknown as { _: (s: string) => string })._ = (s: string) =>
+      s === 'Settings' ? '設定' : s;
+    expect(detectActiveLanguageCode({ luciLang: 'auto' })).toBe('zh_tw');
+  });
+
+  it('exposes extensible language registry with English, Simplified Chinese, Traditional Chinese, and Russian', () => {
+    expect(TACHYON_LANGUAGES.map((l) => l.code)).toEqual([
+      'en',
+      'zh_cn',
+      'zh_tw',
+      'ru',
+    ]);
     expect(TACHYON_LANGUAGES[0].requiresPackage).toBe(false);
-    expect(TACHYON_LANGUAGES[1].requiresPackage).toBe(true);
-    expect(TACHYON_LANGUAGES[0].flagSvg).toContain('<svg');
-    expect(TACHYON_LANGUAGES[1].flagSvg).toContain('<svg');
+    expect(TACHYON_LANGUAGES[1].requiresPackage).toBe(false);
+    expect(TACHYON_LANGUAGES[2].requiresPackage).toBe(false);
+    expect(TACHYON_LANGUAGES[3].requiresPackage).toBe(true);
+    for (const lang of TACHYON_LANGUAGES) {
+      expect(lang.flagSvg).toContain('<svg');
+    }
   });
 });
