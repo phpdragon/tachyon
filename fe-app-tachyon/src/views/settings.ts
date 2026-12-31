@@ -33,11 +33,21 @@ function _tr(ru, en) {
   const lang = (envLang || docLang).toLowerCase();
   const isRu =
     lang.startsWith('ru') ||
-    (typeof _ === 'function' &&
+    (!lang &&
+      typeof _ === 'function' &&
       (_('Status') === 'Статус' ||
         _('Overview') === 'Обзор' ||
         _('Save') === 'Сохранить'));
-  return isRu ? ru : en;
+  if (isRu) return ru;
+  try {
+    if (typeof _ === 'function') {
+      const translated = _(en);
+      if (translated) return translated;
+    }
+  } catch {
+    // ignore
+  }
+  return en;
 }
 
 function isCoreDuration(value) {
@@ -4593,6 +4603,23 @@ function createSettingsContent(section, capabilities) {
   routerNameOpt.remove = function (section_id) {
     uci.unset(UCI_PACKAGE, section_id, 'router_name');
   };
+
+  const regionOpt = section.taboption(
+    'navigation',
+    form.ListValue,
+    'region',
+    _tr('Регион маршрутизации', 'Routing Region'),
+    _tr(
+      'Определяет приоритетные пресеты мастера, региональные списки правил (.srs/.trs), резервный Bootstrap DNS и базовые пробы.',
+      'Selects regional quick-wizard presets, regional rulesets (.srs/.trs), fallback Bootstrap DNS, and baseline probes.',
+    ),
+  );
+  regionOpt.value('cn', _tr('Китай (CN)', 'China Mainland (CN)'));
+  regionOpt.value('ir', _tr('Иран (IR)', 'Iran (IR)'));
+  regionOpt.value('ru', _tr('Россия / СНГ (RU)', 'Russia / CIS (RU)'));
+  regionOpt.value('global', _tr('Глобальный / Другой', 'Global / Other'));
+  regionOpt.default = 'cn';
+  regionOpt.rmempty = false;
 
   const uiThemeOpt = section.taboption(
     'navigation',
@@ -11608,9 +11635,11 @@ function createSettingsContent(section, capabilities) {
       _('Language for AI Doctor diagnosis responses'),
     );
     o.depends('enable_ai_doctor', '1');
-    o.value('ru', 'Русский (Russian)');
+    o.value('zh_cn', '简体中文 (Simplified Chinese)');
+    o.value('zh_tw', '繁體中文 (Traditional Chinese)');
     o.value('en', 'English');
-    o.default = 'ru';
+    o.value('ru', 'Русский (Russian)');
+    o.default = 'zh_cn';
 
     o = section.taboption(
       'ai',

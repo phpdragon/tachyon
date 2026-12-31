@@ -1391,6 +1391,8 @@ export namespace Tachyon {
     tachyon_core_tailscale: 0 | 1;
     tachyon_core_cert_pin?: 0 | 1;
     i18n_ru_installed?: 0 | 1;
+    i18n_zh_cn_installed?: 0 | 1;
+    i18n_zh_tw_installed?: 0 | 1;
     luci_lang?: string;
     server_inbounds_enabled_count: number;
     platform_info?: PlatformInfo;

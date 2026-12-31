@@ -25,7 +25,9 @@ function getHeader(lang) {
     const translator = getGitUser('Automatically generated').name;
     const pluralForms = lang === 'ru'
         ? 'nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);'
-        : 'nplurals=2; plural=(n != 1);';
+        : lang.startsWith('zh')
+            ? 'nplurals=1; plural=0;'
+            : 'nplurals=2; plural=(n != 1);';
 
     return [
         `# ${lang.toUpperCase()} translations for TACHYON package.`,

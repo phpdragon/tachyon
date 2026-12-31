@@ -147,7 +147,8 @@ pub struct UnlockProbeEntry {
 }
 
 fn is_en_lang(lang: &str) -> bool {
-    lang.trim().eq_ignore_ascii_case("en")
+    let norm = lang.trim().to_ascii_lowercase();
+    !norm.is_empty() && !norm.starts_with("ru")
 }
 
 pub fn evaluate_odhcpd_ipv6_dns(dhcp_conf_raw: &str, odhcpd_present: bool) -> (bool, String) {
@@ -17672,6 +17673,10 @@ IP address       HW type     Flags       HW address            Mask     Device
         store.sections[0].enabled = true;
         store.sections[0].action = "proxy".to_string();
         store.sections[0].exclude_subnets = vec!["10.20.0.0/16".to_string()];
+        let excl_res_default = explain_route(&store, "192.168.1.50", "10.20.30.40", 443, "tcp");
+        assert_eq!(excl_res_default.matched_section, "Direct Route (Direct)");
+
+        store.settings.lang = "ru".to_string();
         let excl_res = explain_route(&store, "192.168.1.50", "10.20.30.40", 443, "tcp");
         assert_eq!(excl_res.matched_section, "Прямой маршрут (Direct)");
     }
@@ -17871,7 +17876,7 @@ IP address       HW type     Flags       HW address            Mask     Device
 
     #[test]
     fn test_route_explain_marks_missing_ruleset_content_undetermined() {
-        let store = RouterStoreData {
+        let mut store = RouterStoreData {
             sections: vec![RoutingSection {
                 id: "sec_proxy_573".to_string(),
                 enabled: true,
@@ -17891,6 +17896,7 @@ IP address       HW type     Flags       HW address            Mask     Device
             }],
             ..Default::default()
         };
+        store.settings.lang = "ru".to_string();
 
         let res = explain_route(&store, "192.168.1.50", "rutracker.org", 443, "tcp");
         // содержимое списка прочитать нельзя — исход неопределённый, а не определённый Direct
@@ -19788,7 +19794,7 @@ IP address       HW type     Flags       HW address            Mask     Device
         let sub15_bad = report_bad
             .subsystems
             .iter()
-            .find(|s| s["name"] == "15. Проверка правил Firewall")
+            .find(|s| s["name"].as_str().is_some_and(|n| n.starts_with("15.")))
             .expect("subsystem 15 present");
         assert_eq!(sub15_bad["status"], "warn");
         assert!(

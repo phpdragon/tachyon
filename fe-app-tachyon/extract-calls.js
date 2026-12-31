@@ -39,43 +39,92 @@ for (const file of files) {
         file.endsWith('.tsx') ? ts.ScriptKind.TSX : ts.ScriptKind.TS,
     );
 
+    const addEntry = (key, node, ru = '') => {
+        const cleanKey = String(key || '').trim();
+        if (!cleanKey) return;
+        const line =
+            sourceFile.getLineAndCharacterOfPosition(node.getStart(sourceFile)).line + 1;
+        const location = `${relativePath}:${line}`;
+        if (!results[cleanKey]) {
+            results[cleanKey] = { call: cleanKey, key: cleanKey, places: [] };
+        }
+        const cleanRu = String(ru || '').trim();
+        if (cleanRu && !results[cleanKey].ru) {
+            results[cleanKey].ru = cleanRu;
+        }
+        results[cleanKey].places.push(location);
+    };
+
+    const BILINGUAL_EN_PROPS = new Set([
+        'titleEn',
+        'descEn',
+        'badgeEn',
+        'labelEn',
+        'shortEn',
+        'summaryEn',
+    ]);
+    const BILINGUAL_RU_MAP = {
+        titleEn: 'titleRu',
+        descEn: 'descRu',
+        badgeEn: 'badgeRu',
+        labelEn: 'labelRu',
+        shortEn: 'shortRu',
+        summaryEn: 'summaryRu',
+    };
+
     function visit(node) {
         if (ts.isCallExpression(node) && ts.isIdentifier(node.expression)) {
             const fnName = node.expression.text;
             if (fnName === '_' || fnName === 'translate') {
                 const arg = node.arguments[0];
                 if (arg && ts.isStringLiteral(arg)) {
-                    const key = arg.text.trim();
-                    if (key) {
-                        const line =
-                            sourceFile.getLineAndCharacterOfPosition(node.getStart(sourceFile))
-                                .line + 1;
-                        const location = `${relativePath}:${line}`;
-                        if (!results[key]) {
-                            results[key] = { call: key, key, places: [] };
-                        }
-                        results[key].places.push(location);
-                    }
+                    addEntry(arg.text, node);
                 }
-            } else if (fnName === 'tr') {
+            } else if (fnName === 'tr' || fnName === '_tr') {
                 const ruArg = node.arguments[0];
                 const enArg = node.arguments[1];
                 if (ruArg && enArg && ts.isStringLiteral(ruArg) && ts.isStringLiteral(enArg)) {
-                    const ru = ruArg.text.trim();
-                    const key = enArg.text.trim();
-                    if (key) {
-                        const line =
-                            sourceFile.getLineAndCharacterOfPosition(node.getStart(sourceFile))
-                                .line + 1;
-                        const location = `${relativePath}:${line}`;
-                        if (!results[key]) {
-                            results[key] = { call: key, key, places: [] };
+                    addEntry(enArg.text, node, ruArg.text);
+                }
+            }
+        } else if (ts.isObjectLiteralExpression(node)) {
+            const propMap = new Map();
+            for (const prop of node.properties) {
+                if (ts.isPropertyAssignment(prop) && (ts.isIdentifier(prop.name) || ts.isStringLiteral(prop.name))) {
+                    propMap.set(prop.name.text, prop.initializer);
+                }
+            }
+            for (const [propName, init] of propMap.entries()) {
+                if (BILINGUAL_EN_PROPS.has(propName) && ts.isStringLiteral(init)) {
+                    const ruInit = propMap.get(BILINGUAL_RU_MAP[propName]);
+                    const ruText = ruInit && ts.isStringLiteral(ruInit) ? ruInit.text : '';
+                    addEntry(init.text, init, ruText);
+                } else if (propName === 'tagsEn' && ts.isArrayLiteralExpression(init)) {
+                    const ruArr = propMap.get('tagsRu');
+                    init.elements.forEach((el, idx) => {
+                        if (ts.isStringLiteral(el)) {
+                            const ruEl =
+                                ruArr && ts.isArrayLiteralExpression(ruArr)
+                                    ? ruArr.elements[idx]
+                                    : null;
+                            const ruText = ruEl && ts.isStringLiteral(ruEl) ? ruEl.text : '';
+                            addEntry(el.text, el, ruText);
                         }
-                        if (ru && !results[key].ru) {
-                            results[key].ru = ru;
-                        }
-                        results[key].places.push(location);
-                    }
+                    });
+                }
+            }
+        } else if (
+            relativePath === 'src/constants.ts' &&
+            ts.isVariableDeclaration(node) &&
+            ts.isIdentifier(node.name) &&
+            (node.name.text === 'DOMAIN_LIST_OPTIONS' ||
+                node.name.text === 'DOMAIN_LIST_HINTS') &&
+            node.initializer &&
+            ts.isObjectLiteralExpression(node.initializer)
+        ) {
+            for (const prop of node.initializer.properties) {
+                if (ts.isPropertyAssignment(prop) && ts.isStringLiteral(prop.initializer)) {
+                    addEntry(prop.initializer.text, prop.initializer);
                 }
             }
         }

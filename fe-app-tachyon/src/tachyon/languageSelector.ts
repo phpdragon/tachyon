@@ -1,6 +1,7 @@
 import { TachyonShellMethods } from './methods/shell';
 import { showToast } from '../helpers/showToast';
 import { isTransientRpcError } from './helpers/isTransientRpcError';
+import { normalizeLanguageCode } from './helpers/i18n';
 import { renderCheckIcon } from '../icons';
 
 export interface TachyonLanguageOption {
@@ -22,6 +23,22 @@ export const TACHYON_LANGUAGES: TachyonLanguageOption[] = [
     flagSvg: `<svg viewBox="0 0 60 30" width="20" height="14" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,0.18);display:block;flex-shrink:0"><clipPath id="tachyon-uk-clip"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="tachyon-uk-diag"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#tachyon-uk-clip)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#tachyon-uk-diag)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>`,
   },
   {
+    code: 'zh_cn',
+    label: 'Simplified Chinese',
+    nativeLabel: '简体中文',
+    shortCode: '简中',
+    requiresPackage: false,
+    flagSvg: `<svg viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,0.18);display:block;flex-shrink:0"><rect width="60" height="40" fill="#DE2910"/><polygon points="10,4 11.76,9.42 17.46,9.42 12.85,12.77 14.61,18.18 10,14.83 5.39,18.18 7.15,12.77 2.54,9.42 8.24,9.42" fill="#FFDE00"/><circle cx="22" cy="5.5" r="1.4" fill="#FFDE00"/><circle cx="25" cy="9.5" r="1.4" fill="#FFDE00"/><circle cx="25" cy="14.5" r="1.4" fill="#FFDE00"/><circle cx="22" cy="18.5" r="1.4" fill="#FFDE00"/></svg>`,
+  },
+  {
+    code: 'zh_tw',
+    label: 'Traditional Chinese',
+    nativeLabel: '繁體中文',
+    shortCode: '繁中',
+    requiresPackage: false,
+    flagSvg: `<svg viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,0.18);display:block;flex-shrink:0"><rect width="60" height="40" fill="#2563EB"/><text x="30" y="27" text-anchor="middle" fill="#FFFFFF" font-family="system-ui,sans-serif" font-size="22" font-weight="700">繁</text></svg>`,
+  },
+  {
     code: 'ru',
     label: 'Russian',
     nativeLabel: 'Русский',
@@ -33,6 +50,8 @@ export const TACHYON_LANGUAGES: TachyonLanguageOption[] = [
 
 export interface UiLanguageCapabilities {
   i18nRuInstalled?: boolean;
+  i18nZhCnInstalled?: boolean;
+  i18nZhTwInstalled?: boolean;
   luciLang?: string;
 }
 
@@ -47,41 +66,27 @@ export function detectActiveLanguageCode(
         : {}
   ) as { L?: { env?: { lang?: string } } };
   const globalL = globalObj.L;
-  const rawEnvLang =
-    typeof globalL?.env?.lang === 'string'
-      ? globalL.env.lang.trim().toLowerCase()
+  const envLang = normalizeLanguageCode(globalL?.env?.lang);
+  const docLang =
+    typeof document !== 'undefined'
+      ? normalizeLanguageCode(document.documentElement?.lang)
       : '';
-  const envLang = rawEnvLang && rawEnvLang !== 'auto' ? rawEnvLang : '';
-  const rawDocLang =
-    typeof document !== 'undefined' &&
-    typeof document.documentElement?.lang === 'string'
-      ? document.documentElement.lang.trim().toLowerCase()
-      : '';
-  const docLang = rawDocLang && rawDocLang !== 'auto' ? rawDocLang : '';
-  const rawCapLang = (capabilities?.luciLang || '').trim().toLowerCase();
-  const capLang = rawCapLang && rawCapLang !== 'auto' ? rawCapLang : '';
+  const capLang = normalizeLanguageCode(capabilities?.luciLang);
   const luciLang = capLang || envLang || docLang;
   const ruInstalled = capabilities?.i18nRuInstalled !== false;
+  const zhCnInstalled = capabilities?.i18nZhCnInstalled !== false;
+  const zhTwInstalled = capabilities?.i18nZhTwInstalled !== false;
 
-  if (
-    luciLang === 'en' ||
-    luciLang.startsWith('en-') ||
-    luciLang.startsWith('en_')
-  ) {
-    return 'en';
-  }
-  if (
-    (luciLang === 'ru' ||
-      luciLang.startsWith('ru-') ||
-      luciLang.startsWith('ru_')) &&
-    ruInstalled
-  ) {
-    return 'ru';
-  }
+  if (luciLang === 'en') return 'en';
+  if (luciLang === 'zh_cn' && zhCnInstalled) return 'zh_cn';
+  if (luciLang === 'zh_tw' && zhTwInstalled) return 'zh_tw';
+  if (luciLang === 'ru' && ruInstalled) return 'ru';
 
   try {
     const probed = typeof _ === 'function' ? _('Settings') : 'Settings';
-    if (probed && probed !== 'Settings') {
+    if (probed === '设置' && zhCnInstalled) return 'zh_cn';
+    if (probed === '設定' && zhTwInstalled) return 'zh_tw';
+    if (probed && probed !== 'Settings' && ruInstalled) {
       return 'ru';
     }
   } catch {

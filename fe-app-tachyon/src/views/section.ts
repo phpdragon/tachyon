@@ -31,11 +31,21 @@ function _tr(ru, en) {
   const lang = (envLang || docLang).toLowerCase();
   const isRu =
     lang.startsWith('ru') ||
-    (typeof _ === 'function' &&
+    (!lang &&
+      typeof _ === 'function' &&
       (_('Status') === 'Статус' ||
         _('Overview') === 'Обзор' ||
         _('Save') === 'Сохранить'));
-  return isRu ? ru : en;
+  if (isRu) return ru;
+  try {
+    if (typeof _ === 'function') {
+      const translated = _(en);
+      if (translated) return translated;
+    }
+  } catch {
+    // ignore
+  }
+  return en;
 }
 
 const ACTION_PROVIDERS_AVAILABILITY_EVENT =

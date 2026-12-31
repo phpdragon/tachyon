@@ -576,28 +576,31 @@ async fn handle_conn(
             .strip_prefix("/cgi-bin/luci/admin/translations/")
             .or_else(|| path.strip_prefix("/admin/translations/"))
         {
-            if lang.starts_with("ru")
-                && let Some((file_path, mime, size, etag)) =
-                    ubus_bridge::resolve_static_asset("resources/view/tachyon/i18n_ru.js")
-            {
-                let inm = parse_header(&head_str, "if-none-match");
-                if inm == Some(etag.as_str()) {
-                    return send_not_modified(&mut stream, &etag).await;
+            let norm_lang = crate::store::normalize_ui_lang(lang);
+            if norm_lang != "en" {
+                let rel_asset = format!("resources/view/tachyon/i18n_{norm_lang}.js");
+                if let Some((file_path, mime, size, etag)) =
+                    ubus_bridge::resolve_static_asset(&rel_asset)
+                {
+                    let inm = parse_header(&head_str, "if-none-match");
+                    if inm == Some(etag.as_str()) {
+                        return send_not_modified(&mut stream, &etag).await;
+                    }
+                    let cache_ctrl = if query.contains("v=") {
+                        "public, max-age=31536000, immutable"
+                    } else {
+                        "public, max-age=300"
+                    };
+                    return stream_static_file(&mut stream, &file_path, mime, size, &etag, cache_ctrl)
+                        .await;
                 }
-                let cache_ctrl = if query.contains("v=") {
-                    "public, max-age=31536000, immutable"
-                } else {
-                    "public, max-age=300"
-                };
-                return stream_static_file(&mut stream, &file_path, mime, size, &etag, cache_ctrl)
-                    .await;
             }
-            let etag = ubus_bridge::translations_etag(lang);
+            let etag = ubus_bridge::translations_etag(norm_lang);
             let inm = parse_header(&head_str, "if-none-match");
             if inm == Some(etag) {
                 return send_not_modified(&mut stream, etag).await;
             }
-            let js = ubus_bridge::serve_translations_js(lang);
+            let js = ubus_bridge::serve_translations_js(norm_lang);
             let cache_ctrl = if query.contains("v=") {
                 "public, max-age=31536000, immutable"
             } else {
@@ -7674,17 +7677,23 @@ async fn send_json(stream: &mut TcpStream, status: u16, val: &Value) -> anyhow::
 
 #[cfg(feature = "parental")]
 async fn send_html_forbidden(stream: &mut TcpStream, lang: &str) -> anyhow::Result<()> {
-    let en = lang.trim().eq_ignore_ascii_case("en");
-    let (title, body_msg) = if en {
-        (
+    let (title, body_msg) = match crate::store::normalize_ui_lang(lang) {
+        "en" => (
             "Access Denied",
             "Access to the router management panel is blocked by Guest Mode policy.",
-        )
-    } else {
-        (
+        ),
+        "zh_cn" => (
+            "拒绝访问",
+            "根据访客模式策略，当前设备无权访问路由器管理面板。",
+        ),
+        "zh_tw" => (
+            "拒絕存取",
+            "根據訪客模式策略，目前裝置無權存取路由器管理面板。",
+        ),
+        _ => (
             "Доступ запрещён",
             "Доступ к панели управления роутером ограничен политикой гостевого режима.",
-        )
+        ),
     };
     let html = format!(
         "<!doctype html><html><head><meta charset=\"utf-8\"><title>{title}</title></head>\

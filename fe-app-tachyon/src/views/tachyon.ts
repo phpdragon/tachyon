@@ -1497,6 +1497,16 @@ const EntryPoint = {
           Number(data.i18n_ru_installed) === 1,
         );
       }
+      if (typeof data?.i18n_zh_cn_installed !== 'undefined') {
+        uiCapabilities.i18nZhCnInstalled = Boolean(
+          Number(data.i18n_zh_cn_installed) === 1,
+        );
+      }
+      if (typeof data?.i18n_zh_tw_installed !== 'undefined') {
+        uiCapabilities.i18nZhTwInstalled = Boolean(
+          Number(data.i18n_zh_tw_installed) === 1,
+        );
+      }
       if (
         typeof data?.luci_lang === 'string' &&
         data.luci_lang.trim() &&

@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Module from 'node:module';
+import zlib from 'node:zlib';
 import ts from 'typescript';
 import * as esbuild from 'esbuild';
 
@@ -148,10 +149,30 @@ async function buildViews() {
     }
   }
 
-  // ponytail: precompile locales/tachyon.ru.po into static i18n_ru.js so Rust binary drops 582 KB .rodata
-  const poPath = path.resolve(__dirname, 'locales/tachyon.ru.po');
-  const rawPo = await fs.readFile(poPath, 'utf8').catch(() => '');
-  if (rawPo) {
+  // Precompile all locales/tachyon.<lang>.po into static i18n_<lang>.js (+ .js.gz for compact router storage)
+  const localesDir = path.resolve(__dirname, 'locales');
+  const localeFiles = (await fs.readdir(localesDir).catch(() => []))
+    .filter((f) => /^tachyon\.[a-zA-Z0-9_]+\.po$/.test(f))
+    .sort();
+  let combinedLightJs = '';
+  if (isLightEdition) {
+    const outFiles = await fs.readdir(viewsOutDir);
+    const chunks = [];
+    for (const fname of outFiles) {
+      if (!fname.endsWith('.js') || /^i18n_[a-zA-Z0-9_]+\.js$/.test(fname)) continue;
+      chunks.push(await fs.readFile(path.join(viewsOutDir, fname), 'utf8'));
+    }
+    combinedLightJs = chunks.join('\n');
+  }
+
+  for (const poFile of localeFiles) {
+    const match = poFile.match(/^tachyon\.([a-zA-Z0-9_]+)\.po$/);
+    if (!match) continue;
+    const langCode = match[1].toLowerCase();
+    const poPath = path.join(localesDir, poFile);
+    const rawPo = await fs.readFile(poPath, 'utf8').catch(() => '');
+    if (!rawPo) continue;
+
     const trMap = {};
     let curId = null;
     let curStr = null;
@@ -189,19 +210,16 @@ async function buildViews() {
       }
     }
     flush();
+
     let finalTrMap = trMap;
     if (isLightEdition) {
-      const outFiles = await fs.readdir(viewsOutDir);
-      const chunks = [];
-      for (const fname of outFiles) {
-        if (!fname.endsWith('.js') || fname === 'i18n_ru.js') continue;
-        chunks.push(await fs.readFile(path.join(viewsOutDir, fname), 'utf8'));
-      }
-      const combinedJs = chunks.join('\n');
       finalTrMap = {};
       for (const [k, v] of Object.entries(trMap)) {
         const trimmed = k.trim();
-        if (combinedJs.includes(k) || (trimmed && combinedJs.includes(trimmed))) {
+        if (
+          combinedLightJs.includes(k) ||
+          (trimmed && combinedLightJs.includes(trimmed))
+        ) {
           finalTrMap[k] = v;
         }
       }
@@ -210,10 +228,16 @@ async function buildViews() {
       'window.TR = window.TR || {}; window.TR_RAW = ' +
       JSON.stringify(finalTrMap) +
       "; if (typeof sfh === 'function' && typeof trimws === 'function') { for (const [k, v] of Object.entries(window.TR_RAW)) { if (v) window.TR[sfh(trimws(k))] = v; } }\n";
-    const i18nOut = path.join(viewsOutDir, 'i18n_ru.js');
+    const i18nOut = path.join(viewsOutDir, `i18n_${langCode}.js`);
     const prevI18n = await fs.readFile(i18nOut, 'utf8').catch(() => null);
     if (prevI18n !== i18nJs) {
       await fs.writeFile(i18nOut, i18nJs, 'utf8');
+    }
+    const gzOut = `${i18nOut}.gz`;
+    const gzBytes = zlib.gzipSync(Buffer.from(i18nJs, 'utf8'), { level: 9 });
+    const prevGz = await fs.readFile(gzOut).catch(() => null);
+    if (!prevGz || !prevGz.equals(gzBytes)) {
+      await fs.writeFile(gzOut, gzBytes);
     }
   }
 

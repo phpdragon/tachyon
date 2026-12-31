@@ -16,6 +16,25 @@ export const LATENCY_TEST_URL_OPTIONS = [
 ];
 
 export const DOMAIN_LIST_OPTIONS = {
+  // China Mainland (MetaCubeX/meta-rules-dat .srs)
+  cn_direct_domains: 'China Mainland Domains (Direct)',
+  cn_direct_ip: 'China Mainland IPs / GeoIP CN (Direct)',
+  cn_proxy_foreign: 'Non-China Foreign Domains / Geolocation !CN (Proxy)',
+  cn_gfw: 'GFW Blocked Domains List (Proxy)',
+  cn_private: 'Private / LAN Domains (Direct)',
+  cn_private_ip: 'Private / LAN IPs (Direct)',
+  cn_apple_direct: 'Apple China CDN (Direct)',
+  cn_google_cn: 'Google China Services (Direct)',
+  cn_games_direct: 'China Game Servers & CDN (Direct)',
+  cn_ads_block: 'Global & China AdBlock — Category Ads All (Block)',
+  // Iran (chocolate4u/Iran-sing-box-rules .srs)
+  ir_direct_domains: 'Iran Local Domains (Direct)',
+  ir_direct_ip: 'Iran Local IPs / GeoIP IR (Direct)',
+  ir_category_direct: 'Iran Domestic Categories & Banking (Direct)',
+  ir_ads_block: 'Iran & Global Ads (Block)',
+  ir_malware_block: 'Iran & Global Malware Domains (Block)',
+  ir_phishing_block: 'Iran & Global Phishing Domains (Block)',
+  // Russia & CIS (Dushnilin/tachyon-lists .trs)
   russia_inside: 'Россия (внутри)',
   ukraine_inside: 'Украина (внутри)',
   belarus_inside: 'Беларусь (внутри)',
@@ -204,6 +223,38 @@ export const DOMAIN_LIST_OPTIONS = {
 };
 
 export const DOMAIN_LIST_HINTS: Record<string, string> = {
+  cn_direct_domains:
+    '[Route: Direct] China Mainland domains from MetaCubeX geosite-cn.srs (Alibaba, Tencent, Baidu, Bilibili, WeChat, banks, domestic portals)',
+  cn_direct_ip:
+    '[Route: Direct] China Mainland IP ranges from MetaCubeX geoip-cn.srs for bypassing local traffic without proxy',
+  cn_proxy_foreign:
+    '[Route: Proxy / VPN] Non-China foreign domains from MetaCubeX geolocation-!cn.srs (ideal for split/blacklist proxy routing in China)',
+  cn_gfw:
+    '[Route: Proxy / VPN] Classic GFW blocked domains from MetaCubeX gfw.srs (Google, YouTube, X, Telegram, Wikipedia, etc.)',
+  cn_private:
+    '[Route: Direct] Private and local network domain suffixes (MetaCubeX geosite-private.srs)',
+  cn_private_ip:
+    '[Route: Direct] Private and LAN IP CIDR ranges (MetaCubeX geoip-private.srs)',
+  cn_apple_direct:
+    '[Route: Direct] Apple China CDN and App Store download domains (MetaCubeX apple-cn.srs)',
+  cn_google_cn:
+    '[Route: Direct] Google services accessible directly in China Mainland (MetaCubeX google-cn.srs)',
+  cn_games_direct:
+    '[Route: Direct] Domestic Chinese gaming platforms and CDN servers (MetaCubeX category-games@cn.srs)',
+  cn_ads_block:
+    '[Route: Block] Comprehensive ad and tracker blocking list (MetaCubeX category-ads-all.srs)',
+  ir_direct_domains:
+    '[Route: Direct] Iranian domestic domains (.ir, local services, government portals) from Iran-sing-box-rules geosite-ir.srs',
+  ir_direct_ip:
+    '[Route: Direct] Iranian domestic IP ranges from Iran-sing-box-rules geoip-ir.srs',
+  ir_category_direct:
+    '[Route: Direct] Iranian banking, payment (Shaparak), e-commerce, and domestic categories (geosite-category-ir.srs)',
+  ir_ads_block:
+    '[Route: Block] Iranian and global advertising domains (Iran-sing-box-rules geosite-ads.srs)',
+  ir_malware_block:
+    '[Route: Block] Malware distribution domains (Iran-sing-box-rules geosite-malware.srs)',
+  ir_phishing_block:
+    '[Route: Block] Phishing and scam domains (Iran-sing-box-rules geosite-phishing.srs)',
   russia_inside:
     '[Маршрут: В Прокси / VPN или Desync] Сводный реестр ресурсов с ограничениями доступа в РФ (соцсети, СМИ, зарубежные платформы и геоблок)',
   ukraine_inside:
@@ -540,7 +591,15 @@ export const DNS_SERVERS_BY_PROTOCOL: Record<string, Record<string, string>> = {
     '86.54.11.12': '86.54.11.12 (DNS4EU Child)',
     '193.17.47.1': '193.17.47.1 (CZ.NIC ODVR)',
     '208.67.222.222': '208.67.222.222 (OpenDNS)',
-    '223.5.5.5': '223.5.5.5 (AliDNS)',
+    '223.5.5.5': '223.5.5.5 (AliDNS Primary — CN)',
+    '223.6.6.6': '223.6.6.6 (AliDNS Secondary — CN)',
+    '119.29.29.29': '119.29.29.29 (DNSPod / Tencent — CN)',
+    '1.12.12.12': '1.12.12.12 (DNSPod Secondary — CN)',
+    '114.114.114.114': '114.114.114.114 (114DNS — CN)',
+    '178.22.122.100': '178.22.122.100 (Shecan Primary — IR)',
+    '185.51.200.2': '185.51.200.2 (Shecan Secondary — IR)',
+    '10.202.10.10': '10.202.10.10 (Radar Game — IR)',
+    '10.202.10.202': '10.202.10.202 (403.online — IR)',
     '185.228.168.9': '185.228.168.9 (CleanBrowsing Security)',
     '77.88.8.8': '77.88.8.8 (Yandex)',
     '77.88.8.1': '77.88.8.1 (Yandex Secondary)',
@@ -588,7 +647,11 @@ export const DNS_SERVERS_BY_PROTOCOL: Record<string, Record<string, string>> = {
       '86.54.11.12 — child.joindns4.eu (DNS4EU Child)',
     'https://dns.dns-ai.ru/dns-query': '45.15.184.29 — dns.dns-ai.ru (DNS-AI)',
     'https://odvr.nic.cz/doh': '193.17.47.1 — odvr.nic.cz/doh (CZ.NIC ODVR)',
-    'https://dns.alidns.com/dns-query': '223.5.5.5 — dns.alidns.com (AliDNS)',
+    'https://dns.alidns.com/dns-query':
+      '223.5.5.5 — dns.alidns.com (AliDNS — CN)',
+    'https://doh.pub/dns-query': '1.12.12.12 — doh.pub (DNSPod / Tencent — CN)',
+    'https://free.shecan.ir/dns-query':
+      '178.22.122.100 — free.shecan.ir (Shecan — IR)',
     'https://doh.opendns.com/dns-query':
       '208.67.222.222 — doh.opendns.com (OpenDNS)',
     'https://doh.cleanbrowsing.org/doh/security-filter/':
@@ -635,7 +698,8 @@ export const DNS_SERVERS_BY_PROTOCOL: Record<string, Record<string, string>> = {
     'child.joindns4.eu': '86.54.11.12 — child.joindns4.eu (DNS4EU Child)',
     'dns.dns-ai.ru': '45.15.184.29 — dns.dns-ai.ru (DNS-AI)',
     'odvr.nic.cz': '193.17.47.1 — odvr.nic.cz (CZ.NIC ODVR)',
-    'dns.alidns.com': '223.5.5.5 — dns.alidns.com (AliDNS)',
+    'dns.alidns.com': '223.5.5.5 — dns.alidns.com (AliDNS — CN)',
+    'dot.pub': '1.12.12.12 — dot.pub (DNSPod / Tencent — CN)',
     'security-filter-dns.cleanbrowsing.org':
       '185.228.168.9 — security-filter-dns.cleanbrowsing.org (CleanBrowsing Security)',
     'family-filter-dns.cleanbrowsing.org':
@@ -680,9 +744,43 @@ export const BOOTSTRAP_DNS_SERVER_OPTIONS = {
   '86.54.11.100': '86.54.11.100 (DNS4EU)',
   '193.17.47.1': '193.17.47.1 (CZ.NIC ODVR)',
   '208.67.222.222': '208.67.222.222 (OpenDNS)',
-  '223.5.5.5': '223.5.5.5 (AliDNS)',
-  '77.88.8.8': '77.88.8.8 (Yandex DNS)',
-  '77.88.8.1': '77.88.8.1 (Yandex DNS)',
+  '223.5.5.5': '223.5.5.5 (AliDNS — CN)',
+  '223.6.6.6': '223.6.6.6 (AliDNS Secondary — CN)',
+  '119.29.29.29': '119.29.29.29 (DNSPod — CN)',
+  '1.12.12.12': '1.12.12.12 (DNSPod Secondary — CN)',
+  '114.114.114.114': '114.114.114.114 (114DNS — CN)',
+  '178.22.122.100': '178.22.122.100 (Shecan — IR)',
+  '185.51.200.2': '185.51.200.2 (Shecan Secondary — IR)',
+  '77.88.8.8': '77.88.8.8 (Yandex DNS — RU)',
+  '77.88.8.1': '77.88.8.1 (Yandex DNS — RU)',
 };
+
+export function getDomainListLabel(key: string): string {
+  const raw =
+    (DOMAIN_LIST_OPTIONS as Record<string, string>)[key] || String(key || '');
+  try {
+    if (typeof _ === 'function') {
+      const translated = _(raw);
+      if (translated) return translated;
+    }
+  } catch {
+    // ignore
+  }
+  return raw;
+}
+
+export function getDomainListHint(key: string): string {
+  const raw = DOMAIN_LIST_HINTS[key] || '';
+  if (!raw) return '';
+  try {
+    if (typeof _ === 'function') {
+      const translated = _(raw);
+      if (translated) return translated;
+    }
+  } catch {
+    // ignore
+  }
+  return raw;
+}
 
 export const COMMAND_TIMEOUT = 10000; // 10 seconds

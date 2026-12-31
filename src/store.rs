@@ -497,8 +497,65 @@ fn default_accent_theme() -> String {
     "blue".to_string()
 }
 
+/// Normalize a UI language code to one of the supported canonical identifiers:
+/// `"zh_cn"`, `"zh_tw"`, `"en"`, or `"ru"`.
+pub fn normalize_ui_lang(raw: &str) -> &'static str {
+    let norm = raw.trim().to_ascii_lowercase().replace('-', "_");
+    if norm == "en" || norm.starts_with("en_") {
+        "en"
+    } else if norm == "ru" || norm.starts_with("ru_") {
+        "ru"
+    } else if norm == "zh_tw"
+        || norm == "zh_hk"
+        || norm == "zh_mo"
+        || norm == "zh_hant"
+        || norm.starts_with("zh_hant_")
+        || norm == "tw"
+        || norm == "hk"
+    {
+        "zh_tw"
+    } else {
+        "zh_cn"
+    }
+}
+
+/// Convert a canonical UI language code to a BCP-47 HTML `lang` attribute value.
+pub fn html_lang_attr(lang: &str) -> &'static str {
+    match normalize_ui_lang(lang) {
+        "en" => "en",
+        "ru" => "ru",
+        "zh_tw" => "zh-TW",
+        _ => "zh-CN",
+    }
+}
+
+/// Convert a canonical UI language code to an OpenWrt LuCI `luci.main.lang` code.
+pub fn luci_uci_lang_code(lang: &str) -> &'static str {
+    match normalize_ui_lang(lang) {
+        "en" => "en",
+        "ru" => "ru",
+        "zh_tw" => "zh-tw",
+        _ => "zh-cn",
+    }
+}
+
+/// Normalize a routing region identifier to `"cn"`, `"ir"`, `"ru"`, or `"global"`.
+pub fn normalize_region(raw: &str) -> &'static str {
+    match raw.trim().to_ascii_lowercase().as_str() {
+        "cn" | "china" | "zh" | "zh_cn" | "zh-cn" => "cn",
+        "ir" | "iran" | "fa" | "fa_ir" => "ir",
+        "ru" | "russia" | "cis" => "ru",
+        "global" | "intl" | "international" | "other" => "global",
+        _ => "cn",
+    }
+}
+
 fn default_lang() -> String {
-    "ru".to_string()
+    "zh_cn".to_string()
+}
+
+fn default_region() -> String {
+    "cn".to_string()
 }
 
 fn default_dashboard_preset() -> String {
@@ -1493,12 +1550,33 @@ fn default_probe_threshold() -> u32 {
     3
 }
 
+pub fn default_whitelist_baseline_targets_for_region(region: &str) -> Vec<String> {
+    match normalize_region(region) {
+        "cn" => vec![
+            "223.5.5.5:443".to_string(),
+            "www.baidu.com:443".to_string(),
+            "connect.rom.miui.com:443".to_string(),
+        ],
+        "ir" => vec![
+            "aparat.com:443".to_string(),
+            "digikala.com:443".to_string(),
+            "shaparak.ir:443".to_string(),
+        ],
+        "global" => vec![
+            "1.1.1.1:443".to_string(),
+            "8.8.8.8:443".to_string(),
+            "captive.apple.com:443".to_string(),
+        ],
+        _ => vec![
+            "77.88.8.8:443".to_string(),
+            "vk.com:443".to_string(),
+            "yandex.ru:443".to_string(),
+        ],
+    }
+}
+
 pub fn default_whitelist_baseline_targets() -> Vec<String> {
-    vec![
-        "77.88.8.8:443".to_string(),
-        "vk.com:443".to_string(),
-        "yandex.ru:443".to_string(),
-    ]
+    default_whitelist_baseline_targets_for_region("ru")
 }
 
 pub fn default_whitelist_restricted_targets() -> Vec<String> {
@@ -1993,6 +2071,8 @@ pub struct GlobalSettings {
     pub accent_theme: String,
     #[serde(default = "default_lang")]
     pub lang: String,
+    #[serde(default = "default_region")]
+    pub region: String,
     #[serde(default = "default_tab_name")]
     pub default_tab: String,
     #[serde(default = "default_dashboard_preset")]
@@ -2591,7 +2671,8 @@ impl Default for GlobalSettings {
             sidebar_pos: "left".to_string(),
             sidebar_collapsed: false,
             accent_theme: "blue".to_string(),
-            lang: "ru".to_string(),
+            lang: "zh_cn".to_string(),
+            region: "cn".to_string(),
             default_tab: "dashboard".to_string(),
             dashboard_preset: "standard".to_string(),
             dashboard_widgets_json: String::new(),
@@ -2814,7 +2895,7 @@ impl Default for GlobalSettings {
             ai_doctor_model: "deepseek-chat".to_string(),
             ai_doctor_api_key: String::new(),
             ai_doctor_custom_url: String::new(),
-            ai_doctor_lang: "ru".to_string(),
+            ai_doctor_lang: "zh_cn".to_string(),
             ai_proxy_health_enabled: true,
             ai_proxy_health_interval: 60,
             ai_proxy_health_fail_threshold: 3,
@@ -8026,7 +8107,10 @@ impl RouterStoreData {
                         self.settings.accent_theme = v.to_string();
                     }
                     if let Some(v) = b.opt("lang").or_else(|| b.opt("language")) {
-                        self.settings.lang = v.to_string();
+                        self.settings.lang = normalize_ui_lang(v).to_string();
+                    }
+                    if let Some(v) = b.opt("region") {
+                        self.settings.region = normalize_region(v).to_string();
                     }
                     if let Some(v) = b.opt("default_tab") {
                         self.settings.default_tab = v.to_string();

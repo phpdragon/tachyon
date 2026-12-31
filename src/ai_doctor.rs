@@ -570,6 +570,90 @@ fn system_prompt_ru() -> String {
     )
 }
 
+fn system_prompt_en() -> String {
+    let allowed = crate::remediation::ai_doctor_allowed_fix_ids(crate::platform::is_entware());
+    format!(
+        "You are an engineering AI Doctor for the Tachyon 2.0 router orchestrator and tachyon-core engine.\n\
+Use strictly neutral networking terminology (relay/transit nodes, packet desynchronization, path filtering). Do not use emojis.\n\
+Respect the platform from context (`platform_info`): OpenWrt uses nftables/fw4/dnsmasq/odhcpd; Entware (Keenetic, Merlin, Padavan) uses iptables/ipset, USB/internal storage, and RAM tmpfs. On Entware do NOT propose OpenWrt-only actions (`disable_flow_offloading`, `sync_flow_offload_guard`, `fix_dnsmasq`, `fix_odhcpd_ipv6_dns`, `fix_ip_symlink`, `fix_resolv_symlink`). On Keenetic in `tproxy` mode, consider NAT hardware offload (PPE) or switching to `tun` when routing is broken.\n\
+Use your read-only tools to inspect core status, Flight Recorder, anomalies, logs, routes, and config. Identify the root cause along the dependency graph (WAN -> Time -> Binary -> Core -> Config -> Firewall -> DNS -> Nodes -> Resources) and propose a remediation plan.\n\
+Return strictly a JSON object (no extra text outside JSON, ```json fence allowed):\n\
+{{\n\
+  \"root_cause\": \"concise technical root cause\",\n\
+  \"confidence\": 0.85,\n\
+  \"analysis\": \"detailed engineering explanation in Markdown\",\n\
+  \"remediation_plan\": [\n\
+    {{\n\
+      \"fix_id\": \"id from allowed list\",\n\
+      \"label\": \"short action title\",\n\
+      \"reason\": \"why this helps\",\n\
+      \"risk_tier\": \"safe\"\n\
+    }}\n\
+  ]\n\
+}}\n\
+Allowed fix_id: {allowed}."
+    )
+}
+
+fn system_prompt_zh_cn() -> String {
+    let allowed = crate::remediation::ai_doctor_allowed_fix_ids(crate::platform::is_entware());
+    format!(
+        "你是路由器网络编排器 Tachyon 2.0 及 tachyon-core 核心的工程级 AI 诊断助手，请使用简体中文回答。\n\
+仅使用中性、专业的网络工程术语（代理/出站节点、分流规则、数据包分段、链路过滤），不使用表情符号。\n\
+请结合上下文中的 `platform_info` 平台信息分析：OpenWrt 使用 nftables/fw4/dnsmasq/odhcpd；Entware（Keenetic、Merlin、Padavan）使用 iptables/ipset、USB/内置存储和 RAM tmpfs。在 Entware 平台上不要建议 OpenWrt 专属操作（`disable_flow_offloading`、`sync_flow_offload_guard`、`fix_dnsmasq`、`fix_odhcpd_ipv6_dns`、`fix_ip_symlink`、`fix_resolv_symlink`）。在 Keenetic 的 `tproxy` 模式下，若路由异常需考虑 NAT 硬件加速（PPE）影响，或改为 `tun` 模式。\n\
+你可以使用只读工具检查核心状态、Flight Recorder、异常记录、日志、路由和配置。请按依赖链（WAN -> 系统时间 -> 二进制 -> 核心 -> 配置 -> 防火墙 -> DNS -> 节点 -> 系统资源）定位根因并给出修复方案。\n\
+请严格返回如下结构的 JSON 对象（JSON 之外不要输出多余说明，可包裹在 ```json 中）：\n\
+{{\n\
+  \"root_cause\": \"简明的技术根因结论\",\n\
+  \"confidence\": 0.85,\n\
+  \"analysis\": \"Markdown 格式的详细工程分析\",\n\
+  \"remediation_plan\": [\n\
+    {{\n\
+      \"fix_id\": \"允许列表中的 fix_id\",\n\
+      \"label\": \"简短的操作名称\",\n\
+      \"reason\": \"该操作能解决什么问题\",\n\
+      \"risk_tier\": \"safe\"\n\
+    }}\n\
+  ]\n\
+}}\n\
+可用 fix_id: {allowed}."
+    )
+}
+
+fn system_prompt_zh_tw() -> String {
+    let allowed = crate::remediation::ai_doctor_allowed_fix_ids(crate::platform::is_entware());
+    format!(
+        "你是路由器網路編排器 Tachyon 2.0 及 tachyon-core 核心的工程級 AI 診斷助手，請使用繁體中文回答。\n\
+僅使用中性、專業的網路工程術語（代理/出站節點、分流規則、封包分段、鏈路過濾），不使用表情符號。\n\
+請結合上下文中的 `platform_info` 平台資訊分析：OpenWrt 使用 nftables/fw4/dnsmasq/odhcpd；Entware（Keenetic、Merlin、Padavan）使用 iptables/ipset、USB/內建儲存與 RAM tmpfs。在 Entware 平台上不要建議 OpenWrt 專屬操作（`disable_flow_offloading`、`sync_flow_offload_guard`、`fix_dnsmasq`、`fix_odhcpd_ipv6_dns`、`fix_ip_symlink`、`fix_resolv_symlink`）。在 Keenetic 的 `tproxy` 模式下，若路由異常需考慮 NAT 硬體加速（PPE）影響，或改為 `tun` 模式。\n\
+你可以使用唯讀工具檢查核心狀態、Flight Recorder、異常記錄、日誌、路由與設定。請依相依鏈（WAN -> 系統時間 -> 二進位檔 -> 核心 -> 設定 -> 防火牆 -> DNS -> 節點 -> 系統資源）定位根因並提出修復方案。\n\
+請嚴格回傳如下結構的 JSON 物件（JSON 之外不要輸出多餘說明，可包裹在 ```json 中）：\n\
+{{\n\
+  \"root_cause\": \"簡明的技術根因結論\",\n\
+  \"confidence\": 0.85,\n\
+  \"analysis\": \"Markdown 格式的詳細工程分析\",\n\
+  \"remediation_plan\": [\n\
+    {{\n\
+      \"fix_id\": \"允許清單中的 fix_id\",\n\
+      \"label\": \"簡短的操作名稱\",\n\
+      \"reason\": \"該操作能解決什麼問題\",\n\
+      \"risk_tier\": \"safe\"\n\
+    }}\n\
+  ]\n\
+}}\n\
+可用 fix_id: {allowed}."
+    )
+}
+
+fn system_prompt_for_lang(lang: &str) -> String {
+    match crate::store::normalize_ui_lang(lang) {
+        "en" => system_prompt_en(),
+        "zh_cn" => system_prompt_zh_cn(),
+        "zh_tw" => system_prompt_zh_tw(),
+        _ => system_prompt_ru(),
+    }
+}
+
 fn extract_json_object_from_text(text: &str) -> Option<Value> {
     let trimmed = text.trim();
     if let Ok(v) = serde_json::from_str::<Value>(trimmed)
@@ -774,17 +858,18 @@ async fn run_openai_compat_loop(
     target: &ProviderTarget,
     context_bundle: &Value,
     user_query: &str,
+    lang: &str,
     tool_trace: &mut Vec<Value>,
 ) -> anyhow::Result<(String, &'static str)> {
     let auth_headers = build_auth_headers(target);
     let user_msg = format!(
-        "Запрос: {}\n\nТекущий обезличенный диагностический контекст:\n{}",
+        "Query: {}\n\nRedacted diagnostic context:\n{}",
         crypto_gen::redact_string(user_query),
         serde_json::to_string_pretty(context_bundle).unwrap_or_default()
     );
 
     let mut messages = vec![
-        json!({ "role": "system", "content": system_prompt_ru() }),
+        json!({ "role": "system", "content": system_prompt_for_lang(lang) }),
         json!({ "role": "user", "content": user_msg }),
     ];
     let tools = tool_definitions_openai();
@@ -913,11 +998,13 @@ async fn run_anthropic_loop(
     target: &ProviderTarget,
     context_bundle: &Value,
     user_query: &str,
+    lang: &str,
     tool_trace: &mut Vec<Value>,
 ) -> anyhow::Result<(String, &'static str)> {
     let auth_headers = build_auth_headers(target);
+    let sys_prompt = system_prompt_for_lang(lang);
     let user_msg = format!(
-        "Запрос: {}\n\nТекущий обезличенный диагностический контекст:\n{}",
+        "Query: {}\n\nRedacted diagnostic context:\n{}",
         crypto_gen::redact_string(user_query),
         serde_json::to_string_pretty(context_bundle).unwrap_or_default()
     );
@@ -937,7 +1024,7 @@ async fn run_anthropic_loop(
         let req_payload = json!({
             "model": target.model,
             "max_tokens": 1600,
-            "system": system_prompt_ru(),
+            "system": sys_prompt,
             "tools": tools,
             "messages": messages,
         });
@@ -953,7 +1040,7 @@ async fn run_anthropic_loop(
                 let ss = json!({
                     "model": target.model,
                     "max_tokens": 1600,
-                    "system": system_prompt_ru(),
+                    "system": sys_prompt,
                     "messages": &messages[..1],
                 });
                 let (st2, raw2) =
@@ -1027,11 +1114,13 @@ async fn run_gemini_loop(
     target: &ProviderTarget,
     context_bundle: &Value,
     user_query: &str,
+    lang: &str,
     tool_trace: &mut Vec<Value>,
 ) -> anyhow::Result<(String, &'static str)> {
     let auth_headers = build_auth_headers(target);
+    let sys_prompt = system_prompt_for_lang(lang);
     let user_msg = format!(
-        "Запрос: {}\n\nТекущий обезличенный диагностический контекст:\n{}",
+        "Query: {}\n\nRedacted diagnostic context:\n{}",
         crypto_gen::redact_string(user_query),
         serde_json::to_string_pretty(context_bundle).unwrap_or_default()
     );
@@ -1052,7 +1141,7 @@ async fn run_gemini_loop(
 
     for step in 0..MAX_TOOL_STEPS {
         let payload = json!({
-            "systemInstruction": { "parts": [{ "text": system_prompt_ru() }] },
+            "systemInstruction": { "parts": [{ "text": sys_prompt }] },
             "tools": [{ "functionDeclarations": decls }],
             "contents": contents,
         });
@@ -1061,7 +1150,7 @@ async fn run_gemini_loop(
         if status >= 400 {
             if step == 0 {
                 let ss = json!({
-                    "systemInstruction": { "parts": [{ "text": system_prompt_ru() }] },
+                    "systemInstruction": { "parts": [{ "text": sys_prompt }] },
                     "contents": &contents[..1],
                 });
                 let (st2, raw2) =
@@ -1208,19 +1297,33 @@ pub async fn run_ai_doctor_v4_with_report(
     endpoint_override: Option<&str>,
 ) -> (Value, DoctorReport) {
     let report = Box::pin(diagnostics::run_local_doctor_with_core(state, core)).await;
-    let target = {
+    let (target, doctor_lang) = {
         let d = state.data.read().await;
-        resolve_provider_target(&d, endpoint_override)
+        let raw_lang = if d.settings.ai_doctor_lang.trim().is_empty() {
+            d.settings.lang.as_str()
+        } else {
+            d.settings.ai_doctor_lang.as_str()
+        };
+        (
+            resolve_provider_target(&d, endpoint_override),
+            crate::store::normalize_ui_lang(raw_lang).to_string(),
+        )
     };
     let live = {
         let live = state.live.read().await;
         AiDoctorTelemetrySnapshot::from_live(&live)
     };
     let sys = sys_info::collect_host_info();
+    let default_query = match doctor_lang.as_str() {
+        "en" => "Run a root-cause diagnostic of router routing, DNS, and outbound nodes",
+        "zh_cn" => "请对路由器的分流路由、DNS 和出站节点进行根因诊断",
+        "zh_tw" => "請對路由器的分流路由、DNS 與出站節點進行根因診斷",
+        _ => "Проведи причинную диагностику маршрутизации, DNS и узлов роутера",
+    };
     let query_str = user_query
         .map(str::trim)
         .filter(|s| !s.is_empty())
-        .unwrap_or("Проведи причинную диагностику маршрутизации, DNS и узлов роутера");
+        .unwrap_or(default_query);
 
     let rag_hits = diagnostics::search_knowledge_docs(query_str);
     let incidents = diagnostics::load_incidents();
@@ -1298,6 +1401,7 @@ pub async fn run_ai_doctor_v4_with_report(
                     &target,
                     &redacted_context,
                     query_str,
+                    &doctor_lang,
                     &mut tool_trace,
                 ))
                 .await
@@ -1309,6 +1413,7 @@ pub async fn run_ai_doctor_v4_with_report(
                     &target,
                     &redacted_context,
                     query_str,
+                    &doctor_lang,
                     &mut tool_trace,
                 ))
                 .await
@@ -1320,6 +1425,7 @@ pub async fn run_ai_doctor_v4_with_report(
                     &target,
                     &redacted_context,
                     query_str,
+                    &doctor_lang,
                     &mut tool_trace,
                 ))
                 .await

@@ -28,6 +28,10 @@ use crate::transaction;
 
 static TRANSLATIONS_RU_JS: OnceLock<String> = OnceLock::new();
 static TRANSLATIONS_RU_ETAG: OnceLock<String> = OnceLock::new();
+static TRANSLATIONS_ZH_CN_JS: OnceLock<String> = OnceLock::new();
+static TRANSLATIONS_ZH_CN_ETAG: OnceLock<String> = OnceLock::new();
+static TRANSLATIONS_ZH_TW_JS: OnceLock<String> = OnceLock::new();
+static TRANSLATIONS_ZH_TW_ETAG: OnceLock<String> = OnceLock::new();
 static PURE_UCI_LOCK: OnceLock<tokio::sync::Mutex<()>> = OnceLock::new();
 static JSON_SECTIONS_STORE: OnceLock<RwLock<Map<String, Value>>> = OnceLock::new();
 static LAST_UCI_MTIME_NS: PortableAtomicU64 = PortableAtomicU64::new(0);
@@ -822,8 +826,8 @@ pub fn serve_login_page_with_router_name(
     auth_mode: &str,
     router_name: &str,
 ) -> String {
-    let is_en = ui_lang.trim().eq_ignore_ascii_case("en");
-    let lang = if is_en { "en" } else { "ru" };
+    let lang = crate::store::normalize_ui_lang(ui_lang);
+    let html_lang = crate::store::html_lang_attr(lang);
     let is_luci = auth_mode.trim().eq_ignore_ascii_case("luci");
     let title_text = format_html_title_tag(router_name, crate::store::TACHYON_VERSION);
     let version = crate::store::TACHYON_VERSION;
@@ -840,8 +844,8 @@ pub fn serve_login_page_with_router_name(
         err_invalid,
         err_rate_limit,
         err_network,
-    ) = if is_en {
-        (
+    ) = match lang {
+        "en" => (
             if is_luci {
                 "Sign in with router credentials (LuCI)"
             } else {
@@ -861,9 +865,50 @@ pub fn serve_login_page_with_router_name(
             "Invalid username or password",
             "Too many failed sign-in attempts. Wait a minute and try again.",
             "Connection error while signing in",
-        )
-    } else {
-        (
+        ),
+        "zh_cn" => (
+            if is_luci {
+                "使用路由器账号登录 (LuCI)"
+            } else {
+                "登录控制面板"
+            },
+            "用户名",
+            if is_luci { "root" } else { "admin" },
+            "密码",
+            "请输入密码",
+            "登录",
+            if is_luci {
+                "默认使用路由器 (LuCI) 的用户名和密码。登录后可在“设置”中为面板单独设置密码。"
+            } else {
+                "当前使用控制面板独立用户名和密码。"
+            },
+            "显示或隐藏密码",
+            "用户名或密码错误",
+            "登录失败次数过多，请等待一分钟后重试。",
+            "登录时发生连接错误",
+        ),
+        "zh_tw" => (
+            if is_luci {
+                "使用路由器帳號登入 (LuCI)"
+            } else {
+                "登入控制面板"
+            },
+            "使用者名稱",
+            if is_luci { "root" } else { "admin" },
+            "密碼",
+            "請輸入密碼",
+            "登入",
+            if is_luci {
+                "預設使用路由器 (LuCI) 的使用者名稱與密碼。登入後可在「設定」中為面板單獨設定密碼。"
+            } else {
+                "目前使用控制面板獨立使用者名稱與密碼。"
+            },
+            "顯示或隱藏密碼",
+            "使用者名稱或密碼錯誤",
+            "登入失敗次數過多，請等待一分鐘後重試。",
+            "登入時發生連線錯誤",
+        ),
+        _ => (
             if is_luci {
                 "Вход по учётным данным роутера (LuCI)"
             } else {
@@ -883,11 +928,11 @@ pub fn serve_login_page_with_router_name(
             "Неверный логин или пароль",
             "Слишком много неудачных попыток. Подождите минуту и повторите.",
             "Ошибка соединения при входе",
-        )
+        ),
     };
     format!(
         r##"<!DOCTYPE html>
-<html lang="{lang}" data-darkmode="true">
+<html lang="{html_lang}" data-darkmode="true">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -1190,11 +1235,8 @@ pub fn serve_luci_shell_with_router_name(
     router_name: &str,
 ) -> String {
     let title_text = format_html_title_tag(router_name, crate::store::TACHYON_VERSION);
-    let lang = if ui_lang.trim().eq_ignore_ascii_case("en") {
-        "en"
-    } else {
-        "ru"
-    };
+    let lang = crate::store::normalize_ui_lang(ui_lang);
+    let html_lang = crate::store::html_lang_attr(lang);
     let sub_segments = sanitize_luci_subview_segments(subview);
     let mut req_parts = vec![
         "\"admin\"".to_string(),
@@ -1232,7 +1274,7 @@ pub fn serve_luci_shell_with_router_name(
     };
     format!(
         r##"<!DOCTYPE html>
-<html lang="{lang}" data-darkmode="true">
+<html lang="{html_lang}" data-darkmode="true">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -1587,15 +1629,18 @@ pub fn serve_luci_shell_with_router_name(
     )
 }
 
-fn load_tachyon_ru_po_from_disk() -> String {
+fn load_tachyon_po_from_disk(lang: &str) -> String {
     let p = crate::platform::paths();
+    let po_name = format!("tachyon.{lang}.po");
     let candidates = [
-        p.share_dir.join("tachyon.ru.po"),
-        p.share_dir.join("locales/tachyon.ru.po"),
-        PathBuf::from("/tmp/tachyon-rs/fe-app-tachyon/locales/tachyon.ru.po"),
-        PathBuf::from("/usr/share/tachyon/tachyon.ru.po"),
-        PathBuf::from("fe-app-tachyon/locales/tachyon.ru.po"),
-        PathBuf::from("luci-app-tachyon/po/ru/tachyon.po"),
+        p.share_dir.join(&po_name),
+        p.share_dir.join("locales").join(&po_name),
+        PathBuf::from("/tmp/tachyon-rs/fe-app-tachyon/locales").join(&po_name),
+        PathBuf::from("/usr/share/tachyon").join(&po_name),
+        PathBuf::from("fe-app-tachyon/locales").join(&po_name),
+        PathBuf::from("luci-app-tachyon/po")
+            .join(lang)
+            .join("tachyon.po"),
     ];
     for path in &candidates {
         if let Ok(raw) = std::fs::read_to_string(path)
@@ -1607,59 +1652,72 @@ fn load_tachyon_ru_po_from_disk() -> String {
     String::new()
 }
 
-/// Return ETag for compiled JavaScript dictionary (`tachyon.ru.po` or empty English map).
-pub fn translations_etag(lang: &str) -> &'static str {
-    if !lang.trim().to_ascii_lowercase().starts_with("ru") {
-        return "\"po-en-empty\"";
+fn load_compiled_translations_for_lang(lang: &str) -> String {
+    let p = crate::platform::paths();
+    let js_name = format!("i18n_{lang}.js");
+    let precompiled_candidates = [
+        p.www_dir.join("resources/view/tachyon").join(&js_name),
+        PathBuf::from("/www/luci-static/resources/view/tachyon").join(&js_name),
+        PathBuf::from("/tmp/tachyon-rs/www/luci-static/resources/view/tachyon").join(&js_name),
+        PathBuf::from("luci-app-tachyon/htdocs/luci-static/resources/view/tachyon").join(&js_name),
+    ];
+    for precompiled in &precompiled_candidates {
+        if let Ok(js) = std::fs::read_to_string(precompiled)
+            && !js.is_empty()
+        {
+            return js;
+        }
     }
-    TRANSLATIONS_RU_ETAG.get_or_init(|| {
-        use sha2::{Digest, Sha256};
-        let js = serve_translations_js("ru");
-        let mut h = Sha256::new();
-        h.update(js.as_bytes());
-        let digest = h.finalize();
-        format!(
-            "\"po-{:x}-{}\"",
-            js.len(),
-            &crypto_gen::bytes_to_hex(&digest)[..12]
-        )
-    })
+    let po_raw = load_tachyon_po_from_disk(lang);
+    let mut out = String::with_capacity(po_raw.len() / 2 + 256);
+    out.push_str("window.TR = window.TR || {}; window.TR_RAW = {");
+    stream_po_to_json_entries(&po_raw, &mut out);
+    out.push_str(
+        "}; if (typeof sfh === 'function' && typeof trimws === 'function') { \
+           for (const [k, v] of Object.entries(window.TR_RAW)) { \
+             if (v) window.TR[sfh(trimws(k))] = v; \
+           } \
+         }\n",
+    );
+    out.shrink_to_fit();
+    out
 }
 
-/// Return compiled JavaScript dictionary (`window.TR_RAW` + `window.TR`) from `i18n_ru.js` or `tachyon.ru.po`.
-pub fn serve_translations_js(lang: &str) -> &'static str {
-    if !lang.trim().to_ascii_lowercase().starts_with("ru") {
-        return "window.TR = {}; window.TR_RAW = {};\n";
+fn compute_translations_etag(js: &str) -> String {
+    use sha2::{Digest, Sha256};
+    let mut h = Sha256::new();
+    h.update(js.as_bytes());
+    let digest = h.finalize();
+    format!(
+        "\"po-{:x}-{}\"",
+        js.len(),
+        &crypto_gen::bytes_to_hex(&digest)[..12]
+    )
+}
+
+/// Return ETag for compiled JavaScript dictionary (`i18n_<lang>.js` / `tachyon.<lang>.po` or empty English map).
+pub fn translations_etag(lang: &str) -> &'static str {
+    match crate::store::normalize_ui_lang(lang) {
+        "en" => "\"po-en-empty\"",
+        "ru" => TRANSLATIONS_RU_ETAG
+            .get_or_init(|| compute_translations_etag(serve_translations_js("ru"))),
+        "zh_tw" => TRANSLATIONS_ZH_TW_ETAG
+            .get_or_init(|| compute_translations_etag(serve_translations_js("zh_tw"))),
+        _ => TRANSLATIONS_ZH_CN_ETAG
+            .get_or_init(|| compute_translations_etag(serve_translations_js("zh_cn"))),
     }
-    TRANSLATIONS_RU_JS.get_or_init(|| {
-        let p = crate::platform::paths();
-        let precompiled_candidates = [
-            p.www_dir.join("resources/view/tachyon/i18n_ru.js"),
-            PathBuf::from("/www/luci-static/resources/view/tachyon/i18n_ru.js"),
-            PathBuf::from("/tmp/tachyon-rs/www/luci-static/resources/view/tachyon/i18n_ru.js"),
-            PathBuf::from("luci-app-tachyon/htdocs/luci-static/resources/view/tachyon/i18n_ru.js"),
-        ];
-        for precompiled in &precompiled_candidates {
-            if let Ok(js) = std::fs::read_to_string(precompiled)
-                && !js.is_empty()
-            {
-                return js;
-            }
+}
+
+/// Return compiled JavaScript dictionary (`window.TR_RAW` + `window.TR`) from `i18n_<lang>.js` or `tachyon.<lang>.po`.
+pub fn serve_translations_js(lang: &str) -> &'static str {
+    match crate::store::normalize_ui_lang(lang) {
+        "en" => "window.TR = {}; window.TR_RAW = {};\n",
+        "ru" => TRANSLATIONS_RU_JS.get_or_init(|| load_compiled_translations_for_lang("ru")),
+        "zh_tw" => {
+            TRANSLATIONS_ZH_TW_JS.get_or_init(|| load_compiled_translations_for_lang("zh_tw"))
         }
-        let po_raw = load_tachyon_ru_po_from_disk();
-        let mut out = String::with_capacity(po_raw.len() / 2 + 256);
-        out.push_str("window.TR = window.TR || {}; window.TR_RAW = {");
-        stream_po_to_json_entries(&po_raw, &mut out);
-        out.push_str(
-            "}; if (typeof sfh === 'function' && typeof trimws === 'function') { \
-               for (const [k, v] of Object.entries(window.TR_RAW)) { \
-                 if (v) window.TR[sfh(trimws(k))] = v; \
-               } \
-             }\n",
-        );
-        out.shrink_to_fit();
-        out
-    })
+        _ => TRANSLATIONS_ZH_CN_JS.get_or_init(|| load_compiled_translations_for_lang("zh_cn")),
+    }
 }
 
 fn append_json_escaped(out: &mut String, s: &str) {
@@ -5724,6 +5782,8 @@ fn build_capabilities_json_from_parts(
         "sing_box_cert_pin": 1,
         "sing_box_profile": "tachyon-core",
         "i18n_ru_installed": 1,
+        "i18n_zh_cn_installed": 1,
+        "i18n_zh_tw_installed": 1,
         "luci_lang": lang,
         "ui_prefs": ui_prefs,
         "server_inbounds_enabled_count": server_inbounds_enabled_count,
@@ -14760,11 +14820,8 @@ async fn execute_cli_part_components(
             if act == "set_language"
                 && let Some(raw_lang) = variant
             {
-                let lang = if raw_lang.trim().eq_ignore_ascii_case("en") {
-                    "en"
-                } else {
-                    "ru"
-                };
+                let lang = crate::store::normalize_ui_lang(raw_lang);
+                let uci_lang = crate::store::luci_uci_lang_code(lang);
                 {
                     let mut d = state.data.write().await;
                     d.settings.lang = lang.to_string();
@@ -14780,6 +14837,12 @@ async fn execute_cli_part_components(
                     persist_json_sections(&store);
                 }
                 let job_id = format!("rust-lang-{lang}");
+                let lang_msg = match lang {
+                    "en" => "Interface language updated",
+                    "zh_cn" => "界面语言已更新",
+                    "zh_tw" => "介面語言已更新",
+                    _ => "Язык интерфейса обновлён",
+                };
                 let job_payload = json!({
                     "success": true,
                     "job_id": job_id,
@@ -14791,7 +14854,7 @@ async fn execute_cli_part_components(
                     "action": act,
                     "changed": true,
                     "exit_code": 0,
-                    "message": if lang == "en" { "Interface language updated" } else { "Язык интерфейса обновлён" }
+                    "message": lang_msg
                 });
                 let action_dir = crate::store::runtime_state_dir().join("component-actions");
                 if std::fs::create_dir_all(&action_dir).is_ok() {
@@ -14801,7 +14864,7 @@ async fn execute_cli_part_components(
                     );
                 }
                 if cfg!(target_os = "linux") {
-                    let arg_set = format!("luci.main.lang={lang}");
+                    let arg_set = format!("luci.main.lang={uci_lang}");
                     let _ = tokio::time::timeout(
                         Duration::from_secs(3),
                         Command::new("uci").args(["-q", "set", &arg_set]).status(),
@@ -22516,34 +22579,38 @@ fn finalize_ubus_leak_check_payload(
             && !resolved_first.starts_with("198.18.")
             && !resolved_first.starts_with("198.19."));
 
-    let en = settings.lang.trim().eq_ignore_ascii_case("en");
+    let norm_lang = crate::store::normalize_ui_lang(&settings.lang);
     let mut warnings = Vec::new();
     if !core_running {
-        warnings.push(if en {
-            "tachyon-core is not running"
-        } else {
-            "Ядро tachyon-core не запущено"
+        warnings.push(match norm_lang {
+            "en" => "tachyon-core is not running",
+            "zh_cn" => "tachyon-core 核心未运行",
+            "zh_tw" => "tachyon-core 核心未執行",
+            _ => "Ядро tachyon-core не запущено",
         });
     }
     if ip_leaked {
-        warnings.push(if en {
-            "External IP matches the ISP WAN address"
-        } else {
-            "Внешний IP совпадает с WAN-адресом провайдера"
+        warnings.push(match norm_lang {
+            "en" => "External IP matches the ISP WAN address",
+            "zh_cn" => "出口 IP 与运营商 WAN 地址一致（存在 IP 泄漏）",
+            "zh_tw" => "出口 IP 與電信商 WAN 位址一致（存在 IP 洩漏）",
+            _ => "Внешний IP совпадает с WAN-адресом провайдера",
         });
     }
     if dns_leaked {
-        warnings.push(if en {
-            "DNS resolver is not responding through the protected path"
-        } else {
-            "DNS-резолвер не отвечает через защищённый контур"
+        warnings.push(match norm_lang {
+            "en" => "DNS resolver is not responding through the protected path",
+            "zh_cn" => "DNS 解析器未通过受保护通道响应",
+            "zh_tw" => "DNS 解析器未透過受保護通道回應",
+            _ => "DNS-резолвер не отвечает через защищённый контур",
         });
     }
     if ipv6_leaked {
-        warnings.push(if en {
-            "Potential IPv6 leak detected"
-        } else {
-            "Обнаружена возможная утечка IPv6"
+        warnings.push(match norm_lang {
+            "en" => "Potential IPv6 leak detected",
+            "zh_cn" => "检测到潜在的 IPv6 泄漏",
+            "zh_tw" => "偵測到潛在的 IPv6 洩漏",
+            _ => "Обнаружена возможная утечка IPv6",
         });
     }
 
@@ -22564,22 +22631,25 @@ fn finalize_ubus_leak_check_payload(
             "leaked": ip_leaked,
             "proxy_online": core_running && !exit_ip.is_empty(),
             "details": if exit_ip.is_empty() {
-                vec![if en {
-                    "Failed to determine the outbound exit IP"
-                } else {
-                    "Не удалось определить внешний IP выходного узла"
+                vec![match norm_lang {
+                    "en" => "Failed to determine the outbound exit IP",
+                    "zh_cn" => "无法检测代理出口外部 IP",
+                    "zh_tw" => "無法偵測代理出口外部 IP",
+                    _ => "Не удалось определить внешний IP выходного узла",
                 }]
             } else if ip_leaked {
-                vec![if en {
-                    "External IP matches the WAN address"
-                } else {
-                    "Внешний IP совпадает с WAN-адресом"
+                vec![match norm_lang {
+                    "en" => "External IP matches the WAN address",
+                    "zh_cn" => "出口 IP 与 WAN 地址相同",
+                    "zh_tw" => "出口 IP 與 WAN 位址相同",
+                    _ => "Внешний IP совпадает с WAN-адресом",
                 }]
             } else {
-                vec![if en {
-                    "Outbound exit IP differs from direct WAN address"
-                } else {
-                    "Внешний IP выходного узла отличается от прямого WAN-адреса"
+                vec![match norm_lang {
+                    "en" => "Outbound exit IP differs from direct WAN address",
+                    "zh_cn" => "代理出口 IP 与直连 WAN 地址不同",
+                    "zh_tw" => "代理出口 IP 與直連 WAN 位址不同",
+                    _ => "Внешний IP выходного узла отличается от прямого WAN-адреса",
                 }]
             }
         }),

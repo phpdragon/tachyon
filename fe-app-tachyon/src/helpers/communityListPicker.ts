@@ -1,5 +1,11 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import { DOMAIN_LIST_HINTS, DOMAIN_LIST_OPTIONS } from '../constants';
+import {
+  DOMAIN_LIST_HINTS,
+  DOMAIN_LIST_OPTIONS,
+  getDomainListHint,
+  getDomainListLabel,
+} from '../constants';
+import { tr } from '../tachyon/helpers/i18n';
 import {
   renderArrowUpRightIcon,
   renderBotIcon,
@@ -25,19 +31,33 @@ export interface ParsedCommunityHint {
 export function parseCommunityHint(rawHint: string): ParsedCommunityHint {
   const raw = String(rawHint || '').trim();
   const match = raw.match(/^\[([^\]]+)\]\s*(.*)$/);
-  const routeBadge = match ? match[1].replace(/^Маршрут:\s*/i, '').trim() : '';
+  const routeBadge = match
+    ? match[1].replace(/^(?:Маршрут|Route|路由|路徑):\s*/i, '').trim()
+    : '';
   const description = match ? match[2].trim() : raw;
 
   const lower = routeBadge.toLowerCase();
   let routeKind: ParsedCommunityHint['routeKind'] = 'neutral';
   let routeShort = '';
 
-  if (lower.includes('(block)') || lower.startsWith('блокировать')) {
+  if (
+    lower.includes('(block)') ||
+    lower === 'block' ||
+    lower.startsWith('block') ||
+    lower.startsWith('блокировать') ||
+    lower.includes('拦截') ||
+    lower.includes('攔截') ||
+    lower.includes('屏蔽')
+  ) {
     routeKind = 'block';
     routeShort = 'Block';
   } else if (
+    lower === 'direct' ||
+    lower.startsWith('direct') ||
     lower.includes('строго напрямую') ||
-    lower.startsWith('напрямую')
+    lower.startsWith('напрямую') ||
+    lower.includes('直连') ||
+    lower.includes('直連')
   ) {
     routeKind = 'direct';
     routeShort = 'Direct';
@@ -50,8 +70,10 @@ export function parseCommunityHint(rawHint: string): ParsedCommunityHint {
     routeShort = 'VPN / Desync';
   } else if (
     lower.includes('прокси') ||
+    lower.includes('proxy') ||
     lower.includes('vpn') ||
-    lower.includes('геоблок')
+    lower.includes('геоблок') ||
+    lower.includes('代理')
   ) {
     routeKind = 'vpn';
     routeShort = 'VPN';
@@ -172,6 +194,12 @@ export const COMMUNITY_LIST_CATEGORIES: CommunityListCategory[] = [
     titleEn: 'Popular',
     icon: () => renderZapIcon(12),
     keys: [
+      'cn_direct_domains',
+      'cn_direct_ip',
+      'cn_proxy_foreign',
+      'cn_gfw',
+      'ir_direct_domains',
+      'ir_direct_ip',
       'russia_inside',
       'geoblock',
       'youtube',
@@ -188,9 +216,41 @@ export const COMMUNITY_LIST_CATEGORIES: CommunityListCategory[] = [
     ],
   },
   {
+    id: 'china',
+    titleRu: 'Китай (CN)',
+    titleEn: 'China (CN)',
+    icon: () => renderShieldIcon(12),
+    keys: [
+      'cn_direct_domains',
+      'cn_direct_ip',
+      'cn_proxy_foreign',
+      'cn_gfw',
+      'cn_private',
+      'cn_private_ip',
+      'cn_apple_direct',
+      'cn_google_cn',
+      'cn_games_direct',
+      'cn_ads_block',
+    ],
+  },
+  {
+    id: 'iran',
+    titleRu: 'Иран (IR)',
+    titleEn: 'Iran (IR)',
+    icon: () => renderShieldIcon(12),
+    keys: [
+      'ir_direct_domains',
+      'ir_direct_ip',
+      'ir_category_direct',
+      'ir_ads_block',
+      'ir_malware_block',
+      'ir_phishing_block',
+    ],
+  },
+  {
     id: 'blocked',
-    titleRu: 'Реестры',
-    titleEn: 'Registries',
+    titleRu: 'Реестры РФ/СНГ',
+    titleEn: 'RU / CIS Registries',
     icon: () => renderShieldIcon(12),
     keys: [
       'russia_inside',
@@ -406,17 +466,6 @@ export const COMMUNITY_LIST_CATEGORIES: CommunityListCategory[] = [
   },
 ];
 
-function isRussianLocale(): boolean {
-  try {
-    const lang = String(
-      (globalThis as any).L?.env?.lang || document.documentElement.lang || 'ru',
-    ).toLowerCase();
-    return !lang.startsWith('en');
-  } catch (_e) {
-    return true;
-  }
-}
-
 let floatingTooltipEl: HTMLElement | null = null;
 let floatingTooltipTitleEl: HTMLElement | null = null;
 let floatingTooltipBadgeEl: HTMLElement | null = null;
@@ -525,7 +574,6 @@ export function createInteractiveHintBanner(): {
   ) => void;
   hideHint: () => void;
 } {
-  const ru = isRussianLocale();
   const placeholderEl = E('div', {
     class: 'tachyon-ruleset-picker__hint-bar',
     style: 'display:none;',
@@ -538,17 +586,17 @@ export function createInteractiveHintBanner(): {
   ) {
     if (typeof document === 'undefined' || !document.body) return;
     const tip = ensureFloatingTooltip();
-    const label =
-      (DOMAIN_LIST_OPTIONS as Record<string, string>)[key] || String(key || '');
-    const rawHint = DOMAIN_LIST_HINTS[key] || '';
-    const parentLabels = (subsumedParents || []).map(
-      (p) => (DOMAIN_LIST_OPTIONS as Record<string, string>)[p] || p,
+    const label = getDomainListLabel(key);
+    const rawHint = getDomainListHint(key);
+    const parentLabels = (subsumedParents || []).map((p) =>
+      getDomainListLabel(p),
     );
     const subsumedPrefix =
       parentLabels.length > 0
-        ? ru
-          ? `Полностью входит в выбранный список «${parentLabels.join('», «')}» (выбор не требуется). `
-          : `100% included in selected list "${parentLabels.join('", "')}" (already covered). `
+        ? tr(
+            'Полностью входит в выбранный список (выбор не требуется): ',
+            '100% included in selected list (already covered): ',
+          ) + `${parentLabels.join(', ')}. `
         : '';
 
     if (!rawHint && !subsumedPrefix) {
@@ -562,9 +610,8 @@ export function createInteractiveHintBanner(): {
     }
     if (floatingTooltipBadgeEl) {
       if (parentLabels.length > 0) {
-        floatingTooltipBadgeEl.textContent = ru
-          ? `Входит в: ${parentLabels.join(', ')}`
-          : `Included in: ${parentLabels.join(', ')}`;
+        floatingTooltipBadgeEl.textContent =
+          tr('Входит в: ', 'Included in: ') + parentLabels.join(', ');
         floatingTooltipBadgeEl.className =
           'tachyon-ruleset-picker__hint-badge is-subsumed';
         floatingTooltipBadgeEl.style.display = 'inline-flex';
@@ -638,7 +685,6 @@ export function attachCommunityListPicker(
     );
 
     try {
-      const ru = isRussianLocale();
       const blocked = opts.getBlockedKeys
         ? opts.getBlockedKeys(section_id)
         : new Set<string>();
@@ -748,9 +794,10 @@ export function attachCommunityListPicker(
       const searchInput = E('input', {
         type: 'search',
         class: 'cbi-input-text tachyon-ruleset-picker__search',
-        placeholder: ru
-          ? 'Поиск сервиса или домена (youtube, openai, steam, реклама)...'
-          : 'Search service or domain (youtube, openai, steam, ads)...',
+        placeholder: tr(
+          'Поиск сервиса или домена (youtube, openai, steam, реклама)...',
+          'Search service or domain (youtube, openai, steam, ads)...',
+        ),
         input: (ev: Event) => {
           searchQuery = (ev.target as HTMLInputElement).value || '';
           renderCategoryTabs();
@@ -767,9 +814,47 @@ export function attachCommunityListPicker(
             {
               type: 'button',
               class: 'tachyon-ruleset-picker__preset-btn',
-              title: ru
-                ? 'Добавить базовый набор (Russia Inside + Геоблок + YouTube + Discord + Telegram + AI)'
-                : 'Add base bundle (Russia Inside + Geoblock + YouTube + Discord + Telegram + AI)',
+              title: tr(
+                'Добавить базовый набор прямого доступа Китай (CN Direct + GeoIP CN + Private)',
+                'Add China Mainland direct bypass bundle (CN Domains + GeoIP CN + Private)',
+              ),
+              click: () =>
+                applyPreset([
+                  'cn_direct_domains',
+                  'cn_direct_ip',
+                  'cn_private',
+                  'cn_private_ip',
+                ]),
+            } as any,
+            tr('+ Китай (Direct)', '+ CN Direct'),
+          ),
+          E(
+            'button',
+            {
+              type: 'button',
+              class: 'tachyon-ruleset-picker__preset-btn',
+              title: tr(
+                'Добавить базовый набор прямого доступа Иран (IR Direct + GeoIP IR + Категории IR)',
+                'Add Iran direct bypass bundle (IR Domains + GeoIP IR + IR Categories)',
+              ),
+              click: () =>
+                applyPreset([
+                  'ir_direct_domains',
+                  'ir_direct_ip',
+                  'ir_category_direct',
+                ]),
+            } as any,
+            tr('+ Иран (Direct)', '+ IR Direct'),
+          ),
+          E(
+            'button',
+            {
+              type: 'button',
+              class: 'tachyon-ruleset-picker__preset-btn',
+              title: tr(
+                'Добавить базовый набор (Russia Inside + Геоблок + YouTube + Discord + Telegram + AI)',
+                'Add base bundle (Russia Inside + Geoblock + YouTube + Discord + Telegram + AI)',
+              ),
               click: () =>
                 applyPreset([
                   'russia_inside',
@@ -779,28 +864,30 @@ export function attachCommunityListPicker(
                   'ai_all',
                 ]),
             } as any,
-            ru ? '+ Базовый РФ' : '+ Base RU',
+            tr('+ Базовый РФ', '+ Base RU'),
           ),
           E(
             'button',
             {
               type: 'button',
               class: 'tachyon-ruleset-picker__preset-btn',
-              title: ru
-                ? 'Добавить все нейросети и базовые сервисы Google (OpenAI, Claude, Gemini, Google, Grok и др.)'
-                : 'Add all AI services & core Google domains (OpenAI, Claude, Gemini, Google, Grok, etc.)',
+              title: tr(
+                'Добавить все нейросети и базовые сервисы Google (OpenAI, Claude, Gemini, Google, Grok и др.)',
+                'Add all AI services & core Google domains (OpenAI, Claude, Gemini, Google, Grok, etc.)',
+              ),
               click: () => applyPreset([...AI_PRESET_KEYS]),
             } as any,
-            ru ? '+ Весь ИИ' : '+ All AI',
+            tr('+ Весь ИИ', '+ All AI'),
           ),
           E(
             'button',
             {
               type: 'button',
               class: 'tachyon-ruleset-picker__preset-btn',
-              title: ru
-                ? 'Добавить популярные соцсети и медиа (YouTube, Discord, Telegram, Meta, X, Spotify)'
-                : 'Add popular media & social (YouTube, Discord, Telegram, Meta, X, Spotify)',
+              title: tr(
+                'Добавить популярные соцсети и медиа (YouTube, Discord, Telegram, Meta, X, Spotify)',
+                'Add popular media & social (YouTube, Discord, Telegram, Meta, X, Spotify)',
+              ),
               click: () =>
                 applyPreset([
                   'youtube',
@@ -811,17 +898,17 @@ export function attachCommunityListPicker(
                   'spotify',
                 ]),
             } as any,
-            ru ? '+ Медиа' : '+ Media',
+            tr('+ Медиа', '+ Media'),
           ),
           E(
             'button',
             {
               type: 'button',
               class: 'tachyon-ruleset-picker__preset-btn is-clear',
-              title: ru ? 'Очистить выбранные списки' : 'Clear selected lists',
+              title: tr('Очистить выбранные списки', 'Clear selected lists'),
               click: () => setValues([]),
             } as any,
-            [renderXIcon(12), ru ? 'Сброс' : 'Clear'],
+            [renderXIcon(12), tr('Сброс', 'Clear')],
           ),
         ],
       );
@@ -875,12 +962,12 @@ export function attachCommunityListPicker(
         }> = [
           ...COMMUNITY_LIST_CATEGORIES.map((c) => ({
             id: c.id,
-            label: ru ? c.titleRu : c.titleEn,
+            label: tr(c.titleRu, c.titleEn),
             icon: c.icon,
           })),
           {
             id: 'all',
-            label: ru ? 'Все (50+)' : 'All (50+)',
+            label: tr('Все (50+)', 'All (50+)'),
             icon: () => renderListIcon(12),
           },
         ];
@@ -920,14 +1007,18 @@ export function attachCommunityListPicker(
         if (q) {
           keysToShow = Object.keys(DOMAIN_LIST_OPTIONS).filter((key) => {
             if (blocked.has(key)) return false;
-            const label = String(
+            const label = getDomainListLabel(key).toLowerCase();
+            const rawLabel = String(
               (DOMAIN_LIST_OPTIONS as Record<string, string>)[key] || '',
             ).toLowerCase();
-            const hint = String(DOMAIN_LIST_HINTS[key] || '').toLowerCase();
+            const hint = getDomainListHint(key).toLowerCase();
+            const rawHint = String(DOMAIN_LIST_HINTS[key] || '').toLowerCase();
             return (
               key.toLowerCase().includes(q) ||
               label.includes(q) ||
-              hint.includes(q)
+              rawLabel.includes(q) ||
+              hint.includes(q) ||
+              rawHint.includes(q)
             );
           });
         } else if (activeCategory === 'all') {
@@ -948,18 +1039,18 @@ export function attachCommunityListPicker(
             E(
               'div',
               { class: 'tachyon-ruleset-picker__empty' },
-              ru
-                ? 'Ничего не найдено по запросу'
-                : 'No matching service lists found',
+              tr(
+                'Ничего не найдено по запросу',
+                'No matching service lists found',
+              ),
             ),
           );
           return;
         }
 
         keysToShow.forEach((key) => {
-          const label =
-            (DOMAIN_LIST_OPTIONS as Record<string, string>)[key] || key;
-          const rawHint = DOMAIN_LIST_HINTS[key] || '';
+          const label = getDomainListLabel(key);
+          const rawHint = getDomainListHint(key);
           const parsed = parseCommunityHint(rawHint);
           const subsumedParents = subsumedMap.get(key);
           const isSubsumed = Boolean(
@@ -1029,7 +1120,7 @@ export function attachCommunityListPicker(
                       class: 'tachyon-ruleset-picker__chip-recommended',
                       'data-recommended': 'true',
                     } as any,
-                    ru ? '(Рекомендуется)' : '(Recommended)',
+                    tr('(Рекомендуется)', '(Recommended)'),
                   )
                 : '',
               isSubsumed
@@ -1038,9 +1129,7 @@ export function attachCommunityListPicker(
                     {
                       class: 'tachyon-ruleset-picker__chip-route is-subsumed',
                     },
-                    ru
-                      ? `⊂ ${subsumedParents![0]}`
-                      : `⊂ ${subsumedParents![0]}`,
+                    `⊂ ${subsumedParents![0]}`,
                   )
                 : parsed.routeShort
                   ? E(
