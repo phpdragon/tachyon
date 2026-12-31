@@ -5,7 +5,7 @@
 set -u
 
 INSTALLER_USER_AGENT="Tachyon-Installer/2.0"
-REPO_OWNER="Dushnilin"
+REPO_OWNER="rainsmen"
 REPO_NAME="tachyon"
 CORE_REPO="Dushnilin/tachyon-core"
 LOG_FILE="/tmp/tachyon-install.log"
@@ -31,6 +31,8 @@ ARCH_OVERRIDE=""
 PLATFORM_OVERRIDE="auto"
 EDITION="${TACHYON_EDITION:-full}"
 EDITION_EXPLICIT=0
+UI_LANG="${TACHYON_LANG:-zh_cn}"
+ROUTING_REGION="${TACHYON_REGION:-cn}"
 case "$EDITION" in
     light|full) ;;
     *) EDITION="full" ;;
@@ -95,6 +97,8 @@ Usage: $0 [options]
       --root DIR        Entware root directory (default: /opt)
       --edition ED      Package edition: full, light (default: full)
       --light           Alias for --edition light
+      --lang LANG       Initial Web UI language: zh_cn, zh_tw, en, ru (default: zh_cn)
+      --region REGION   Initial routing ruleset region: cn, ir, ru, global (default: cn)
       --channel CH      Release channel: auto, stable, beta (default: auto)
       --prerelease      Include beta/rc releases (alias for --channel beta)
       --tag VERSION     Install exact tag (e.g. v2.0.0-beta.1 or v2.0.0)
@@ -160,6 +164,28 @@ parse_args() {
             --light)
                 EDITION="light"
                 EDITION_EXPLICIT=1
+                ;;
+            --lang)
+                shift
+                [ "$#" -gt 0 ] || { err "--lang requires zh_cn, zh_tw, en, or ru"; return 2; }
+                case "$1" in
+                    zh_cn|zh-cn|zh-CN|zh) UI_LANG="zh_cn" ;;
+                    zh_tw|zh-tw|zh-TW) UI_LANG="zh_tw" ;;
+                    en|en-US|en_US) UI_LANG="en" ;;
+                    ru|ru-RU|ru_RU) UI_LANG="ru" ;;
+                    *) err "Invalid --lang value: $1 (expected zh_cn, zh_tw, en, or ru)"; return 2 ;;
+                esac
+                ;;
+            --region)
+                shift
+                [ "$#" -gt 0 ] || { err "--region requires cn, ir, ru, or global"; return 2; }
+                case "$1" in
+                    cn|china) ROUTING_REGION="cn" ;;
+                    ir|iran) ROUTING_REGION="ir" ;;
+                    ru|russia) ROUTING_REGION="ru" ;;
+                    global|other|intl) ROUTING_REGION="global" ;;
+                    *) err "Invalid --region value: $1 (expected cn, ir, ru, or global)"; return 2 ;;
+                esac
                 ;;
             --channel)
                 shift
@@ -2398,11 +2424,33 @@ entware_ensure_initial_config() {
     _sec="$(_entware_rand_hex 32)"
     _clash_sec="$(_entware_rand_hex 12)"
 
+    case "$ROUTING_REGION" in
+        cn)
+            _init_dns_servers='["223.5.5.5", "119.29.29.29", "1.1.1.1"]'
+            _init_boot_dns='["223.5.5.5", "119.29.29.29"]'
+            ;;
+        ir)
+            _init_dns_servers='["178.22.122.100", "185.51.200.2", "1.1.1.1"]'
+            _init_boot_dns='["178.22.122.100", "1.1.1.1"]'
+            ;;
+        global)
+            _init_dns_servers='["1.1.1.1", "8.8.8.8", "9.9.9.9"]'
+            _init_boot_dns='["1.1.1.1", "8.8.8.8"]'
+            ;;
+        *)
+            _init_dns_servers='["77.88.8.8", "77.88.8.1", "9.9.9.9"]'
+            _init_boot_dns='["77.88.8.8", "1.1.1.1"]'
+            ;;
+    esac
+
     # `tachyon` seeds random salt and hash for default password `admin` on first start when hash/salt are empty.
     cat >"$_cfg_json" <<EOF
 {
   "settings": {
     "config_version": "2.0.0",
+    "lang": "${UI_LANG}",
+    "region": "${ROUTING_REGION}",
+    "ai_doctor_lang": "${UI_LANG}",
     "listen_addr": "0.0.0.0",
     "listen_port": 1680,
     "web_base_path": "/",
@@ -2421,8 +2469,8 @@ entware_ensure_initial_config() {
     "proxy_mode": "${_init_proxy_mode}",
     "source_network_interfaces": ["${_lan_if}"],
     "dns_type": "udp",
-    "dns_servers": ["77.88.8.8", "77.88.8.1", "9.9.9.9"],
-    "bootstrap_dns_servers": ["77.88.8.8", "1.1.1.1"],
+    "dns_servers": ${_init_dns_servers},
+    "bootstrap_dns_servers": ${_init_boot_dns},
     "entware_dns_mode": "redirect",
     "entware_dns_port": 1053
   }
@@ -2675,6 +2723,25 @@ main() {
     fi
 
     mkdir -p /etc/tachyon /etc/tachyon-core /tmp/dnsmasq.d
+    if [ ! -f /etc/tachyon/tachyon.yaml ] && [ ! -f /etc/tachyon/tachyon.json ]; then
+        case "$ROUTING_REGION" in
+            cn) _owrt_boot_dns='["223.5.5.5", "119.29.29.29"]' ;;
+            ir) _owrt_boot_dns='["178.22.122.100", "1.1.1.1"]' ;;
+            global) _owrt_boot_dns='["1.1.1.1", "8.8.8.8"]' ;;
+            *) _owrt_boot_dns='["77.88.8.8", "1.1.1.1"]' ;;
+        esac
+        cat >/etc/tachyon/tachyon.json <<EOF
+{
+  "settings": {
+    "lang": "${UI_LANG}",
+    "region": "${ROUTING_REGION}",
+    "ai_doctor_lang": "${UI_LANG}",
+    "bootstrap_dns_servers": ${_owrt_boot_dns}
+  }
+}
+EOF
+        chmod 600 /etc/tachyon/tachyon.json 2>/dev/null || true
+    fi
     ensure_tcp_bbr_best_effort
     /etc/init.d/tachyon enable >/dev/null 2>&1 || true
     /etc/init.d/tachyon restart || { err "Failed to start /etc/init.d/tachyon"; exit 1; }

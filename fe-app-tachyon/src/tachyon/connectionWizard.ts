@@ -748,6 +748,56 @@ const DIRECT_BYPASS_PRESETS: Array<{
   labelEn: string;
 }> = [
   {
+    key: 'cn_direct_domains',
+    labelRu: 'Китай: домены внутри КНР (geosite-cn Direct)',
+    labelEn: 'China Mainland Domains (geosite-cn Direct)',
+  },
+  {
+    key: 'cn_direct_ip',
+    labelRu: 'Китай: IP-подсети КНР (geoip-cn Direct)',
+    labelEn: 'China Mainland IPs (geoip-cn Direct)',
+  },
+  {
+    key: 'cn_private',
+    labelRu: 'Локальные и приватные домены (geosite-private Direct)',
+    labelEn: 'Private & LAN Domains (geosite-private Direct)',
+  },
+  {
+    key: 'cn_private_ip',
+    labelRu: 'Локальные и приватные IP (geoip-private Direct)',
+    labelEn: 'Private & LAN IPs (geoip-private Direct)',
+  },
+  {
+    key: 'cn_apple_direct',
+    labelRu: 'Apple CDN в Китае (apple-cn Direct)',
+    labelEn: 'Apple China CDN (apple-cn Direct)',
+  },
+  {
+    key: 'cn_google_cn',
+    labelRu: 'Google сервисы, доступные в Китае (google-cn Direct)',
+    labelEn: 'Google China Services (google-cn Direct)',
+  },
+  {
+    key: 'cn_games_direct',
+    labelRu: 'Китайские игровые серверы и CDN (games@cn Direct)',
+    labelEn: 'China Game Servers & CDN (games@cn Direct)',
+  },
+  {
+    key: 'ir_direct_domains',
+    labelRu: 'Иран: национальные домены .ir и локальные сервисы (Direct)',
+    labelEn: 'Iran Domestic Domains (geosite-ir Direct)',
+  },
+  {
+    key: 'ir_direct_ip',
+    labelRu: 'Иран: локальные IP-подсети (geoip-ir Direct)',
+    labelEn: 'Iran Domestic IPs (geoip-ir Direct)',
+  },
+  {
+    key: 'ir_category_direct',
+    labelRu: 'Иран: банки, Shaparak и локальные категории (Direct)',
+    labelEn: 'Iran Domestic Banking & Categories (Direct)',
+  },
+  {
     key: 'steam',
     labelRu: 'Steam (магазин и быстрая загрузка игр Valve)',
     labelEn: 'Steam (Valve store & fast CDN downloads)',
@@ -954,6 +1004,48 @@ const WIZARD_GLOBAL_DNS_PRESETS: Array<{
     bootstrap: ['1.1.1.1', '1.0.0.1'],
   },
   {
+    id: 'alidns_doh',
+    labelRu: 'AliDNS (223.5.5.5, DoH HTTPS — Китай)',
+    labelEn: 'AliDNS (223.5.5.5, DoH HTTPS — China Mainland)',
+    shortRu: 'AliDNS DoH',
+    shortEn: 'AliDNS DoH',
+    badge: 'CN HTTPS',
+    descRu:
+      'Быстрый шифрованный DoH-резолвер для материкового Китая (dns.alidns.com)',
+    descEn: 'Fast encrypted DoH resolver for China Mainland (dns.alidns.com)',
+    dnsType: 'doh',
+    servers: ['https://dns.alidns.com/dns-query'],
+    bootstrap: ['223.5.5.5', '223.6.6.6'],
+  },
+  {
+    id: 'dnspod_doh',
+    labelRu: 'DNSPod / Tencent (119.29.29.29, DoH HTTPS — Китай)',
+    labelEn: 'DNSPod / Tencent (119.29.29.29, DoH HTTPS — China Mainland)',
+    shortRu: 'DNSPod DoH',
+    shortEn: 'DNSPod DoH',
+    badge: 'CN HTTPS',
+    descRu: 'Шифрованный DoH-резолвер Tencent DNSPod (doh.pub)',
+    descEn: 'Encrypted DoH resolver by Tencent DNSPod (doh.pub)',
+    dnsType: 'doh',
+    servers: ['https://doh.pub/dns-query'],
+    bootstrap: ['119.29.29.29', '1.12.12.12'],
+  },
+  {
+    id: 'cloudflare_doh',
+    labelRu: 'Cloudflare DNS (1.1.1.1, DoH HTTPS — защита от DNS-подмены)',
+    labelEn: 'Cloudflare DNS (1.1.1.1, DoH HTTPS — anti-poisoning)',
+    shortRu: 'Cloudflare DoH',
+    shortEn: 'Cloudflare DoH',
+    badge: '1.1.1.1 HTTPS',
+    descRu:
+      'Глобальный шифрованный DoH от Cloudflare (рекомендуется для прокси-трафика)',
+    descEn:
+      'Global encrypted DoH by Cloudflare (recommended for proxied traffic)',
+    dnsType: 'doh',
+    servers: ['https://cloudflare-dns.com/dns-query'],
+    bootstrap: ['1.1.1.1', '1.0.0.1'],
+  },
+  {
     id: 'google_doh',
     labelRu: 'Google DNS (8.8.8.8, DoH HTTPS — dns.google)',
     labelEn: 'Google DNS (8.8.8.8, DoH HTTPS — dns.google)',
@@ -1015,6 +1107,34 @@ const DIRECT_BYPASS_DNS_PRESETS: Array<{
   servers: string[];
 }> = [
   {
+    id: 'alidns_udp',
+    labelRu: 'AliDNS (UDP 223.5.5.5, 223.6.6.6) — Рекомендуется для Китая',
+    labelEn: 'AliDNS (UDP 223.5.5.5, 223.6.6.6) — Recommended for China',
+    dnsType: 'udp',
+    servers: ['223.5.5.5', '223.6.6.6'],
+  },
+  {
+    id: 'dnspod_udp',
+    labelRu: 'DNSPod / Tencent (UDP 119.29.29.29, 1.12.12.12) — Китай',
+    labelEn: 'DNSPod / Tencent (UDP 119.29.29.29, 1.12.12.12) — China',
+    dnsType: 'udp',
+    servers: ['119.29.29.29', '1.12.12.12'],
+  },
+  {
+    id: 'alidns_doh',
+    labelRu: 'AliDNS (DoH HTTPS — dns.alidns.com) — Китай',
+    labelEn: 'AliDNS (DoH HTTPS — dns.alidns.com) — China',
+    dnsType: 'doh',
+    servers: ['https://dns.alidns.com/dns-query'],
+  },
+  {
+    id: 'shecan_udp',
+    labelRu: 'Shecan DNS (UDP 178.22.122.100, 185.51.200.2) — Иран',
+    labelEn: 'Shecan DNS (UDP 178.22.122.100, 185.51.200.2) — Iran',
+    dnsType: 'udp',
+    servers: ['178.22.122.100', '185.51.200.2'],
+  },
+  {
     id: 'yandex_udp',
     labelRu: 'Яндекс DNS (UDP 77.88.8.8, 77.88.8.1) — Рекомендуется для игр',
     labelEn: 'Yandex DNS (UDP 77.88.8.8, 77.88.8.1) — Recommended for games',
@@ -1051,8 +1171,25 @@ const DIRECT_BYPASS_DNS_PRESETS: Array<{
   },
 ];
 
+export type WizardRegionCode = 'cn' | 'ir' | 'ru' | 'global';
+
+export const WIZARD_REGION_OPTIONS: Array<{
+  id: WizardRegionCode;
+  flag: string;
+  labelRu: string;
+  labelEn: string;
+}> = [
+  { id: 'cn', flag: '🇨🇳', labelRu: 'Китай (CN)', labelEn: 'China (CN)' },
+  { id: 'ir', flag: '🇮🇷', labelRu: 'Иран (IR)', labelEn: 'Iran (IR)' },
+  { id: 'ru', flag: '🇷🇺', labelRu: 'Россия (RU)', labelEn: 'Russia (RU)' },
+  { id: 'global', flag: '🌐', labelRu: 'Глобальный', labelEn: 'Global' },
+];
+
 export interface WizardQuickPreset {
   id: string;
+  region: WizardRegionCode;
+  routingStrategy?: 'split' | 'full_tunnel';
+  adBlockLists?: string[];
   titleRu: string;
   titleEn: string;
   badgeRu: string;
@@ -1074,8 +1211,217 @@ export interface WizardQuickPreset {
 }
 
 export const WIZARD_QUICK_PRESETS: WizardQuickPreset[] = [
+  // ---- China Mainland (CN) ----
+  {
+    id: 'cn_bypass_mainland',
+    region: 'cn',
+    routingStrategy: 'full_tunnel',
+    titleRu: 'Китай: Обход КНР напрямую (Рекомендуется)',
+    titleEn: 'China: Bypass Mainland Direct (Recommended)',
+    badgeRu: 'РЕКОМЕНДУЕТСЯ',
+    badgeEn: 'RECOMMENDED',
+    descRu:
+      'Белый список для материкового Китая: домены и IP КНР (geosite-cn, geoip-cn, Apple CN, частные сети) идут напрямую через AliDNS, весь зарубежный трафик — через прокси с автовыбором узла (URLTest) и защитой от DNS-подмены.',
+    descEn:
+      'Whitelist mode for China Mainland: domestic domains & IPs (geosite-cn, geoip-cn, Apple CN, LAN/private) go direct via AliDNS; all overseas traffic goes via proxy with URLTest and encrypted anti-poisoning DNS.',
+    requiresConnection: true,
+    defaultSectionName: 'Main',
+    presetIds: ['ai'],
+    individualLists: ['cn_proxy_foreign'],
+    enableDirectGamesBypass: true,
+    directBypassLists: [
+      'cn_direct_domains',
+      'cn_direct_ip',
+      'cn_private',
+      'cn_private_ip',
+      'cn_apple_direct',
+      'cn_google_cn',
+      'cn_games_direct',
+    ],
+    directBypassDnsPreset: 'alidns_udp',
+    enableAdBlockSection: false,
+    globalDnsPreset: 'cloudflare_doh',
+    enableAutoUrlTest: true,
+    tagsRu: [
+      'geosite-cn + geoip-cn напрямую',
+      'Весь зарубежный трафик в Прокси',
+      'AliDNS + DoH защита DNS',
+      'Авто-выбор узла (URLTest)',
+    ],
+    tagsEn: [
+      'geosite-cn + geoip-cn Direct',
+      'All Foreign Traffic Proxied',
+      'AliDNS + Anti-Poisoning DoH',
+      'Auto URLTest',
+    ],
+  },
+  {
+    id: 'cn_gfw_split',
+    region: 'cn',
+    routingStrategy: 'split',
+    titleRu: 'Китай: Только зарубежные и GFW (Лёгкий)',
+    titleEn: 'China: Foreign & GFW List Split (Lightweight)',
+    badgeRu: 'ЧЁРНЫЙ СПИСОК',
+    badgeEn: 'SPLIT / GFW',
+    descRu:
+      'Режим чёрного списка для Китая: по умолчанию всё идёт напрямую, а зарубежные домены (geolocation-!cn, GFW), AI, YouTube, Telegram и Discord направляются через прокси.',
+    descEn:
+      'Split/blacklist mode for China: direct by default; foreign & GFW-blocked domains (geolocation-!cn, gfw), AI, YouTube, Telegram, and Discord route via proxy.',
+    requiresConnection: true,
+    defaultSectionName: 'Main',
+    presetIds: ['youtube', 'discord', 'telegram', 'ai'],
+    individualLists: ['cn_proxy_foreign', 'cn_gfw'],
+    enableDirectGamesBypass: true,
+    directBypassLists: ['cn_direct_domains', 'cn_direct_ip'],
+    directBypassDnsPreset: 'alidns_udp',
+    enableAdBlockSection: false,
+    globalDnsPreset: 'alidns_doh',
+    enableAutoUrlTest: true,
+    tagsRu: [
+      'geolocation-!cn + GFW в Прокси',
+      'ChatGPT / Claude / Gemini',
+      'Локальный трафик напрямую',
+    ],
+    tagsEn: [
+      'geolocation-!cn + GFW Proxied',
+      'ChatGPT / Claude / Gemini',
+      'Local Traffic Direct',
+    ],
+  },
+  {
+    id: 'cn_bypass_adblock',
+    region: 'cn',
+    routingStrategy: 'full_tunnel',
+    adBlockLists: ['cn_ads_block', 'ads_hagezi_pro', 'xiaomi_smarttv_ads'],
+    titleRu: 'Китай: Обход КНР + Антиреклама',
+    titleEn: 'China: Bypass Mainland + AdBlock',
+    badgeRu: 'ПОЛНЫЙ + ADBLOCK',
+    badgeEn: 'FULL + ADBLOCK',
+    descRu:
+      'Полный профиль обхода КНР (geosite-cn + geoip-cn напрямую) с автоматической блокировкой рекламы и трекеров (MetaCubeX category-ads-all + HaGeZi Pro).',
+    descEn:
+      'Full China bypass whitelist (geosite-cn + geoip-cn direct) plus ad and tracker blocking (MetaCubeX category-ads-all + HaGeZi Pro).',
+    requiresConnection: true,
+    defaultSectionName: 'Main',
+    presetIds: ['ai'],
+    individualLists: ['cn_proxy_foreign'],
+    enableDirectGamesBypass: true,
+    directBypassLists: [
+      'cn_direct_domains',
+      'cn_direct_ip',
+      'cn_private',
+      'cn_private_ip',
+      'cn_apple_direct',
+      'cn_google_cn',
+      'cn_games_direct',
+    ],
+    directBypassDnsPreset: 'alidns_udp',
+    enableAdBlockSection: true,
+    globalDnsPreset: 'cloudflare_doh',
+    enableAutoUrlTest: true,
+    tagsRu: [
+      'geosite-cn + geoip-cn напрямую',
+      'Блокировка рекламы (Ads All)',
+      'Весь зарубежный трафик в Прокси',
+    ],
+    tagsEn: [
+      'geosite-cn + geoip-cn Direct',
+      'AdBlock (category-ads-all)',
+      'All Foreign Traffic Proxied',
+    ],
+  },
+  // ---- Iran (IR) ----
+  {
+    id: 'ir_bypass_local',
+    region: 'ir',
+    routingStrategy: 'full_tunnel',
+    titleRu: 'Иран: Обход локальных ресурсов напрямую (Рекомендуется)',
+    titleEn: 'Iran: Bypass Local Direct (Recommended)',
+    badgeRu: 'РЕКОМЕНДУЕТСЯ',
+    badgeEn: 'RECOMMENDED',
+    descRu:
+      'Белый список для Ирана на базе Iran-sing-box-rules: домены .ir, иранские банки (Shaparak) и локальные IP (geosite-ir, geoip-ir) идут напрямую; весь зарубежный трафик — через прокси с DoH.',
+    descEn:
+      'Whitelist mode for Iran powered by Iran-sing-box-rules: .ir domains, Iranian banks (Shaparak), and domestic IPs (geosite-ir, geoip-ir) go direct; all international traffic routes via proxy with encrypted DoH.',
+    requiresConnection: true,
+    defaultSectionName: 'Main',
+    presetIds: ['youtube', 'telegram', 'ai'],
+    individualLists: ['meta', 'twitter'],
+    enableDirectGamesBypass: true,
+    directBypassLists: [
+      'ir_direct_domains',
+      'ir_direct_ip',
+      'ir_category_direct',
+      'cn_private',
+      'cn_private_ip',
+    ],
+    directBypassDnsPreset: 'shecan_udp',
+    enableAdBlockSection: false,
+    globalDnsPreset: 'cloudflare_doh',
+    enableAutoUrlTest: true,
+    tagsRu: [
+      'geosite-ir + geoip-ir напрямую',
+      'Банки и Shaparak напрямую',
+      'Международный трафик в Прокси',
+      'Авто-выбор узла (URLTest)',
+    ],
+    tagsEn: [
+      'geosite-ir + geoip-ir Direct',
+      'Iranian Banks & Shaparak Direct',
+      'International Traffic Proxied',
+      'Auto URLTest',
+    ],
+  },
+  {
+    id: 'ir_split_secure',
+    region: 'ir',
+    routingStrategy: 'full_tunnel',
+    adBlockLists: [
+      'ir_ads_block',
+      'ir_malware_block',
+      'ir_phishing_block',
+      'ads_hagezi_pro',
+    ],
+    titleRu: 'Иран: Обход Ирана + Защита от рекламы и фишинга',
+    titleEn: 'Iran: Bypass Local + Ad & Malware Shield',
+    badgeRu: 'ПОЛНЫЙ + ЗАЩИТА',
+    badgeEn: 'FULL + SHIELD',
+    descRu:
+      'Прямой доступ к локальным сервисам Ирана (geosite-ir + geoip-ir), прокси для всего зарубежного трафика и защита от рекламы, вредоносных сайтов и фишинга (Iran-sing-box-rules).',
+    descEn:
+      'Direct access for domestic Iranian sites (geosite-ir + geoip-ir), proxied international traffic, plus ad, malware, and phishing protection from Iran-sing-box-rules.',
+    requiresConnection: true,
+    defaultSectionName: 'Main',
+    presetIds: ['youtube', 'telegram', 'ai'],
+    individualLists: ['meta', 'twitter'],
+    enableDirectGamesBypass: true,
+    directBypassLists: [
+      'ir_direct_domains',
+      'ir_direct_ip',
+      'ir_category_direct',
+      'cn_private',
+      'cn_private_ip',
+    ],
+    directBypassDnsPreset: 'shecan_udp',
+    enableAdBlockSection: true,
+    globalDnsPreset: 'cloudflare_doh',
+    enableAutoUrlTest: true,
+    tagsRu: [
+      'geosite-ir + geoip-ir напрямую',
+      'Блокировка рекламы/фишинга IR',
+      'Авто-выбор узла (URLTest)',
+    ],
+    tagsEn: [
+      'geosite-ir + geoip-ir Direct',
+      'IR Ads / Malware / Phishing Block',
+      'Auto URLTest',
+    ],
+  },
+  // ---- Russia / CIS (RU) ----
   {
     id: 'ru_all_in_one',
+    region: 'ru',
+    routingStrategy: 'split',
     titleRu: 'РФ: Всё включено (Рекомендуется)',
     titleEn: 'Russia: All-in-One (Recommended)',
     badgeRu: 'РЕКОМЕНДУЕТСЯ',
@@ -1115,6 +1461,8 @@ export const WIZARD_QUICK_PRESETS: WizardQuickPreset[] = [
   },
   {
     id: 'ru_essential',
+    region: 'ru',
+    routingStrategy: 'split',
     titleRu: 'РФ: Базовая маршрутизация + ИИ (Лёгкий)',
     titleEn: 'Russia: Essential Routing + AI (Lightweight)',
     badgeRu: 'БАЗОВЫЙ',
@@ -1142,6 +1490,8 @@ export const WIZARD_QUICK_PRESETS: WizardQuickPreset[] = [
   },
   {
     id: 'ru_max_adblock',
+    region: 'ru',
+    routingStrategy: 'split',
     titleRu: 'РФ: Полный профиль + Антиреклама',
     titleEn: 'Russia: Full Profile + AdBlock',
     badgeRu: 'ПОЛНЫЙ + ADBLOCK',
@@ -1190,6 +1540,8 @@ export const WIZARD_QUICK_PRESETS: WizardQuickPreset[] = [
   },
   {
     id: 'gaming_stream',
+    region: 'ru',
+    routingStrategy: 'split',
     titleRu: 'Гейминг, Discord, YouTube и Стримы',
     titleEn: 'Gaming, Discord, YouTube & Streaming',
     badgeRu: 'ИГРЫ И СТРИМЫ',
@@ -1228,6 +1580,8 @@ export const WIZARD_QUICK_PRESETS: WizardQuickPreset[] = [
   },
   {
     id: 'dpi_desync_no_vpn',
+    region: 'ru',
+    routingStrategy: 'split',
     titleRu: 'Без подписки: Встроенный десинк пакетов (YouTube + Discord)',
     titleEn: 'No Subscription: Built-in Packet Desync (YouTube + Discord)',
     badgeRu: 'БЕЗ ПРОКСИ',
@@ -1255,6 +1609,40 @@ export const WIZARD_QUICK_PRESETS: WizardQuickPreset[] = [
       'No subscription needed',
       'Tachyon Core Desync',
       'YouTube + Discord',
+    ],
+  },
+  // ---- Global / Custom ----
+  {
+    id: 'global_ai_media',
+    region: 'global',
+    routingStrategy: 'split',
+    titleRu: 'Глобальный: ИИ, Стриминг и Соцсети',
+    titleEn: 'Global: AI, Streaming & Social Split',
+    badgeRu: 'УНИВЕРСАЛЬНЫЙ',
+    badgeEn: 'UNIVERSAL',
+    descRu:
+      'Универсальный профиль без привязки к стране: YouTube, AI (ChatGPT, Claude, Gemini), соцсети, стриминги и GitHub через прокси, остальной трафик напрямую.',
+    descEn:
+      'Region-agnostic split routing: route AI (ChatGPT, Claude, Gemini), YouTube, social media, streaming, and GitHub via proxy while keeping everything else direct.',
+    requiresConnection: true,
+    defaultSectionName: 'Main',
+    presetIds: ['youtube', 'discord', 'telegram', 'ai', 'social', 'streaming'],
+    individualLists: ['github'],
+    enableDirectGamesBypass: true,
+    directBypassLists: ['cn_private', 'cn_private_ip', 'steam_cdn'],
+    directBypassDnsPreset: 'adguard_udp',
+    enableAdBlockSection: false,
+    globalDnsPreset: 'cloudflare_doh',
+    enableAutoUrlTest: true,
+    tagsRu: [
+      'Без привязки к стране',
+      'ИИ + Медиа + GitHub в Прокси',
+      'Авто-выбор узла (URLTest)',
+    ],
+    tagsEn: [
+      'Region-Agnostic Split',
+      'AI + Media + GitHub Proxied',
+      'Auto URLTest',
     ],
   },
 ];
@@ -1829,7 +2217,28 @@ export function openConnectionWizardModal(
     return Array.from(set);
   })();
 
-  let selectedQuickPresetId = WIZARD_QUICK_PRESETS[0].id;
+  const normalizeWizardRegion = (raw: unknown): WizardRegionCode => {
+    const lc = String(raw || '')
+      .trim()
+      .toLowerCase();
+    if (lc === 'cn' || lc === 'ir' || lc === 'ru' || lc === 'global') {
+      return lc;
+    }
+    return 'cn';
+  };
+  let selectedWizardRegion: WizardRegionCode = normalizeWizardRegion(
+    uciObj.get(TACHYON_UCI_PACKAGE, 'settings', 'region') || 'cn',
+  );
+  let selectedRoutingStrategyOverride: '' | 'split' | 'full_tunnel' = '';
+  let selectedAdBlockLists: string[] = [
+    'ads_hagezi_pro',
+    'win_spy',
+    'xiaomi_smarttv_ads',
+  ];
+  const initialRegionPreset =
+    WIZARD_QUICK_PRESETS.find((p) => p.region === selectedWizardRegion) ||
+    WIZARD_QUICK_PRESETS[0];
+  let selectedQuickPresetId = initialRegionPreset.id;
   let quickInputText = '';
   syncDpiEngineSelection();
 
@@ -1838,6 +2247,20 @@ export function openConnectionWizardModal(
       WIZARD_QUICK_PRESETS.find((p) => p.id === presetId) ||
       WIZARD_QUICK_PRESETS[0];
     selectedQuickPresetId = preset.id;
+    selectedWizardRegion = preset.region;
+    selectedRoutingStrategyOverride = preset.routingStrategy || '';
+    selectedAdBlockLists = preset.adBlockLists
+      ? [...preset.adBlockLists]
+      : preset.region === 'cn'
+        ? ['cn_ads_block', 'ads_hagezi_pro', 'xiaomi_smarttv_ads']
+        : preset.region === 'ir'
+          ? [
+              'ir_ads_block',
+              'ir_malware_block',
+              'ir_phishing_block',
+              'ads_hagezi_pro',
+            ]
+          : ['ads_hagezi_pro', 'win_spy', 'xiaomi_smarttv_ads'];
 
     selectedPresets.clear();
     for (const pid of preset.presetIds) {
@@ -1854,7 +2277,13 @@ export function openConnectionWizardModal(
     for (const dl of preset.directBypassLists) {
       selectedDirectBypassLists.add(dl);
     }
-    directBypassDnsPreset = preset.directBypassDnsPreset || 'yandex_udp';
+    directBypassDnsPreset =
+      preset.directBypassDnsPreset ||
+      (preset.region === 'cn'
+        ? 'alidns_udp'
+        : preset.region === 'ir'
+          ? 'shecan_udp'
+          : 'yandex_udp');
     enableAdBlockSection = preset.enableAdBlockSection;
     globalDnsPreset = preset.globalDnsPreset || 'keep';
     enableAutoUrlTest = preset.enableAutoUrlTest;
@@ -1992,13 +2421,18 @@ export function openConnectionWizardModal(
   function renderStep1() {
     const visiblePresets = WIZARD_QUICK_PRESETS.filter(
       (p) =>
-        p.id !== 'dpi_desync_no_vpn' ||
-        !wizardEnginesLoaded ||
-        wizardAvailableEngines.desync,
+        p.region === selectedWizardRegion &&
+        (p.id !== 'dpi_desync_no_vpn' ||
+          !wizardEnginesLoaded ||
+          wizardAvailableEngines.desync),
     );
     const activePreset =
       visiblePresets.find((p) => p.id === selectedQuickPresetId) ||
-      visiblePresets[0];
+      visiblePresets[0] ||
+      WIZARD_QUICK_PRESETS[0];
+    if (activePreset && selectedQuickPresetId !== activePreset.id) {
+      selectedQuickPresetId = activePreset.id;
+    }
     const detection = detectQuickConnectionInput(quickInputText);
     const hasQuickText = Boolean(quickInputText.trim());
 
@@ -2097,9 +2531,55 @@ export function openConnectionWizardModal(
       tr('Вставить из буфера', 'Paste from clipboard'),
     );
 
+    const regionTabsBar = E(
+      'div',
+      {
+        class: 'tachyon-wizard__region-tabs',
+        style:
+          'display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;align-items:center;',
+      },
+      [
+        E(
+          'span',
+          {
+            style:
+              'font-size:12px;color:var(--muted,#a1a1a6);margin-right:4px;font-weight:500;',
+          },
+          tr('Регион правил:', 'Ruleset Region:'),
+        ),
+        ...WIZARD_REGION_OPTIONS.map((reg) => {
+          const isAct = reg.id === selectedWizardRegion;
+          return E(
+            'button',
+            {
+              type: 'button',
+              class: `btn cbi-button tachyon-wizard__region-btn ${isAct ? 'cbi-button-action is-active' : ''}`,
+              'data-wizard-region': reg.id,
+              style: isAct
+                ? 'padding:4px 10px;font-size:12px;border-radius:8px;font-weight:600;'
+                : 'padding:4px 10px;font-size:12px;border-radius:8px;opacity:0.82;',
+              click: () => {
+                selectedWizardRegion = reg.id;
+                const firstForRegion = WIZARD_QUICK_PRESETS.find(
+                  (p) => p.region === reg.id,
+                );
+                if (firstForRegion) {
+                  selectedQuickPresetId = firstForRegion.id;
+                }
+                rerender();
+              },
+            } as any,
+            `${reg.flag} ${tr(reg.labelRu, reg.labelEn)}`,
+          );
+        }),
+      ],
+    );
+
     const presetCards = visiblePresets.map((preset) => {
       const isSelected = preset.id === activePreset.id;
-      const tags = tr('ru', 'en') === 'ru' ? preset.tagsRu : preset.tagsEn;
+      const tags = preset.tagsEn.map((enTag, idx) =>
+        tr(preset.tagsRu[idx] || enTag, enTag),
+      );
       return E(
         'div',
         {
@@ -2138,7 +2618,13 @@ export function openConnectionWizardModal(
             E(
               'span',
               {
-                class: `tachyon-wizard__quick-preset-badge ${preset.id === 'ru_all_in_one' ? 'is-hit' : ''}`,
+                class: `tachyon-wizard__quick-preset-badge ${
+                  preset.id === 'cn_bypass_mainland' ||
+                  preset.id === 'ir_bypass_local' ||
+                  preset.id === 'ru_all_in_one'
+                    ? 'is-hit'
+                    : ''
+                }`,
               },
               tr(preset.badgeRu, preset.badgeEn),
             ),
@@ -2178,6 +2664,7 @@ export function openConnectionWizardModal(
           ]),
         ]),
 
+        regionTabsBar,
         E('div', { class: 'tachyon-wizard__quick-presets-grid' }, presetCards),
 
         E('div', { class: 'tachyon-wizard__quick-input-box' }, [
@@ -8263,9 +8750,23 @@ export function openConnectionWizardModal(
       return;
     }
 
+    // Persist chosen routing region and strategy override (e.g. full_tunnel for CN/IR whitelist)
+    uciObj.set(TACHYON_UCI_PACKAGE, 'settings', 'region', selectedWizardRegion);
+    if (selectedRoutingStrategyOverride) {
+      uciObj.set(
+        TACHYON_UCI_PACKAGE,
+        'settings',
+        'routing_strategy',
+        selectedRoutingStrategyOverride,
+      );
+    }
+
     // Create AdBlock section BEFORE main proxy section so it has higher priority in UCI order
     if (enableAdBlockSection) {
-      const adLists = ['ads_hagezi_pro', 'win_spy', 'xiaomi_smarttv_ads'];
+      const adLists =
+        selectedAdBlockLists.length > 0
+          ? selectedAdBlockLists
+          : ['ads_hagezi_pro', 'win_spy', 'xiaomi_smarttv_ads'];
       const adSecId = 'AdBlock_Tachyon';
       const adCondId = 'cond_AdBlock_Tachyon';
       if (!uciObj.get(TACHYON_UCI_PACKAGE, adCondId)) {
@@ -8385,14 +8886,22 @@ export function openConnectionWizardModal(
         .split(/[\s,]+/)
         .map((s) => s.trim())
         .filter(Boolean);
+      const defaultBypassDnsFallback =
+        selectedWizardRegion === 'cn'
+          ? '223.5.5.5'
+          : selectedWizardRegion === 'ir'
+            ? '178.22.122.100'
+            : selectedWizardRegion === 'global'
+              ? '1.1.1.1'
+              : '77.88.8.8';
       const resolvedDnsServer =
         directBypassDnsPreset === 'custom'
           ? customDirectDnsList.length > 1
             ? customDirectDnsList
-            : customDirectDnsList[0] || '77.88.8.8'
+            : customDirectDnsList[0] || defaultBypassDnsFallback
           : dnsResolver?.servers && dnsResolver.servers.length > 1
             ? dnsResolver.servers
-            : dnsResolver?.servers?.[0] || '77.88.8.8';
+            : dnsResolver?.servers?.[0] || defaultBypassDnsFallback;
 
       if (
         directLists.length > 0 ||
@@ -8507,6 +9016,14 @@ export function openConnectionWizardModal(
       if (!uciObj.get(TACHYON_UCI_PACKAGE, secId, 'action')) {
         uciObj.set(TACHYON_UCI_PACKAGE, secId, 'action', 'connection');
       }
+    }
+    if (selectedRoutingStrategyOverride === 'full_tunnel' && secId) {
+      uciObj.set(
+        TACHYON_UCI_PACKAGE,
+        'settings',
+        'default_tunnel_section',
+        secId,
+      );
     }
 
     // Create or update condition when creating a new section OR appending rules to an existing section

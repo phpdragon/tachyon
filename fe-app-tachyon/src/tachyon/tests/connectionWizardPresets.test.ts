@@ -6,17 +6,41 @@ import {
 } from '../connectionWizard';
 
 describe('connectionWizard Quick Start Presets', () => {
-  it('provides ready-to-use 1-click presets including ru_all_in_one and dpi_desync_no_vpn', () => {
+  it('provides ready-to-use 1-click presets for China, Iran, Russia, and Global', () => {
     const ids = WIZARD_QUICK_PRESETS.map((p) => p.id);
     expect(ids).toEqual([
+      'cn_bypass_mainland',
+      'cn_gfw_split',
+      'cn_bypass_adblock',
+      'ir_bypass_local',
+      'ir_split_secure',
       'ru_all_in_one',
       'ru_essential',
       'ru_max_adblock',
       'gaming_stream',
       'dpi_desync_no_vpn',
+      'global_ai_media',
     ]);
 
+    const cnBypass = WIZARD_QUICK_PRESETS.find(
+      (p) => p.id === 'cn_bypass_mainland',
+    );
+    expect(cnBypass?.region).toBe('cn');
+    expect(cnBypass?.routingStrategy).toBe('full_tunnel');
+    expect(cnBypass?.directBypassLists).toContain('cn_direct_domains');
+    expect(cnBypass?.directBypassLists).toContain('cn_direct_ip');
+    expect(cnBypass?.directBypassDnsPreset).toBe('alidns_udp');
+
+    const irBypass = WIZARD_QUICK_PRESETS.find(
+      (p) => p.id === 'ir_bypass_local',
+    );
+    expect(irBypass?.region).toBe('ir');
+    expect(irBypass?.routingStrategy).toBe('full_tunnel');
+    expect(irBypass?.directBypassLists).toContain('ir_direct_domains');
+    expect(irBypass?.directBypassLists).toContain('ir_direct_ip');
+
     const ruAll = WIZARD_QUICK_PRESETS.find((p) => p.id === 'ru_all_in_one');
+    expect(ruAll?.region).toBe('ru');
     expect(ruAll?.requiresConnection).toBe(true);
     expect(ruAll?.enableDirectGamesBypass).toBe(true);
     expect(ruAll?.enableAutoUrlTest).toBe(true);

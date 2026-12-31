@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TACHYON\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-31 11:32+0800\n"
+"POT-Creation-Date: 2026-12-31 11:38+0800\n"
 "PO-Revision-Date: 2026-12-16 12:09+0800\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -89,7 +89,7 @@ msgstr "+ CN 直連"
 msgid "+ Create custom theme..."
 msgstr "+ 建立自訂主題..."
 
-#: src/tachyon/connectionWizard.ts:5853
+#: src/tachyon/connectionWizard.ts:6340
 msgid "+ Create new routing section"
 msgstr "+ 建立新路由分流組"
 
@@ -224,7 +224,7 @@ msgstr "1,sniext+1,host+1,midsld-2,midsld,midsld+2,endhost-1（7 點深度分段
 msgid "1,sniext+1,midsld (3-way compound split)"
 msgstr "1,sniext+1,midsld（3 點複合分段）"
 
-#: src/tachyon/connectionWizard.ts:2164
+#: src/tachyon/connectionWizard.ts:2650
 msgid "1-Click Preset Quick Start — paste subscription & launch"
 msgstr "一鍵預設快速上手 — 貼上訂閱即可啟動"
 
@@ -232,7 +232,7 @@ msgstr "一鍵預設快速上手 — 貼上訂閱即可啟動"
 msgid "1. Dashboard Presets (5 layouts)"
 msgstr "1. 儀表板預設（5 種版面）"
 
-#: src/tachyon/connectionWizard.ts:6129
+#: src/tachyon/connectionWizard.ts:6616
 msgid "1. Router Primary DNS"
 msgstr "1. 路由器主 DNS"
 
@@ -240,7 +240,7 @@ msgstr "1. 路由器主 DNS"
 msgid "1. Where is the argument present? (Presence Search)"
 msgstr "1. 參數出現在何處？（存在性搜尋）"
 
-#: src/tachyon/connectionWizard.ts:5820
+#: src/tachyon/connectionWizard.ts:6307
 msgid "1. Where should this connection be used?"
 msgstr "1. 此連線套用於何處？"
 
@@ -310,7 +310,7 @@ msgstr ""
 "2 位 ISO 國家代碼（例如 ru、us、de、nl）。將自動下載並快取對應的 GeoIP 規則"
 "集。"
 
-#: src/tachyon/connectionWizard.ts:6574
+#: src/tachyon/connectionWizard.ts:7061
 msgid "2. Direct ISP Route for Games & RU Services + Yandex DNS"
 msgstr "2. 遊戲與 RU 服務電信商直連路由 + Yandex DNS"
 
@@ -456,7 +456,11 @@ msgstr "AI 與大型語言模型"
 msgid "AI & Watchdog"
 msgstr "AI 與看門狗"
 
-#: src/tachyon/connectionWizard.ts:1186
+#: src/tachyon/connectionWizard.ts:1644
+msgid "AI + Media + GitHub Proxied"
+msgstr "AI + 媒體 + GitHub 走代理"
+
+#: src/tachyon/connectionWizard.ts:1536
 msgid "AI + Social + Streaming"
 msgstr "AI + 社群 + 串流媒體"
 
@@ -556,7 +560,7 @@ msgstr "必須符合全部所選條件（AND）：僅當每個所選條件同時
 msgid "ALPN"
 msgstr "ALPN"
 
-#: src/tachyon/connectionWizard.ts:3603
+#: src/tachyon/connectionWizard.ts:4090
 msgid "ALPN Protocols (comma-separated)"
 msgstr "ALPN 協定（逗號分隔）"
 
@@ -618,7 +622,7 @@ msgstr "AWG 3.0（標頭保護與計時器）"
 msgid "AWG 3.1 (Random Trailers & Cookie Control)"
 msgstr "AWG 3.1（隨機尾部填充與 Cookie 控制）"
 
-#: src/tachyon/connectionWizard.ts:2980
+#: src/tachyon/connectionWizard.ts:3467
 msgid "AWG Fake Packets / MTU"
 msgstr "AWG 偽造封包 / MTU"
 
@@ -630,7 +634,7 @@ msgstr "強調色"
 msgid "Accent Hover (--accent-hover)"
 msgstr "強調色懸停（--accent-hover）"
 
-#: src/tachyon/connectionWizard.ts:5316 src/views/outbounds.ts:11773
+#: src/tachyon/connectionWizard.ts:5803 src/views/outbounds.ts:11773
 #: src/views/server.ts:8156
 msgid "Accept Tailscale DNS (MagicDNS)"
 msgstr "接受 Tailscale DNS（MagicDNS）"
@@ -653,7 +657,7 @@ msgstr "啟用 Tailscale DNS 時，接受由 tailnet 分發的備援 DNS 解析�
 msgid "Accept routes"
 msgstr "接受路由"
 
-#: src/tachyon/connectionWizard.ts:5302
+#: src/tachyon/connectionWizard.ts:5789
 msgid "Accept subnet routes"
 msgstr "接受子網路由"
 
@@ -914,19 +918,23 @@ msgstr "廣告與遙測攔截器（攔截）"
 msgid "Ad & unwanted traffic blocking"
 msgstr "廣告與不需要的流量攔截"
 
-#: src/tachyon/connectionWizard.ts:8294 src/tachyon/connectionWizard.ts:8300
+#: src/tachyon/connectionWizard.ts:8795 src/tachyon/connectionWizard.ts:8801
 msgid "Ad Blocker"
 msgstr "廣告攔截器"
 
-#: src/tachyon/connectionWizard.ts:972
+#: src/tachyon/connectionWizard.ts:1329
+msgid "AdBlock (category-ads-all)"
+msgstr "廣告攔截（category-ads-all）"
+
+#: src/tachyon/connectionWizard.ts:1064
 msgid "AdGuard DNS (94.140.14.14, DoH HTTPS — ad blocking)"
 msgstr "AdGuard DNS（94.140.14.14，DoH HTTPS — 廣告攔截）"
 
-#: src/tachyon/connectionWizard.ts:1041
+#: src/tachyon/connectionWizard.ts:1161
 msgid "AdGuard DNS (UDP 94.140.14.14, 94.140.15.15)"
 msgstr "AdGuard DNS（UDP 94.140.14.14，94.140.15.15）"
 
-#: src/tachyon/connectionWizard.ts:974
+#: src/tachyon/connectionWizard.ts:1066
 msgid "AdGuard DoH"
 msgstr "AdGuard DoH"
 
@@ -1179,7 +1187,7 @@ msgstr "為節點新增前綴"
 msgid "Add subscription, proxy link, tunnel or server step by step"
 msgstr "依步驟新增訂閱、代理連結、隧道或伺服器"
 
-#: src/tachyon/connectionWizard.ts:5868
+#: src/tachyon/connectionWizard.ts:6355
 msgid "Add to Connections Pool only"
 msgstr "僅新增至連線池"
 
@@ -1207,7 +1215,7 @@ msgstr "附加測速 URL（多 URL）"
 msgid "Additional candidate endpoint IPs, CIDRs, or IP:port pairs to probe."
 msgstr "附加用於探測的候選端點 IP、CIDR 或 IP:port 配對。"
 
-#: src/tachyon/connectionWizard.ts:5790
+#: src/tachyon/connectionWizard.ts:6277
 msgid "Additional custom domains (optional, comma or newline separated)"
 msgstr "附加自訂網域（選填，以逗號或換行分隔）"
 
@@ -1298,7 +1306,7 @@ msgstr "已設定管理員 Chat ID"
 msgid "Administrator Chat IDs"
 msgstr "管理員 Chat ID"
 
-#: src/tachyon/connectionWizard.ts:8279
+#: src/tachyon/connectionWizard.ts:8780
 msgid "Ads & Telemetry"
 msgstr "廣告與遙測"
 
@@ -1319,7 +1327,7 @@ msgstr "進階與訂閱選項"
 msgid "Advanced Boolean Expression"
 msgstr "進階布林運算式"
 
-#: src/tachyon/connectionWizard.ts:2737 src/views/outbounds.ts:6415
+#: src/tachyon/connectionWizard.ts:3224 src/views/outbounds.ts:6415
 msgid "Advanced Gateway Overrides (Optional)"
 msgstr "高階閘道器覆蓋（可選）"
 
@@ -1364,6 +1372,26 @@ msgstr "警示冷卻時間（秒）"
 msgid "Algorithm"
 msgstr "演算法"
 
+#: src/tachyon/connectionWizard.ts:1009
+msgid "AliDNS (223.5.5.5, DoH HTTPS — China Mainland)"
+msgstr "AliDNS（223.5.5.5，DoH HTTPS — 中國大陸）"
+
+#: src/tachyon/connectionWizard.ts:1126
+msgid "AliDNS (DoH HTTPS — dns.alidns.com) — China"
+msgstr "AliDNS（DoH HTTPS — dns.alidns.com）— 中國"
+
+#: src/tachyon/connectionWizard.ts:1112
+msgid "AliDNS (UDP 223.5.5.5, 223.6.6.6) — Recommended for China"
+msgstr "AliDNS（UDP 223.5.5.5、223.6.6.6）— 中國推薦"
+
+#: src/tachyon/connectionWizard.ts:1254
+msgid "AliDNS + Anti-Poisoning DoH"
+msgstr "AliDNS + 防汙染 DoH"
+
+#: src/tachyon/connectionWizard.ts:1011
+msgid "AliDNS DoH"
+msgstr "AliDNS DoH"
+
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:229
 msgid "Aligned Rows (Table)"
 msgstr "對齊列（表格）"
@@ -1392,6 +1420,10 @@ msgstr "全部條件"
 #: src/views/parental.ts:1538
 msgid "All Devices are Guests EXCEPT Trusted (Zero-Trust)"
 msgstr "除受信任裝置外全部視為訪客（零信任）"
+
+#: src/tachyon/connectionWizard.ts:1253 src/tachyon/connectionWizard.ts:1330
+msgid "All Foreign Traffic Proxied"
+msgstr "全部海外流量走代理"
 
 #: src/views/server.ts:5195
 msgid "All IPv4 interfaces"
@@ -1443,7 +1475,7 @@ msgstr "全部來源"
 msgid "All URLs must respond (worst latency)"
 msgstr "所有 URL 均須回應（取最差延遲）"
 
-#: src/tachyon/connectionWizard.ts:2694 src/views/outbounds.ts:6260
+#: src/tachyon/connectionWizard.ts:3181 src/views/outbounds.ts:6260
 msgid "All available (1 country only)"
 msgstr "全部可用（僅限 1 個國家）"
 
@@ -1556,7 +1588,7 @@ msgid ""
 msgstr ""
 "來自這些 IP 位址的所有流量都將無條件透過該分流組路由，忽略所有其他條件。"
 
-#: src/tachyon/connectionWizard.ts:7040
+#: src/tachyon/connectionWizard.ts:7527
 msgid "All traffic through selected section"
 msgstr "所有流量均走所選分流組"
 
@@ -1659,13 +1691,13 @@ msgid ""
 "in your firewall."
 msgstr "允許從 WAN 存取 YACD。請確保在防火牆中開放相應連接埠。"
 
-#: src/tachyon/connectionWizard.ts:5938
+#: src/tachyon/connectionWizard.ts:6425
 msgid ""
 "Allows attaching selected service lists and custom domains to the existing "
 "section right away"
 msgstr "允許立即將所選服務清單與自訂網域附加至現有分流組"
 
-#: src/tachyon/connectionWizard.ts:7133
+#: src/tachyon/connectionWizard.ts:7620
 msgid "Allows inbound WAN connections to the selected server port"
 msgstr "允許來自 WAN 的入站連線至所選伺服器連接埠"
 
@@ -1673,7 +1705,7 @@ msgstr "允許來自 WAN 的入站連線至所選伺服器連接埠"
 msgid "Allows limiting the list of servers for URLTest"
 msgstr "允許限制用於 URLTest 的伺服器清單"
 
-#: src/tachyon/connectionWizard.ts:5930
+#: src/tachyon/connectionWizard.ts:6417
 msgid "Also add tachyon-lists rules to the selected section"
 msgstr "同時將 tachyon-lists 規則新增至所選分流組"
 
@@ -1762,7 +1794,7 @@ msgstr "Amnezia Premium（vpn:// 金鑰）"
 msgid "Amnezia Premium (vpn:// Subscription Key)"
 msgstr "Amnezia Premium（vpn:// 訂閱金鑰）"
 
-#: src/tachyon/connectionWizard.ts:2706
+#: src/tachyon/connectionWizard.ts:3193
 msgid "Amnezia Premium Countries (up to 3 codes, empty = first 1)"
 msgstr "Amnezia Premium 國家（最多 3 個程式碼，留空＝取第 1 個）"
 
@@ -1774,11 +1806,11 @@ msgstr "Amnezia Premium 國家（最多 3 個）"
 msgid "Amnezia Premium Key (vpn://)"
 msgstr "Amnezia Premium 金鑰（vpn://）"
 
-#: src/tachyon/connectionWizard.ts:2649 src/views/outbounds.ts:6244
+#: src/tachyon/connectionWizard.ts:3136 src/views/outbounds.ts:6244
 msgid "Amnezia Premium Protocol"
 msgstr "Amnezia Premium 協議"
 
-#: src/tachyon/connectionWizard.ts:2623
+#: src/tachyon/connectionWizard.ts:3110
 msgid "Amnezia Premium Subscription Key (vpn://)"
 msgstr "Amnezia Premium 訂閱金鑰（vpn://）"
 
@@ -1794,7 +1826,7 @@ msgstr "Amnezia Premium 金鑰為空"
 msgid "Amnezia Premium key is missing api_key / cloud_api_key"
 msgstr "Amnezia Premium 金鑰缺少 api_key / cloud_api_key"
 
-#: src/tachyon/connectionWizard.ts:2599 src/views/outbounds.ts:6163
+#: src/tachyon/connectionWizard.ts:3086 src/views/outbounds.ts:6163
 msgid "Amnezia Premium key is valid"
 msgstr "Amnezia Premium 金鑰有效"
 
@@ -1802,7 +1834,7 @@ msgstr "Amnezia Premium 金鑰有效"
 msgid "Amnezia Premium key must start with vpn://"
 msgstr "Amnezia Premium 金鑰必須以 vpn:// 開頭"
 
-#: src/tachyon/connectionWizard.ts:1315
+#: src/tachyon/connectionWizard.ts:1703
 msgid "Amnezia Premium subscription key (vpn://) detected"
 msgstr "檢測到 Amnezia Premium 訂閱金鑰（vpn://）"
 
@@ -1810,7 +1842,8 @@ msgstr "檢測到 Amnezia Premium 訂閱金鑰（vpn://）"
 msgid ""
 "Amnezia Premium subscription: automatically fetches locations, AWG / VLESS "
 "profiles, and account status from a vpn:// key"
-msgstr "Amnezia Premium 訂閱：從 vpn:// 金鑰自動獲取位置、AWG / VLESS 配置與賬號狀態"
+msgstr ""
+"Amnezia Premium 訂閱：從 vpn:// 金鑰自動獲取位置、AWG / VLESS 配置與賬號狀態"
 
 #: src/views/outbounds.ts:4040 src/views/outbounds.ts:6565
 #: src/views/outbounds.ts:6592
@@ -2024,7 +2057,7 @@ msgstr "Antifilter Community"
 msgid "AnyConnect, GlobalProtect, Juniper NC, F5, and Fortinet server"
 msgstr "AnyConnect、GlobalProtect、Juniper NC、F5 與 Fortinet 伺服器"
 
-#: src/tachyon/connectionWizard.ts:3570
+#: src/tachyon/connectionWizard.ts:4057
 msgid "AnyTLS Password"
 msgstr "AnyTLS 密碼"
 
@@ -2056,11 +2089,15 @@ msgstr "將新設定附加至清單，而不是取代現有設定"
 msgid "Apple China CDN (Direct)"
 msgstr "Apple 中國 CDN（直連）"
 
+#: src/tachyon/connectionWizard.ts:773
+msgid "Apple China CDN (apple-cn Direct)"
+msgstr "Apple 中國 CDN（apple-cn 直連）"
+
 #: src/constants.ts:144
 msgid "Apple и iCloud"
 msgstr "Apple 與 iCloud"
 
-#: src/tachyon/connectionWizard.ts:805
+#: src/tachyon/connectionWizard.ts:855
 msgid "Apple, App Store & iCloud (fast CDN)"
 msgstr "Apple、App Store 與 iCloud（高速 CDN）"
 
@@ -2091,7 +2128,7 @@ msgstr "套用備援策略"
 msgid "Apply JSON"
 msgstr "套用 JSON"
 
-#: src/tachyon/connectionWizard.ts:5521
+#: src/tachyon/connectionWizard.ts:6008
 msgid "Apply Preset & Launch in 1 Click"
 msgstr "一鍵套用預設並啟動"
 
@@ -2244,7 +2281,7 @@ msgstr "當核心支援時，將初始負載附加至 TCP SYN 封包中"
 msgid "Attach initial payload to TCP SYN packet when supported by kernel."
 msgstr "當核心支援時，將初始負載附加至 TCP SYN 封包中。"
 
-#: src/tachyon/connectionWizard.ts:5837
+#: src/tachyon/connectionWizard.ts:6324
 msgid "Attach to existing routing section"
 msgstr "附加至現有路由分流組"
 
@@ -2264,7 +2301,7 @@ msgstr "驗證摘要"
 msgid "Auth Group"
 msgstr "驗證組"
 
-#: src/tachyon/connectionWizard.ts:4959
+#: src/tachyon/connectionWizard.ts:5446
 msgid "Auth Group (optional)"
 msgstr "驗證組（選填）"
 
@@ -2331,7 +2368,7 @@ msgstr "自動（依規則）"
 msgid "Auto (cooperative with SQM/CAKE)"
 msgstr "自動（與 SQM/CAKE 協同）"
 
-#: src/tachyon/connectionWizard.ts:3234
+#: src/tachyon/connectionWizard.ts:3721
 msgid "Auto (domain pool / ClientHello clone)"
 msgstr "自動（網域池 / 複製 ClientHello）"
 
@@ -2347,7 +2384,7 @@ msgstr "自動（下方測試清單中首個可用項目）"
 msgid "Auto (follow LuCI)"
 msgstr "自動（跟隨 LuCI）"
 
-#: src/tachyon/connectionWizard.ts:2669 src/views/outbounds.ts:6254
+#: src/tachyon/connectionWizard.ts:3156 src/views/outbounds.ts:6254
 msgid "Auto (from key default)"
 msgstr "自動（沿用金鑰預設值）"
 
@@ -2371,7 +2408,7 @@ msgstr "自動（推薦 · 依記憶體大小）"
 msgid "Auto (when Tailscale is active)"
 msgstr "自動（當 Tailscale 啟用時）"
 
-#: src/tachyon/connectionWizard.ts:4365 src/views/outbounds.ts:11270
+#: src/tachyon/connectionWizard.ts:4852 src/views/outbounds.ts:11270
 #: src/views/section.ts:15392 src/views/server.ts:7587
 msgid "Auto / Adaptive Transformer"
 msgstr "自動 / 自適應轉換器"
@@ -2380,7 +2417,7 @@ msgstr "自動 / 自適應轉換器"
 msgid "Auto / Adaptive Transformer (Default)"
 msgstr "自動 / 自適應轉換器（預設）"
 
-#: src/tachyon/connectionWizard.ts:4562 src/views/outbounds.ts:11374
+#: src/tachyon/connectionWizard.ts:5049 src/views/outbounds.ts:11374
 #: src/views/section.ts:15601
 msgid "Auto / None"
 msgstr "自動 / 無"
@@ -2393,7 +2430,9 @@ msgstr "自動分支 · AWG 3.1"
 msgid "Auto Branch · MASQUE"
 msgstr "自動分支 · MASQUE"
 
-#: src/tachyon/connectionWizard.ts:1113
+#: src/tachyon/connectionWizard.ts:1255 src/tachyon/connectionWizard.ts:1372
+#: src/tachyon/connectionWizard.ts:1417 src/tachyon/connectionWizard.ts:1459
+#: src/tachyon/connectionWizard.ts:1645
 msgid "Auto URLTest"
 msgstr "自動 URLTest"
 
@@ -2409,7 +2448,7 @@ msgstr "自動選擇模式"
 msgid "Auto update"
 msgstr "自動更新"
 
-#: src/tachyon/connectionWizard.ts:3029
+#: src/tachyon/connectionWizard.ts:3516
 msgid "Auto — adaptive strategy selection (recommended)"
 msgstr "自動 — 自適應策略選擇（推薦）"
 
@@ -2429,7 +2468,7 @@ msgstr "自動 TTL（依據核心 RTT 跳數計算）"
 msgid "Auto-Tune & Benchmark DNS"
 msgstr "自動調校並測速 DNS"
 
-#: src/tachyon/connectionWizard.ts:880
+#: src/tachyon/connectionWizard.ts:930
 msgid "Auto-Tune DNS"
 msgstr "自動調校 DNS"
 
@@ -2494,7 +2533,7 @@ msgstr "代理分流組自動容錯移轉"
 msgid "Auto-fallback eBPF TC to TProxy on unsupported kernels"
 msgstr "在不支援的核心上自動將 eBPF TC 回退至 TProxy"
 
-#: src/tachyon/connectionWizard.ts:2873
+#: src/tachyon/connectionWizard.ts:3360
 msgid "Auto-generate Cloudflare WARP keys in 1 click"
 msgstr "一鍵自動產生 Cloudflare WARP 金鑰"
 
@@ -2518,11 +2557,11 @@ msgstr "自動修復設定與 IPv6 規則（doctor --fix）"
 msgid "Auto-rollback"
 msgstr "自動回復"
 
-#: src/tachyon/connectionWizard.ts:3473
+#: src/tachyon/connectionWizard.ts:3960
 msgid "Auto-select fastest node from token"
 msgstr "從權杖自動選擇最快節點"
 
-#: src/tachyon/connectionWizard.ts:5985
+#: src/tachyon/connectionWizard.ts:6472
 msgid "Auto-select fastest server (URLTest)"
 msgstr "自動選擇最快伺服器（URLTest）"
 
@@ -2667,7 +2706,7 @@ msgstr ""
 "連線健康時自動延長偵測間隔（最長 5 分鐘），出現異常時縮短偵測間隔（最短 120 "
 "秒）。"
 
-#: src/tachyon/connectionWizard.ts:7124
+#: src/tachyon/connectionWizard.ts:7611
 msgid "Automatically open port in router firewall (nftables)"
 msgstr "在路由器防火牆（nftables）中自動開放連接埠"
 
@@ -2853,7 +2892,7 @@ msgid ""
 "Conservative mode preserves healthy slots."
 msgstr "背景維護偵測間隔（最低 15 分鐘；0 = 僅手動）。保守模式會保留健康槽位。"
 
-#: src/tachyon/connectionWizard.ts:4231
+#: src/tachyon/connectionWizard.ts:4718
 msgid "Background tunnel health check"
 msgstr "背景隧道健康檢查"
 
@@ -2950,7 +2989,7 @@ msgstr "頻寬限速"
 msgid "Bar Spectrum (Histogram)"
 msgstr "柱狀頻譜（直方圖）"
 
-#: src/tachyon/connectionWizard.ts:1141
+#: src/tachyon/connectionWizard.ts:1489
 msgid "Base RU List + AI"
 msgstr "基礎俄羅斯清單 + AI"
 
@@ -3037,7 +3076,7 @@ msgstr ""
 msgid "Benchmark stopped"
 msgstr "基準測試已停止"
 
-#: src/tachyon/connectionWizard.ts:6092
+#: src/tachyon/connectionWizard.ts:6579
 msgid "Benchmarking DNS..."
 msgstr "正在對 DNS 進行基準測試..."
 
@@ -3049,7 +3088,7 @@ msgstr "正在隔離沙盒中測試 Desync 設定..."
 msgid "Benchmarking in progress..."
 msgstr "基準測試進行中..."
 
-#: src/tachyon/connectionWizard.ts:6141 src/views/outbounds.ts:4925
+#: src/tachyon/connectionWizard.ts:6628 src/views/outbounds.ts:4925
 msgid "Benchmarking..."
 msgstr "正在進行基準測試..."
 
@@ -3152,7 +3191,7 @@ msgstr "已將攔截 / 繞過分流組移至路由分流組上方"
 msgid "Block / Disable in scheduled hours (Standard)"
 msgstr "在排程時段內攔截 / 停用（標準）"
 
-#: src/tachyon/connectionWizard.ts:6869
+#: src/tachyon/connectionWizard.ts:7356
 msgid "Block Ads, Trackers & Windows Telemetry (Hagezi PRO + WinSpy)"
 msgstr "攔截廣告、追蹤器與 Windows 遙測（Hagezi PRO + WinSpy）"
 
@@ -3311,7 +3350,9 @@ msgid ""
 "Bridge incoming Telegram client connections through native TLS WebSocket "
 "(wss://kws*.web.telegram.org/apiws) directly from the router without an "
 "external VPN."
-msgstr "經路由器直接以原生 TLS WebSocket（wss://kws*.web.telegram.org/apiws）橋接 Telegram 客戶端入站連線，無需外部 VPN。"
+msgstr ""
+"經路由器直接以原生 TLS WebSocket（wss://kws*.web.telegram.org/apiws）橋接 "
+"Telegram 客戶端入站連線，無需外部 VPN。"
 
 #: src/tachyon/themes/themeControls.ts:1048
 #: src/tachyon/themes/themeControls.ts:675
@@ -3541,7 +3582,7 @@ msgstr "CPU 負載"
 msgid "CPU Load & Temp"
 msgstr "CPU 負載與溫度"
 
-#: src/tachyon/connectionWizard.ts:770
+#: src/tachyon/connectionWizard.ts:820
 msgid "CS2 / Dota 2 (Valve game servers — low ping)"
 msgstr "CS2 / Dota 2（Valve 遊戲伺服器 — 低延遲）"
 
@@ -3557,7 +3598,7 @@ msgstr "CS2 / Faceit / Cybershoke（網頁 + API + UDP）"
 msgid "CSQTT / WDTT Mode"
 msgstr "CSQTT / WDTT 模式"
 
-#: src/tachyon/connectionWizard.ts:4409
+#: src/tachyon/connectionWizard.ts:4896
 msgid "CSQTT / WDTT Server Host"
 msgstr "CSQTT / WDTT 伺服器主機"
 
@@ -3569,11 +3610,11 @@ msgstr "CSQTT / WDTT URI（選填覆蓋）"
 msgid "CSQTT / WDTT v3 transport with server pools"
 msgstr "支援伺服器池的 CSQTT / WDTT v3 傳輸協定"
 
-#: src/tachyon/connectionWizard.ts:4433 src/views/outbounds.ts:11292
+#: src/tachyon/connectionWizard.ts:4920 src/views/outbounds.ts:11292
 msgid "CSQTT Mode"
 msgstr "CSQTT 模式"
 
-#: src/tachyon/connectionWizard.ts:4418
+#: src/tachyon/connectionWizard.ts:4905
 msgid "CSQTT Password / Key"
 msgstr "CSQTT 密碼 / 金鑰"
 
@@ -3609,7 +3650,7 @@ msgstr "Call of Duty 與 Demonware（Warzone / Black Ops 6）"
 msgid "Camou"
 msgstr "偽裝"
 
-#: src/tachyon/connectionWizard.ts:3445
+#: src/tachyon/connectionWizard.ts:3932
 msgid "Camouflage SNI Domain (optional)"
 msgstr "偽裝 SNI 網域（選填）"
 
@@ -3619,7 +3660,7 @@ msgid ""
 "domain required"
 msgstr "將 TLS 1.3 交握偽裝為常見網站（例如 microsoft.com），無需自有網域"
 
-#: src/helpers/formatOutboundType.ts:336 src/tachyon/connectionWizard.ts:9556
+#: src/helpers/formatOutboundType.ts:336 src/tachyon/connectionWizard.ts:10073
 #: src/tachyon/studioDeck.ts:2743
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:2406
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:4051
@@ -3709,7 +3750,7 @@ msgstr "附進度條與霓虹脈衝指示器的膠囊樣式"
 msgid "Captive"
 msgstr "強制入口網站"
 
-#: src/tachyon/connectionWizard.ts:858
+#: src/tachyon/connectionWizard.ts:908
 msgid "Captive Portal, NTP & STUN (Wi-Fi check & time sync)"
 msgstr "強制入口網站、NTP 與 STUN（Wi-Fi 偵測與時間同步）"
 
@@ -3839,7 +3880,11 @@ msgstr "頻道: Beta & RC"
 msgid "Channel: Stable"
 msgstr "頻道: 穩定版"
 
-#: src/tachyon/connectionWizard.ts:1111
+#: src/tachyon/connectionWizard.ts:1287
+msgid "ChatGPT / Claude / Gemini"
+msgstr "ChatGPT / Claude / Gemini"
+
+#: src/tachyon/connectionWizard.ts:1457
 msgid "ChatGPT / Gemini / Claude"
 msgstr "ChatGPT / Gemini / Claude"
 
@@ -4051,7 +4096,7 @@ msgstr "Chess.com、Lichess、GeoGuessr、D&D Beyond 與 Roll20"
 msgid "Child"
 msgstr "兒童"
 
-#: src/helpers/communityListPicker.ts:221
+#: src/helpers/communityListPicker.ts:221 src/tachyon/connectionWizard.ts:1182
 msgid "China (CN)"
 msgstr "中國 (CN)"
 
@@ -4063,6 +4108,10 @@ msgstr "中國 (cn)"
 msgid "China Game Servers & CDN (Direct)"
 msgstr "中國遊戲伺服器與 CDN（直連）"
 
+#: src/tachyon/connectionWizard.ts:783
+msgid "China Game Servers & CDN (games@cn Direct)"
+msgstr "中國遊戲伺服器與 CDN（games@cn 直連）"
+
 #: src/views/settings.ts:4617
 msgid "China Mainland (CN)"
 msgstr "中國大陸 (CN)"
@@ -4071,9 +4120,29 @@ msgstr "中國大陸 (CN)"
 msgid "China Mainland Domains (Direct)"
 msgstr "中國大陸網域（直連）"
 
+#: src/tachyon/connectionWizard.ts:753
+msgid "China Mainland Domains (geosite-cn Direct)"
+msgstr "中國大陸網域（geosite-cn 直連）"
+
+#: src/tachyon/connectionWizard.ts:758
+msgid "China Mainland IPs (geoip-cn Direct)"
+msgstr "中國大陸 IP（geoip-cn 直連）"
+
 #: src/constants.ts:21
 msgid "China Mainland IPs / GeoIP CN (Direct)"
 msgstr "中國大陸 IP / GeoIP CN（直連）"
+
+#: src/tachyon/connectionWizard.ts:1297
+msgid "China: Bypass Mainland + AdBlock"
+msgstr "中國：繞過大陸 + 廣告攔截"
+
+#: src/tachyon/connectionWizard.ts:1220
+msgid "China: Bypass Mainland Direct (Recommended)"
+msgstr "中國：繞過大陸直連（建議）"
+
+#: src/tachyon/connectionWizard.ts:1263
+msgid "China: Foreign & GFW List Split (Lightweight)"
+msgstr "中國：海外與 GFW 清單分流（輕量）"
 
 #: src/views/section.ts:12349
 msgid "Choose Hosts File..."
@@ -4195,7 +4264,7 @@ msgstr "選擇已新增至此分流組的連線中哪些伺服器參與此負載
 msgid "Chrome (Recommended for REALITY + ML-KEM)"
 msgstr "Chrome（建議用於 REALITY + ML-KEM）"
 
-#: src/tachyon/connectionWizard.ts:4837 src/views/outbounds.ts:11482
+#: src/tachyon/connectionWizard.ts:5324 src/views/outbounds.ts:11482
 #: src/views/section.ts:15713
 msgid "Chunk1 Framing (chunk1)"
 msgstr "Chunk1 分幀 (chunk1)"
@@ -4257,7 +4326,7 @@ msgstr "Window 類：TCP 視窗限制"
 msgid "Classic Card"
 msgstr "經典卡片"
 
-#: src/tachyon/connectionWizard.ts:951
+#: src/tachyon/connectionWizard.ts:1001
 msgid "Classic Cloudflare UDP 53 resolver (1.1.1.1 / 1.0.0.1)"
 msgstr "經典 Cloudflare UDP 53 解析器 (1.1.1.1 / 1.0.0.1)"
 
@@ -4515,7 +4584,7 @@ msgstr "用戶端私鑰 (<key>)"
 msgid "Client Private Key (Base64 DER / PEM)"
 msgstr "用戶端私鑰 (Base64 DER / PEM)"
 
-#: src/tachyon/connectionWizard.ts:2888
+#: src/tachyon/connectionWizard.ts:3375
 msgid "Client Private Key (Base64)"
 msgstr "用戶端私鑰 (Base64)"
 
@@ -4523,7 +4592,7 @@ msgstr "用戶端私鑰 (Base64)"
 msgid "Client Public Key"
 msgstr "用戶端公鑰"
 
-#: src/tachyon/connectionWizard.ts:6996
+#: src/tachyon/connectionWizard.ts:7483
 msgid "Client Traffic Routing"
 msgstr "用戶端流量路由"
 
@@ -4734,23 +4803,27 @@ msgstr "Cloudflare API 存取權杖"
 msgid "Cloudflare CDN"
 msgstr "Cloudflare CDN"
 
-#: src/tachyon/connectionWizard.ts:946
+#: src/tachyon/connectionWizard.ts:996
 msgid "Cloudflare DNS (1.1.1.1 / 1.0.0.1, UDP)"
 msgstr "Cloudflare DNS (1.1.1.1 / 1.0.0.1, UDP)"
 
-#: src/tachyon/connectionWizard.ts:933
+#: src/tachyon/connectionWizard.ts:1036
+msgid "Cloudflare DNS (1.1.1.1, DoH HTTPS — anti-poisoning)"
+msgstr "Cloudflare DNS (1.1.1.1, DoH HTTPS — 防汙染)"
+
+#: src/tachyon/connectionWizard.ts:983
 msgid "Cloudflare DNS (1.1.1.1, DoH HTTPS)"
 msgstr "Cloudflare DNS (1.1.1.1, DoH HTTPS)"
 
-#: src/tachyon/connectionWizard.ts:935
+#: src/tachyon/connectionWizard.ts:1038 src/tachyon/connectionWizard.ts:985
 msgid "Cloudflare DoH"
 msgstr "Cloudflare DoH"
 
-#: src/tachyon/connectionWizard.ts:2910
+#: src/tachyon/connectionWizard.ts:3397
 msgid "Cloudflare Peer Public Key"
 msgstr "Cloudflare 對端公鑰"
 
-#: src/tachyon/connectionWizard.ts:948
+#: src/tachyon/connectionWizard.ts:998
 msgid "Cloudflare UDP"
 msgstr "Cloudflare UDP"
 
@@ -4778,7 +4851,7 @@ msgstr "Cloudflare WARP 產生器"
 msgid "Cloudflare WARP account / device ID"
 msgstr "Cloudflare WARP 帳戶 / 裝置 ID"
 
-#: src/tachyon/connectionWizard.ts:2831
+#: src/tachyon/connectionWizard.ts:3318
 msgid "Cloudflare WARP keys registered!"
 msgstr "Cloudflare WARP 金鑰已註冊！"
 
@@ -4867,7 +4940,9 @@ msgid ""
 "Comma-separated country codes (for example, DE or DE, NL). Empty selects "
 "only the first available country. Scheduled auto-refresh is disabled to "
 "avoid gateway rate limits."
-msgstr "以逗號分隔的國家程式碼（例如 DE 或 DE, NL）。留空時只取第一個可用國家。為避免閘道器限流，定時自動重新整理已禁用。"
+msgstr ""
+"以逗號分隔的國家程式碼（例如 DE 或 DE, NL）。留空時只取第一個可用國家。為避免"
+"閘道器限流，定時自動重新整理已禁用。"
 
 #: src/views/settings.ts:12829
 msgid ""
@@ -5264,7 +5339,7 @@ msgstr "衝突"
 msgid "Congestion control"
 msgstr "壅塞控制"
 
-#: src/tachyon/connectionWizard.ts:2218
+#: src/tachyon/connectionWizard.ts:2705
 msgid "Connect & Launch in 1 Click"
 msgstr "一鍵連線並啟動"
 
@@ -5303,7 +5378,7 @@ msgstr "已連線用戶端"
 msgid "Connected clients and active connections"
 msgstr "已連線用戶端與活躍連線"
 
-#: src/tachyon/appShell.ts:2641 src/tachyon/connectionWizard.ts:1949
+#: src/tachyon/appShell.ts:2641 src/tachyon/connectionWizard.ts:2378
 #: src/tachyon/studioDeck.ts:780
 #: src/tachyon/tabs/diagnostic/initController.ts:1317
 #: src/views/section.ts:11362
@@ -5322,7 +5397,7 @@ msgstr "連線 / 來源類型"
 msgid "Connection Handover"
 msgstr "連線移交"
 
-#: src/tachyon/connectionWizard.ts:2377 src/views/outbounds.ts:4408
+#: src/tachyon/connectionWizard.ts:2864 src/views/outbounds.ts:4408
 msgid "Connection Name"
 msgstr "連線名稱"
 
@@ -5412,7 +5487,7 @@ msgstr "還原正常路由前經由原出站/策略連續探測成功的次數�
 msgid "Conservative Slot Updates"
 msgstr "保守插槽更新"
 
-#: src/tachyon/connectionWizard.ts:765
+#: src/tachyon/connectionWizard.ts:815
 msgid ""
 "Consoles CDN (Xbox, PSN, Nintendo, Quest, SteamOS game downloads direct)"
 msgstr "遊戲主機 CDN（Xbox、PSN、Nintendo、Quest、SteamOS 遊戲下載直連）"
@@ -5710,7 +5785,7 @@ msgstr "被攔截請求的計數與 Top 區域網裝置"
 msgid "Counters and top blocked domains with share bars"
 msgstr "被攔截域名計數與佔比條"
 
-#: src/tachyon/connectionWizard.ts:2612
+#: src/tachyon/connectionWizard.ts:3099
 msgid "Countries"
 msgstr "國家"
 
@@ -5723,7 +5798,7 @@ msgstr "金鑰中的國家"
 msgid "Country"
 msgstr "國家/地區"
 
-#: src/tachyon/connectionWizard.ts:7054
+#: src/tachyon/connectionWizard.ts:7541
 msgid "Country Flag Code"
 msgstr "國旗代碼"
 
@@ -5735,7 +5810,7 @@ msgstr "國家/地區代碼（例如 ru、us、de）"
 msgid "Country filter"
 msgstr "國家/地區篩選"
 
-#: src/tachyon/connectionWizard.ts:9692
+#: src/tachyon/connectionWizard.ts:10209
 msgid "Create & Apply"
 msgstr "建立並套用"
 
@@ -5743,11 +5818,11 @@ msgstr "建立並套用"
 msgid "Create & Configure"
 msgstr "建立並設定"
 
-#: src/tachyon/connectionWizard.ts:9693
+#: src/tachyon/connectionWizard.ts:10210
 msgid "Create & Start"
 msgstr "建立並啟動"
 
-#: src/tachyon/connectionWizard.ts:9671
+#: src/tachyon/connectionWizard.ts:10188
 msgid "Create (Draft)"
 msgstr "建立（草稿）"
 
@@ -5783,7 +5858,7 @@ msgstr "建立路由分流組"
 msgid "Create Schedule Rule"
 msgstr "建立排程規則"
 
-#: src/tachyon/connectionWizard.ts:9672
+#: src/tachyon/connectionWizard.ts:10189
 msgid "Create Server (Draft)"
 msgstr "建立伺服器（草稿）"
 
@@ -5801,14 +5876,14 @@ msgid ""
 "Token."
 msgstr "在 Keenetic Web 介面中建立權杖：Users → Access Tokens → Add Token。"
 
-#: src/tachyon/connectionWizard.ts:6878
+#: src/tachyon/connectionWizard.ts:7365
 msgid ""
 "Creates a router-level Block section using ads_hagezi_pro and win_spy lists "
 "from tachyon-lists"
 msgstr ""
 "使用 tachyon-lists 中的 ads_hagezi_pro 與 win_spy 清單建立路由器級攔截分流組"
 
-#: src/tachyon/connectionWizard.ts:6608
+#: src/tachyon/connectionWizard.ts:7095
 msgid ""
 "Creates a top-priority direct bypass section with Russian DNS resolution "
 "(Yandex 77.88.8.8) so games and local services get minimal latency and "
@@ -5895,7 +5970,7 @@ msgstr "自訂 API 端點 URL"
 msgid "Custom Application Check URL"
 msgstr "自訂應用程式偵測 URL"
 
-#: src/tachyon/connectionWizard.ts:1000
+#: src/tachyon/connectionWizard.ts:1092
 msgid "Custom DNS"
 msgstr "自訂 DNS"
 
@@ -5907,7 +5982,7 @@ msgstr "自訂 DNS 紀錄 (Hosts / AdGuard)"
 msgid "Custom DNS Route"
 msgstr "自訂 DNS 路由"
 
-#: src/tachyon/connectionWizard.ts:998
+#: src/tachyon/connectionWizard.ts:1090
 msgid "Custom DNS Server (enter manually)"
 msgstr "自訂 DNS 伺服器（手動輸入）"
 
@@ -5944,7 +6019,7 @@ msgstr ""
 msgid "Custom HWID (x-hwid)"
 msgstr "自訂 HWID (x-hwid)"
 
-#: src/tachyon/connectionWizard.ts:1048
+#: src/tachyon/connectionWizard.ts:1168
 msgid "Custom ISP / Local DNS Server"
 msgstr "自訂電信業者 / 本地 DNS 伺服器"
 
@@ -6011,7 +6086,7 @@ msgstr "自訂 UDP 偽造封包位元組長度（0 = 預設）。"
 msgid "Custom device headers"
 msgstr "自訂裝置請求標頭"
 
-#: src/tachyon/connectionWizard.ts:6809
+#: src/tachyon/connectionWizard.ts:7296
 msgid "Custom direct domains/games (optional)"
 msgstr "自訂直連網域/遊戲（選填）"
 
@@ -6049,7 +6124,7 @@ msgstr "自訂魔術標頭、垃圾封包與 S1..S4 大小可在 UDP 上隱藏�
 msgid "Custom outbound configurations in JSON format"
 msgstr "JSON 格式的自訂出站設定"
 
-#: src/tachyon/connectionWizard.ts:3099
+#: src/tachyon/connectionWizard.ts:3586
 msgid "Custom parameters (Manual)"
 msgstr "自訂參數（手動）"
 
@@ -6079,7 +6154,7 @@ msgstr "自訂標籤（例如 v1.2.3）"
 msgid "Custom • Widgets"
 msgstr "自訂 • 小工具"
 
-#: src/tachyon/connectionWizard.ts:2251
+#: src/tachyon/connectionWizard.ts:2738
 msgid "Customize Step-by-Step (4 steps) →"
 msgstr "分步自訂（4 步）→"
 
@@ -6136,7 +6211,7 @@ msgstr "直連 (WAN)"
 msgid "DNS"
 msgstr "DNS"
 
-#: src/tachyon/connectionWizard.ts:1951
+#: src/tachyon/connectionWizard.ts:2380
 msgid "DNS & Games / Direct"
 msgstr "DNS 與遊戲 / 直連"
 
@@ -6149,7 +6224,7 @@ msgstr "DNS 與攔截"
 msgid "DNS & Protection"
 msgstr "DNS 與防護"
 
-#: src/tachyon/connectionWizard.ts:6060
+#: src/tachyon/connectionWizard.ts:6547
 msgid "DNS Auto-Tune completed! Optimal stack selected."
 msgstr "DNS 自動調校完成！已選定最佳方案。"
 
@@ -6177,7 +6252,7 @@ msgstr "DNS 檢測間隔（秒）"
 msgid "DNS Failures Before Switching"
 msgstr "切換前允許的 DNS 失敗次數"
 
-#: src/tachyon/connectionWizard.ts:6449 src/tachyon/connectionWizard.ts:6502
+#: src/tachyon/connectionWizard.ts:6936 src/tachyon/connectionWizard.ts:6989
 #: src/views/settings.ts:5447 src/views/settings.ts:5506
 msgid "DNS IPv4 / IPv6 Priority"
 msgstr "DNS IPv4 / IPv6 優先順序"
@@ -6194,7 +6269,7 @@ msgstr "DNS 模式"
 msgid "DNS Path Doctor"
 msgstr "DNS 路徑診斷"
 
-#: src/tachyon/connectionWizard.ts:6208
+#: src/tachyon/connectionWizard.ts:6695
 #: src/tachyon/tabs/diagnostic/partials/renderDnsBenchmarkModal.ts:232
 msgid "DNS Protocol"
 msgstr "DNS 協定"
@@ -6215,7 +6290,7 @@ msgstr "DNS 解析失敗"
 msgid "DNS Resolution Filtering"
 msgstr "DNS 解析過濾"
 
-#: src/tachyon/connectionWizard.ts:6623
+#: src/tachyon/connectionWizard.ts:7110
 msgid "DNS Resolver for Direct Games & RU Route"
 msgstr "直連遊戲與 RU 路由的 DNS 解析器"
 
@@ -6239,7 +6314,7 @@ msgstr "DNS 路由"
 msgid "DNS Server"
 msgstr "DNS 伺服器"
 
-#: src/tachyon/connectionWizard.ts:6240
+#: src/tachyon/connectionWizard.ts:6727
 msgid "DNS Server Address"
 msgstr "DNS 伺服器位址"
 
@@ -6279,7 +6354,7 @@ msgstr "DNS 錯誤：%s"
 msgid "DNS failovers:"
 msgstr "DNS 容錯移轉："
 
-#: src/tachyon/connectionWizard.ts:8411 src/tachyon/connectionWizard.ts:8417
+#: src/tachyon/connectionWizard.ts:8920 src/tachyon/connectionWizard.ts:8926
 msgid "DNS for Games & RU"
 msgstr "遊戲與 RU 專用 DNS"
 
@@ -6471,6 +6546,18 @@ msgstr "DNS：已解析為 %s（未符合任何子網規則）"
 msgid "DNS: remote proxy"
 msgstr "DNS：遠端代理"
 
+#: src/tachyon/connectionWizard.ts:1023
+msgid "DNSPod / Tencent (119.29.29.29, DoH HTTPS — China Mainland)"
+msgstr "DNSPod / 騰訊 (119.29.29.29, DoH HTTPS — 中國大陸)"
+
+#: src/tachyon/connectionWizard.ts:1119
+msgid "DNSPod / Tencent (UDP 119.29.29.29, 1.12.12.12) — China"
+msgstr "DNSPod / 騰訊 (UDP 119.29.29.29, 1.12.12.12) — 中國"
+
+#: src/tachyon/connectionWizard.ts:1025
+msgid "DNSPod DoH"
+msgstr "DNSPod DoH"
+
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:687
 msgid "DOWNLINK (RX)"
 msgstr "下行 (RX)"
@@ -6632,7 +6719,7 @@ msgstr ""
 msgid "DeepSeek и Manus"
 msgstr "DeepSeek 與 Manus"
 
-#: src/tachyon/connectionWizard.ts:4374 src/tachyon/connectionWizard.ts:4678
+#: src/tachyon/connectionWizard.ts:4861 src/tachyon/connectionWizard.ts:5165
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:518
 #: src/views/outbounds.ts:11436 src/views/outbounds.ts:12419
 #: src/views/outbounds.ts:4170 src/views/outbounds.ts:9974
@@ -6711,7 +6798,10 @@ msgid ""
 "tachyon/flight records, then verifies direct vs proxy reachability via HTTPS "
 "HEAD batch probes with a short recheck. Root-domain expansion via Public "
 "Suffix List is controlled by the option below."
-msgstr "預設：使用 Tachyon Core 異常計數器（≥2 次失敗）與失敗的 /tachyon/flight 記錄，再透過 HTTPS HEAD 批次探測並短暫複檢來核實直連與代理可達性。根域名展開（Public Suffix List）由下方選項控制。"
+msgstr ""
+"預設：使用 Tachyon Core 異常計數器（≥2 次失敗）與失敗的 /tachyon/flight 記"
+"錄，再透過 HTTPS HEAD 批次探測並短暫複檢來核實直連與代理可達性。根域名展開"
+"（Public Suffix List）由下方選項控制。"
 
 #: src/tachyon/tabs/diagnostic/partials/renderStabilityModal.ts:811
 msgid "Degraded"
@@ -6851,7 +6941,7 @@ msgstr "封包分段/Desync"
 msgid "Desync (Built-in TCP/UDP Fragmentation)"
 msgstr "封包分段/Desync（內建 TCP/UDP 分片）"
 
-#: src/tachyon/connectionWizard.ts:3142 src/views/outbounds.ts:12055
+#: src/tachyon/connectionWizard.ts:3629 src/views/outbounds.ts:12055
 #: src/views/section.ts:14510
 msgid "Desync Mode"
 msgstr "Desync 模式"
@@ -6860,7 +6950,7 @@ msgstr "Desync 模式"
 msgid "Desync Modes (--mode)"
 msgstr "Desync 模式 (--mode)"
 
-#: src/tachyon/connectionWizard.ts:3110 src/views/outbounds.ts:12014
+#: src/tachyon/connectionWizard.ts:3597 src/views/outbounds.ts:12014
 #: src/views/section.ts:14474
 msgid "Desync Preset"
 msgstr "Desync 預設"
@@ -6939,7 +7029,7 @@ msgstr "裝置 / 主機"
 msgid "Device Cards Grid"
 msgstr "裝置卡片格線"
 
-#: src/tachyon/connectionWizard.ts:4618 src/views/outbounds.ts:11492
+#: src/tachyon/connectionWizard.ts:5105 src/views/outbounds.ts:11492
 #: src/views/section.ts:15723
 msgid "Device ID (optional)"
 msgstr "裝置 ID（選填）"
@@ -7176,7 +7266,9 @@ msgstr "直連規則"
 msgid ""
 "Direct Telegram gateway IPs when DNS is unreliable, e.g. 2=149.154.167.220, "
 "4=149.154.167.91"
-msgstr "DNS 不可靠時的 Telegram 閘道器直連 IP，例如 2=149.154.167.220, 4=149.154.167.91"
+msgstr ""
+"DNS 不可靠時的 Telegram 閘道器直連 IP，例如 2=149.154.167.220, "
+"4=149.154.167.91"
 
 #: src/tachyon/tabs/diagnostic/partials/renderAiDoctorModal.ts:547
 msgid "Direct WAN"
@@ -7206,6 +7298,15 @@ msgstr "直連 WAN 路徑"
 #: src/views/settings.ts:7305
 msgid "Direct WAN probes (work with a single WAN / USB modem):"
 msgstr "直連 WAN 探測（支援單 WAN / USB 數據機）："
+
+#: src/tachyon/connectionWizard.ts:1392
+msgid ""
+"Direct access for domestic Iranian sites (geosite-ir + geoip-ir), proxied "
+"international traffic, plus ad, malware, and phishing protection from Iran-"
+"sing-box-rules."
+msgstr ""
+"伊朗本土網站直連存取（geosite-ir + geoip-ir），國際流量走代理，並包含來自 "
+"Iran-sing-box-rules 的廣告、惡意軟體與網路釣魚防護。"
 
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:3056
 msgid "Direct bypass"
@@ -7240,7 +7341,7 @@ msgstr "直連路由警告：套用路由標記失敗"
 msgid "Direct routing bypassing proxy (WAN)"
 msgstr "繞過代理的直連路由 (WAN)"
 
-#: src/tachyon/connectionWizard.ts:7026
+#: src/tachyon/connectionWizard.ts:7513
 msgid "Direct via router WAN"
 msgstr "透過路由器 WAN 直連"
 
@@ -7282,7 +7383,7 @@ msgstr ""
 "連線從此來源匯入的代理節點時停用 TLS 憑證驗證（僅在伺服器使用自簽或不相符的憑"
 "證時啟用）。"
 
-#: src/tachyon/connectionWizard.ts:5037
+#: src/tachyon/connectionWizard.ts:5524
 msgid "Disable UDP DTLS (force TCP TLS only)"
 msgstr "停用 UDP DTLS（強制僅使用 TCP TLS）"
 
@@ -7388,7 +7489,7 @@ msgstr "Discord (community-discord.trs)"
 msgid "Discord (text, voice & CDN)"
 msgstr "Discord（文字、語音與 CDN）"
 
-#: src/tachyon/connectionWizard.ts:1224
+#: src/tachyon/connectionWizard.ts:1576
 msgid "Discord + YouTube + Twitch"
 msgstr "Discord + YouTube + Twitch"
 
@@ -7396,7 +7497,7 @@ msgstr "Discord + YouTube + Twitch"
 msgid "Discord Voice (только голосовые UDP-серверы)"
 msgstr "Discord 語音（僅語音 UDP 伺服器）"
 
-#: src/tachyon/connectionWizard.ts:1200
+#: src/tachyon/connectionWizard.ts:1552
 msgid ""
 "Discord voice/CDN, YouTube, Twitch, Roblox, Supercell, EA & FACEIT via "
 "proxy; Steam, Riot, Epic Games & Tarkov direct for lowest ping."
@@ -7424,7 +7525,7 @@ msgstr "Disney+、HBO Max、Prime Video、Hulu 與 Plex"
 msgid "Disorder (Out-of-order TCP Split)"
 msgstr "Disorder（亂序 TCP 拆分）"
 
-#: src/tachyon/connectionWizard.ts:3071
+#: src/tachyon/connectionWizard.ts:3558
 msgid "Disorder (out-of-order TCP segments without fake)"
 msgstr "Disorder（無偽造封包的亂序 TCP 分段）"
 
@@ -7861,11 +7962,11 @@ msgstr "eBPF TC 中的動態 QoS / DSCP 標記"
 msgid "EA App (ex-Origin): Apex / Battlefield / EA FC"
 msgstr "EA App（原 Origin）：Apex / Battlefield / EA FC"
 
-#: src/tachyon/connectionWizard.ts:790
+#: src/tachyon/connectionWizard.ts:840
 msgid "EA App (ex-Origin): Apex Legends, Battlefield, EA FC"
 msgstr "EA App（原 Origin）：Apex Legends、Battlefield、EA FC"
 
-#: src/tachyon/connectionWizard.ts:1121
+#: src/tachyon/connectionWizard.ts:1469
 msgid "ESSENTIAL"
 msgstr "核心"
 
@@ -8133,11 +8234,11 @@ msgstr "啟用智慧偵測"
 msgid "Enable Telegram Bot"
 msgstr "啟用 Telegram 機器人"
 
-#: src/tachyon/connectionWizard.ts:3796 src/tachyon/connectionWizard.ts:4037
+#: src/tachyon/connectionWizard.ts:4283 src/tachyon/connectionWizard.ts:4524
 msgid "Enable UDP over TCP (UoT)"
 msgstr "啟用 UDP over TCP (UoT)"
 
-#: src/tachyon/connectionWizard.ts:4141
+#: src/tachyon/connectionWizard.ts:4628
 msgid "Enable Virtual HTTP/3 Wrapper (vHTTP)"
 msgstr "啟用虛擬 HTTP/3 封裝器 (vHTTP)"
 
@@ -8280,11 +8381,15 @@ msgstr ""
 "GTA RP、CS 等）原始入站 UDP 的行動/LTE 電信業者（如 MegaFon、MTS 等）尤為必"
 "要。"
 
-#: src/tachyon/connectionWizard.ts:977
+#: src/tachyon/connectionWizard.ts:1028
+msgid "Encrypted DoH resolver by Tencent DNSPod (doh.pub)"
+msgstr "騰訊 DNSPod 提供的加密 DoH 解析器 (doh.pub)"
+
+#: src/tachyon/connectionWizard.ts:1069
 msgid "Encrypted DoH with built-in ad, tracker, and phishing blocker"
 msgstr "內建廣告、追蹤器與釣魚攔截功能的加密 DoH"
 
-#: src/tachyon/connectionWizard.ts:925
+#: src/tachyon/connectionWizard.ts:975
 msgid "Encrypted Russian DNS over HTTPS with local CDN accuracy"
 msgstr "具備本地 CDN 精準解析的俄羅斯加密 DNS over HTTPS"
 
@@ -8330,7 +8435,7 @@ msgstr "片尾資訊卡 / 演職員表"
 msgid "Endpoint"
 msgstr "端點"
 
-#: src/tachyon/connectionWizard.ts:2946
+#: src/tachyon/connectionWizard.ts:3433
 msgid "Endpoint UDP Port"
 msgstr "端點 UDP 連接埠"
 
@@ -8521,11 +8626,11 @@ msgstr "環境"
 msgid "Ephemeral node"
 msgstr "臨時節點"
 
-#: src/tachyon/connectionWizard.ts:5333
+#: src/tachyon/connectionWizard.ts:5820
 msgid "Ephemeral node (remove on disconnect)"
 msgstr "臨時節點（中斷連線時移除）"
 
-#: src/tachyon/connectionWizard.ts:780
+#: src/tachyon/connectionWizard.ts:830
 msgid "Epic Games (Fortnite / Rocket League / EasyAntiCheat)"
 msgstr "Epic Games（Fortnite / Rocket League / EasyAntiCheat）"
 
@@ -8558,7 +8663,7 @@ msgstr "執行產生器出錯："
 msgid "Error running trace:"
 msgstr "執行追蹤出錯："
 
-#: src/tachyon/connectionWizard.ts:6119
+#: src/tachyon/connectionWizard.ts:6606
 msgid "Error starting DNS benchmark"
 msgstr "啟動 DNS 基準測試出錯"
 
@@ -8575,7 +8680,7 @@ msgstr "錯誤："
 msgid "Escape from Tarkov"
 msgstr "逃離塔科夫 (Escape from Tarkov)"
 
-#: src/tachyon/connectionWizard.ts:785
+#: src/tachyon/connectionWizard.ts:835
 msgid "Escape from Tarkov (Battlestate Games servers)"
 msgstr "逃離塔科夫（Battlestate Games 伺服器）"
 
@@ -8757,7 +8862,7 @@ msgstr "已執行 / 已略過 / 已還原："
 msgid "Exit Country"
 msgstr "出口國家/地區"
 
-#: src/tachyon/connectionWizard.ts:5276
+#: src/tachyon/connectionWizard.ts:5763
 msgid "Exit Node (optional)"
 msgstr "出口節點（選填）"
 
@@ -8958,7 +9063,7 @@ msgstr "僅支援外部儲存裝置。路由器內部快閃記憶體 (NAND) 將�
 msgid "External storage ready"
 msgstr "外部儲存裝置已就緒"
 
-#: src/tachyon/connectionWizard.ts:3340
+#: src/tachyon/connectionWizard.ts:3827
 msgid "Extra CLI Strategy String (optional)"
 msgstr "額外 CLI 策略字串（選填）"
 
@@ -8974,7 +9079,7 @@ msgstr "額外 HTTP 請求標頭"
 msgid "Extracting"
 msgstr "正在解壓縮"
 
-#: src/tachyon/connectionWizard.ts:795
+#: src/tachyon/connectionWizard.ts:845
 msgid "FACEIT (CS2 servers & anti-cheat)"
 msgstr "FACEIT（CS2 伺服器與反作弊）"
 
@@ -9006,7 +9111,7 @@ msgstr "篩選群組"
 msgid "FPTN Access Token"
 msgstr "FPTN 存取權杖"
 
-#: src/tachyon/connectionWizard.ts:3393
+#: src/tachyon/connectionWizard.ts:3880
 msgid "FPTN Access Token (fptn:// or fptnb://)"
 msgstr "FPTN 存取權杖（fptn:// 或 fptnb://）"
 
@@ -9042,9 +9147,13 @@ msgstr "透過 fptn:// 存取權杖建立的 FPTN 自適應 VPN 隧道"
 msgid "FPTN section accepts only fptn:// or fptnb:// links"
 msgstr "FPTN 分流組僅接受 fptn:// 或 fptnb:// 連結"
 
-#: src/tachyon/connectionWizard.ts:1148
+#: src/tachyon/connectionWizard.ts:1299 src/tachyon/connectionWizard.ts:1498
 msgid "FULL + ADBLOCK"
 msgstr "完整 + 廣告攔截"
+
+#: src/tachyon/connectionWizard.ts:1388
+msgid "FULL + SHIELD"
+msgstr "完整 + 防護盾"
 
 #: src/views/section.ts:18150
 msgid "Fail Policy Check Interval (s)"
@@ -9355,7 +9464,7 @@ msgstr "匯入移轉憑證失敗"
 msgid "Failed to inspect filtered connections"
 msgstr "檢查已篩選連線失敗"
 
-#: src/tachyon/connectionWizard.ts:2537 src/views/outbounds.ts:6147
+#: src/tachyon/connectionWizard.ts:3024 src/views/outbounds.ts:6147
 msgid "Failed to inspect key"
 msgstr "檢查金鑰失敗"
 
@@ -9512,7 +9621,7 @@ msgstr "執行診斷失敗 — 是否已安裝 tachyon 執行檔？"
 msgid "Failed to save changes."
 msgstr "儲存變更失敗。"
 
-#: src/tachyon/connectionWizard.ts:7208
+#: src/tachyon/connectionWizard.ts:7695
 msgid "Failed to save configuration"
 msgstr "儲存設定失敗"
 
@@ -9553,7 +9662,7 @@ msgstr "儲存快照失敗"
 msgid "Failed to set temporary override"
 msgstr "設定臨時覆蓋失敗"
 
-#: src/tachyon/connectionWizard.ts:6106 src/tachyon/methods/shell/index.ts:2254
+#: src/tachyon/connectionWizard.ts:6593 src/tachyon/methods/shell/index.ts:2254
 msgid "Failed to start DNS benchmark"
 msgstr "啟動 DNS 基準測試失敗"
 
@@ -9740,7 +9849,7 @@ msgstr "失敗原因"
 msgid "Fake + Disorder (RAW Fake + Out-of-order MidSLD)"
 msgstr "Fake + Disorder（RAW 偽造封包 + MidSLD 亂序）"
 
-#: src/tachyon/connectionWizard.ts:3036
+#: src/tachyon/connectionWizard.ts:3523
 msgid "Fake + Disorder (fake + out-of-order TCP segments)"
 msgstr "Fake + Disorder（偽造封包 + 亂序 TCP 分段）"
 
@@ -9748,11 +9857,11 @@ msgstr "Fake + Disorder（偽造封包 + 亂序 TCP 分段）"
 msgid "Fake + Split (RAW Fake + MidSLD Split)"
 msgstr "Fake + Split（RAW 偽造封包 + MidSLD 分割）"
 
-#: src/tachyon/connectionWizard.ts:3050
+#: src/tachyon/connectionWizard.ts:3537
 msgid "Fake + Split at SNI (fake + 2 TCP segments)"
 msgstr "Fake + SNI 處分割（偽造封包 + 2 個 TCP 分段）"
 
-#: src/tachyon/connectionWizard.ts:3085
+#: src/tachyon/connectionWizard.ts:3572
 msgid "Fake ClientHello with low TTL / Fooling"
 msgstr "低 TTL / Fooling 偽造 ClientHello"
 
@@ -9764,7 +9873,7 @@ msgstr "偽造封包干擾（Fooling）"
 msgid "Fake Packet Injection Only (RAW/TTL)"
 msgstr "僅注入偽造封包（RAW/TTL）"
 
-#: src/tachyon/connectionWizard.ts:3280 src/views/outbounds.ts:12180
+#: src/tachyon/connectionWizard.ts:3767 src/views/outbounds.ts:12180
 #: src/views/section.ts:14637
 msgid "Fake Packet TTL"
 msgstr "偽造封包 TTL"
@@ -9797,7 +9906,7 @@ msgstr "偽造封包重複次數 (--repeats)"
 msgid "Fake SNI (RU Allowlist / Custom)"
 msgstr "偽造 SNI（RU 允許清單 / 自訂）"
 
-#: src/tachyon/connectionWizard.ts:3296
+#: src/tachyon/connectionWizard.ts:3783
 msgid "Fake SNI Domain (Whitelist)"
 msgstr "偽造 SNI 網域（白名單）"
 
@@ -9865,7 +9974,7 @@ msgstr "FakeIP 運作正常；公網 IP 比對結果無法確定"
 msgid "FakeIP: Off"
 msgstr "FakeIP：關閉"
 
-#: src/tachyon/connectionWizard.ts:6389
+#: src/tachyon/connectionWizard.ts:6876
 msgid "FakeIPv6: off"
 msgstr "FakeIPv6：關閉"
 
@@ -9954,7 +10063,11 @@ msgstr "快速 (>1MB/s)"
 msgid "Fast AEAD cipher proxy with minimal router CPU overhead"
 msgstr "高速 AEAD 加密代理，路由器 CPU 負擔極低"
 
-#: src/tachyon/connectionWizard.ts:938
+#: src/tachyon/connectionWizard.ts:1015
+msgid "Fast encrypted DoH resolver for China Mainland (dns.alidns.com)"
+msgstr "適用於中國大陸的高速加密 DoH 解析器 (dns.alidns.com)"
+
+#: src/tachyon/connectionWizard.ts:988
 msgid "Fast global encrypted DNS resolver (cloudflare-dns.com)"
 msgstr "高速全球加密 DNS 解析器 (cloudflare-dns.com)"
 
@@ -10312,7 +10425,7 @@ msgstr "在 IPv4/IPv6 網路層對偽造封包/分割封包進行分片"
 msgid "Fragment fake/split packets at IPv4/IPv6 network layer."
 msgstr "在 IPv4/IPv6 網路層對偽造封包/分割封包進行分片。"
 
-#: src/tachyon/connectionWizard.ts:4466 src/views/outbounds.ts:11306
+#: src/tachyon/connectionWizard.ts:4953 src/views/outbounds.ts:11306
 #: src/views/section.ts:15530 src/views/server.ts:7658
 msgid "Framing Profile (obfs)"
 msgstr "訊框封裝設定 (obfs)"
@@ -10350,15 +10463,23 @@ msgstr "前置連接埠"
 msgid "Fronting proxy protocol"
 msgstr "前置代理協定"
 
+#: src/tachyon/connectionWizard.ts:1303
+msgid ""
+"Full China bypass whitelist (geosite-cn + geoip-cn direct) plus ad and "
+"tracker blocking (MetaCubeX category-ads-all + HaGeZi Pro)."
+msgstr ""
+"完整中國大陸分流白名單（geosite-cn + geoip-cn 直連）及廣告與追蹤器攔截"
+"（MetaCubeX category-ads-all + HaGeZi Pro）。"
+
 #: src/views/settings.ts:9369
 msgid "Full Edition Only"
 msgstr "僅限完整版"
 
-#: src/tachyon/connectionWizard.ts:1185
+#: src/tachyon/connectionWizard.ts:1535
 msgid "Full RU + Re:filter"
 msgstr "完整 RU + Re:filter"
 
-#: src/tachyon/connectionWizard.ts:1152
+#: src/tachyon/connectionWizard.ts:1502
 msgid ""
 "Full RU/Antifilter/Re:filter registries, YouTube, Discord, Telegram, AI, "
 "social & streaming, GitHub/Docker + HaGeZi Pro AdBlock and direct routing "
@@ -10425,7 +10546,7 @@ msgstr ""
 "在將伺服器傳入負載平衡器之前，進一步縮小此分流組所選出站分組/來源的範圍（例如"
 "排除 |WL| 或 Обход）。"
 
-#: src/tachyon/connectionWizard.ts:1196
+#: src/tachyon/connectionWizard.ts:1548
 msgid "GAMING"
 msgstr "遊戲"
 
@@ -10477,11 +10598,11 @@ msgstr "遊戲"
 msgid "Games & Launchers"
 msgstr "遊戲與啟動器"
 
-#: src/tachyon/connectionWizard.ts:8460 src/tachyon/connectionWizard.ts:8466
+#: src/tachyon/connectionWizard.ts:8969 src/tachyon/connectionWizard.ts:8975
 msgid "Games & RU Direct"
 msgstr "遊戲與 RU 直連"
 
-#: src/tachyon/connectionWizard.ts:8333
+#: src/tachyon/connectionWizard.ts:8834
 msgid "Games & RU Services (Direct)"
 msgstr "遊戲與 RU 服務（直連）"
 
@@ -10501,11 +10622,11 @@ msgstr "已停用遊戲反作弊繞過"
 msgid "Gaming anti-cheat direct bypass enabled"
 msgstr "已啟用遊戲反作弊直連繞過"
 
-#: src/tachyon/connectionWizard.ts:1194
+#: src/tachyon/connectionWizard.ts:1546
 msgid "Gaming, Discord, YouTube & Streaming"
 msgstr "遊戲、Discord、YouTube 與串流媒體"
 
-#: src/tachyon/connectionWizard.ts:2607 src/views/outbounds.ts:6171
+#: src/tachyon/connectionWizard.ts:3094 src/views/outbounds.ts:6171
 msgid "Gateway"
 msgstr "閘道器"
 
@@ -10513,7 +10634,7 @@ msgstr "閘道器"
 msgid "Gateway API Endpoint Override"
 msgstr "閘道器 API 端點覆蓋"
 
-#: src/tachyon/connectionWizard.ts:2753
+#: src/tachyon/connectionWizard.ts:3240
 msgid "Gateway Endpoint Override"
 msgstr "閘道器端點覆蓋"
 
@@ -10523,7 +10644,7 @@ msgid ""
 "always bypass interception."
 msgstr "始終繞過流量攔截的企業 SSL-VPN 用戶端閘道 IP 位址、CIDR 或主機名稱。"
 
-#: src/tachyon/connectionWizard.ts:2770 src/views/outbounds.ts:6478
+#: src/tachyon/connectionWizard.ts:3257 src/views/outbounds.ts:6478
 msgid "Gateway RSA Public Key (PEM Override)"
 msgstr "閘道器 RSA 公鑰（PEM 覆蓋）"
 
@@ -10656,6 +10777,10 @@ msgstr "GitHub API Token（選填）"
 msgid "GitLab, Atlassian (Jira, Trello), Notion и Miro"
 msgstr "GitLab、Atlassian (Jira, Trello)、Notion 與 Miro"
 
+#: src/tachyon/connectionWizard.ts:1185
+msgid "Global"
+msgstr "全域"
+
 #: src/constants.ts:29
 msgid "Global & China AdBlock — Category Ads All (Block)"
 msgstr "全球與中國廣告攔截 — Category Ads All（攔截）"
@@ -10685,6 +10810,10 @@ msgstr "全球檢測"
 msgid "Global check failed"
 msgstr "全球檢測失敗"
 
+#: src/tachyon/connectionWizard.ts:1043
+msgid "Global encrypted DoH by Cloudflare (recommended for proxied traffic)"
+msgstr "Cloudflare 全球加密 DoH（推薦用於代理流量）"
+
 #: src/views/settings.ts:8517
 msgid "Global peer cap for router conntrack safety (4..256)."
 msgstr "保障路由器 conntrack 安全的全域對等節點上限 (4..256)。"
@@ -10696,6 +10825,10 @@ msgstr "訂閱、代理連結、隧道與封包分段/Desync 全域池"
 #: src/views/section.ts:19456
 msgid "Global rules"
 msgstr "全域規則"
+
+#: src/tachyon/connectionWizard.ts:1620
+msgid "Global: AI, Streaming & Social Split"
+msgstr "全球：AI、串流媒體與社群分流"
 
 #: src/tachyon/appShell.ts:2942
 msgid "Go to Dashboard"
@@ -10713,15 +10846,19 @@ msgstr "Google AI (Gemini / NotebookLM)"
 msgid "Google China Services (Direct)"
 msgstr "Google 中國服務（直連）"
 
+#: src/tachyon/connectionWizard.ts:778
+msgid "Google China Services (google-cn Direct)"
+msgstr "Google 中國服務（google-cn 直連）"
+
 #: src/constants.ts:180
 msgid "Google Cloud Platform / GCP (подсети ДЦ)"
 msgstr "Google Cloud Platform / GCP（資料中心子網）"
 
-#: src/tachyon/connectionWizard.ts:959
+#: src/tachyon/connectionWizard.ts:1051
 msgid "Google DNS (8.8.8.8, DoH HTTPS — dns.google)"
 msgstr "Google DNS (8.8.8.8, DoH HTTPS — dns.google)"
 
-#: src/tachyon/connectionWizard.ts:961
+#: src/tachyon/connectionWizard.ts:1053
 msgid "Google DoH"
 msgstr "Google DoH"
 
@@ -10733,7 +10870,7 @@ msgstr "Google Gemini API (gemini-2.5-flash / pro)"
 msgid "Google Meet"
 msgstr "Google Meet"
 
-#: src/tachyon/connectionWizard.ts:810
+#: src/tachyon/connectionWizard.ts:860
 msgid "Google Play (Android APK downloads)"
 msgstr "Google Play（Android APK 下載）"
 
@@ -10904,7 +11041,7 @@ msgstr "匯入至全域連線池的 HTTP/HTTPS 訂閱連結。"
 msgid "HTTPS / HTTP/3 tunnel compatible with modern web edge infrastructure"
 msgstr "相容現代 Web 邊緣基礎設施的 HTTPS / HTTP/3 隧道"
 
-#: src/tachyon/connectionWizard.ts:4152
+#: src/tachyon/connectionWizard.ts:4639
 msgid "HTTPS / QUIC Port"
 msgstr "HTTPS / QUIC 連接埠"
 
@@ -10930,7 +11067,7 @@ msgstr "模擬標準瀏覽器流量的 HTTPS/HTTP2/HTTP3 正向代理"
 msgid "HWID"
 msgstr "HWID"
 
-#: src/tachyon/connectionWizard.ts:1187
+#: src/tachyon/connectionWizard.ts:1537
 msgid "HaGeZi Pro AdBlock"
 msgstr "HaGeZi Pro 廣告攔截"
 
@@ -11247,7 +11384,7 @@ msgstr ""
 "架設您自己的 VLESS Reality、Hysteria2、TUIC、AmneziaWG 或 SOCKS5 伺服器用於遠"
 "端存取。"
 
-#: src/tachyon/connectionWizard.ts:2327
+#: src/tachyon/connectionWizard.ts:2814
 msgid ""
 "Host your own VPN/proxy server on this router (VLESS Reality, AmneziaWG, "
 "Hysteria2, TUIC, TewFai, AnyTLS) with 1-click key generation."
@@ -11533,11 +11670,11 @@ msgstr ""
 "為 FakeIP 回應保留的 IPv4 CIDR 範圍（預設：198.18.0.0/15）。不可與 TUN IPv4 "
 "子網重疊。"
 
-#: src/tachyon/connectionWizard.ts:6469
+#: src/tachyon/connectionWizard.ts:6956
 msgid "IPv4 DNS only (A)"
 msgstr "僅 IPv4 DNS (A)"
 
-#: src/tachyon/connectionWizard.ts:6510
+#: src/tachyon/connectionWizard.ts:6997
 msgid "IPv4 DNS only (A) — locked in IPv4 Only mode"
 msgstr "僅 IPv4 DNS (A) — 在僅 IPv4 模式下鎖定"
 
@@ -11603,7 +11740,7 @@ msgstr ""
 "為 FakeIP 回應保留的 IPv6 CIDR 範圍（預設：2001:2::/48）。不可與 TUN IPv6 子"
 "網重疊。"
 
-#: src/tachyon/connectionWizard.ts:6473
+#: src/tachyon/connectionWizard.ts:6960
 msgid "IPv6 DNS only (AAAA)"
 msgstr "僅 IPv6 DNS (AAAA)"
 
@@ -11637,7 +11774,7 @@ msgstr "IPv6 洩漏防護：已啟用"
 msgid "IPv6 Leak Guard: Off"
 msgstr "IPv6 洩漏防護：已關閉"
 
-#: src/tachyon/connectionWizard.ts:6537
+#: src/tachyon/connectionWizard.ts:7024
 msgid "IPv6 Leak Protection (IPv6 Leak Guard)"
 msgstr "IPv6 洩漏防護 (IPv6 Leak Guard)"
 
@@ -11645,7 +11782,7 @@ msgstr "IPv6 洩漏防護 (IPv6 Leak Guard)"
 msgid "IPv6 Leak Protection (Leak Guard)"
 msgstr "IPv6 洩漏防護 (Leak Guard)"
 
-#: src/tachyon/connectionWizard.ts:6397 src/views/settings.ts:5991
+#: src/tachyon/connectionWizard.ts:6884 src/views/settings.ts:5991
 msgid "IPv6 Mode"
 msgstr "IPv6 模式"
 
@@ -11680,9 +11817,13 @@ msgstr "僅 IPv6 (AAAA)"
 msgid "IPv6 pool (CIDR)"
 msgstr "IPv6 位址池 (CIDR)"
 
-#: src/tachyon/connectionWizard.ts:6350
+#: src/tachyon/connectionWizard.ts:6837
 msgid "IPv6, FakeIPv6 & Leak Protection"
 msgstr "IPv6、FakeIPv6 與洩漏防護"
+
+#: src/tachyon/connectionWizard.ts:1416
+msgid "IR Ads / Malware / Phishing Block"
+msgstr "伊朗廣告 / 惡意軟體 / 釣魚攔截"
 
 #: src/tachyon/tabs/diagnostic/partials/renderLeakCheckModal.ts:208
 msgid "ISP / Organization"
@@ -11692,7 +11833,7 @@ msgstr "網路業者 / 組織"
 msgid "ISP DNS"
 msgstr "網路業者 DNS"
 
-#: src/tachyon/connectionWizard.ts:6656
+#: src/tachyon/connectionWizard.ts:7143
 msgid "ISP DNS IP address (comma separated)"
 msgstr "網路業者 DNS IP 位址（以逗號分隔）"
 
@@ -11759,7 +11900,7 @@ msgstr ""
 "如果所有主 DNS 連續失敗 3 次，查詢將以明文傳送至網路業者 DNS。僅作最後防線使"
 "用，以防完全斷網。"
 
-#: src/tachyon/connectionWizard.ts:5232
+#: src/tachyon/connectionWizard.ts:5719
 msgid "If omitted, an interactive login URL is printed in the service logs."
 msgstr "如留空，互動式登入 URL 將輸出在服務日誌中。"
 
@@ -11921,7 +12062,7 @@ msgstr "入站 JSON 不能為空"
 msgid "Inbound JSON must be an object with a type field"
 msgstr "入站 JSON 必須是包含 type 欄位的物件"
 
-#: src/tachyon/connectionWizard.ts:2317
+#: src/tachyon/connectionWizard.ts:2804
 msgid "Inbound Server on Router (Host)"
 msgstr "路由器上的入站伺服器（主機）"
 
@@ -12127,7 +12268,7 @@ msgstr ""
 msgid "Indigo"
 msgstr "靛青"
 
-#: src/tachyon/connectionWizard.ts:5632
+#: src/tachyon/connectionWizard.ts:6119
 msgid "Individual Lists from tachyon-lists Catalog"
 msgstr "來自 tachyon-lists 目錄的獨立清單"
 
@@ -12232,7 +12373,7 @@ msgstr "內嵌 tls-crypt 金鑰（與 tls-auth 互斥）"
 msgid "Inner Cipher"
 msgstr "內層加密演算法"
 
-#: src/tachyon/connectionWizard.ts:4319
+#: src/tachyon/connectionWizard.ts:4806
 msgid "Inner PQC Cipher"
 msgstr "內層 PQC 加密演算法"
 
@@ -12248,7 +12389,7 @@ msgstr "不安全並行"
 msgid "Inspect"
 msgstr "檢查"
 
-#: src/tachyon/connectionWizard.ts:2555 src/views/outbounds.ts:6220
+#: src/tachyon/connectionWizard.ts:3042 src/views/outbounds.ts:6220
 msgid "Inspect key"
 msgstr "檢查金鑰"
 
@@ -12256,7 +12397,7 @@ msgstr "檢查金鑰"
 msgid "Inspecting key metadata..."
 msgstr "正在檢查金鑰後設資料..."
 
-#: src/tachyon/connectionWizard.ts:2554
+#: src/tachyon/connectionWizard.ts:3041
 msgid "Inspecting key..."
 msgstr "正在檢查金鑰..."
 
@@ -12402,6 +12543,10 @@ msgid ""
 msgstr ""
 "附加 eBPF TC ingress 程式的介面（例如 br-lan）。留空則重複使用已託管的 LAN 介"
 "面。"
+
+#: src/tachyon/connectionWizard.ts:1371
+msgid "International Traffic Proxied"
+msgstr "國際流量走代理"
 
 #: src/views/balancers.ts:1415
 msgid "Interrupt Existing Connections on Switch"
@@ -12879,7 +13024,7 @@ msgid ""
 "option"
 msgstr "無效的全域規則 \"%s\"：預期為受支援選項的 \"option: value\" 格式"
 
-#: src/tachyon/connectionWizard.ts:7256
+#: src/tachyon/connectionWizard.ts:7743
 msgid "Invalid link format"
 msgstr "無效的連結格式"
 
@@ -13020,13 +13165,26 @@ msgstr "伊朗與全球惡意軟體網域（攔截）"
 msgid "Iran & Global Phishing Domains (Block)"
 msgstr "伊朗與全球釣魚網域（攔截）"
 
-#: src/helpers/communityListPicker.ts:239 src/views/settings.ts:4618
+#: src/helpers/communityListPicker.ts:239 src/tachyon/connectionWizard.ts:1183
+#: src/views/settings.ts:4618
 msgid "Iran (IR)"
 msgstr "伊朗 (IR)"
+
+#: src/tachyon/connectionWizard.ts:798
+msgid "Iran Domestic Banking & Categories (Direct)"
+msgstr "伊朗國內銀行與分類（直連）"
 
 #: src/constants.ts:33
 msgid "Iran Domestic Categories & Banking (Direct)"
 msgstr "伊朗國內分類與銀行（直連）"
+
+#: src/tachyon/connectionWizard.ts:788
+msgid "Iran Domestic Domains (geosite-ir Direct)"
+msgstr "伊朗國內網域（geosite-ir 直連）"
+
+#: src/tachyon/connectionWizard.ts:793
+msgid "Iran Domestic IPs (geoip-ir Direct)"
+msgstr "伊朗國內 IP（geoip-ir 直連）"
 
 #: src/constants.ts:31
 msgid "Iran Local Domains (Direct)"
@@ -13035,6 +13193,18 @@ msgstr "伊朗本地網域（直連）"
 #: src/constants.ts:32
 msgid "Iran Local IPs / GeoIP IR (Direct)"
 msgstr "伊朗本地 IP / GeoIP IR（直連）"
+
+#: src/tachyon/connectionWizard.ts:1386
+msgid "Iran: Bypass Local + Ad & Malware Shield"
+msgstr "伊朗：本地繞過 + 廣告與惡意軟體防護"
+
+#: src/tachyon/connectionWizard.ts:1339
+msgid "Iran: Bypass Local Direct (Recommended)"
+msgstr "伊朗：本地流量直連繞過（建議）"
+
+#: src/tachyon/connectionWizard.ts:1370
+msgid "Iranian Banks & Shaparak Direct"
+msgstr "伊朗銀行與 Shaparak 直連"
 
 #: src/views/parental.ts:1596
 msgid "Isolate Local LAN"
@@ -13206,7 +13376,7 @@ msgstr "傳輸封包的垃圾資料大小"
 msgid "KB"
 msgstr "KB"
 
-#: src/tachyon/connectionWizard.ts:833
+#: src/tachyon/connectionWizard.ts:883
 msgid "Kazakhstan (inside): Kaspi, Halyk, Freedom, eGov & KZ services"
 msgstr "哈薩克（境內）：Kaspi、Halyk、Freedom、eGov 及哈薩克本地服務"
 
@@ -13256,13 +13426,15 @@ msgstr "Keenetic 使用 iptables 實現 TProxy。選擇單一策略需要啟用 
 msgid ""
 "Keep \"Auto\" to issue a single config request. \"All available\" applies "
 "only when a single country is selected to avoid gateway rate limits."
-msgstr "保持「自動」只發出一次配置請求。「全部可用」僅在只選中一個國家時才可生效，以避免閘道器限流。"
+msgstr ""
+"保持「自動」只發出一次配置請求。「全部可用」僅在只選中一個國家時才可生效，以"
+"避免閘道器限流。"
 
 #: src/views/section.ts:18041
 msgid "Keep (default behavior)"
 msgstr "保持（預設行為）"
 
-#: src/tachyon/connectionWizard.ts:895
+#: src/tachyon/connectionWizard.ts:945
 msgid "Keep Current"
 msgstr "保持目前"
 
@@ -13278,11 +13450,11 @@ msgstr "保持 QUIC 啟用"
 msgid "Keep UDP Socket"
 msgstr "保持 UDP 通訊端"
 
-#: src/tachyon/connectionWizard.ts:893
+#: src/tachyon/connectionWizard.ts:943
 msgid "Keep current router DNS settings unchanged"
 msgstr "保持目前路由器 DNS 設定不變"
 
-#: src/tachyon/connectionWizard.ts:898
+#: src/tachyon/connectionWizard.ts:948
 msgid "Keep existing router DNS settings untouched"
 msgstr "保持現有路由器 DNS 設定不動"
 
@@ -13344,7 +13516,7 @@ msgid ""
 "Key direction for tls-auth (0 = server, 1 = client, empty = bidirectional)"
 msgstr "tls-auth 的金鑰方向（0 = 伺服器端，1 = 用戶端，留空 = 雙向）"
 
-#: src/tachyon/connectionWizard.ts:2546 src/views/outbounds.ts:6211
+#: src/tachyon/connectionWizard.ts:3033 src/views/outbounds.ts:6211
 msgid "Key inspection failed"
 msgstr "金鑰檢查失敗"
 
@@ -13395,7 +13567,7 @@ msgstr "L3 計分板"
 msgid "LAN Clients"
 msgstr "LAN 用戶端"
 
-#: src/tachyon/connectionWizard.ts:6831
+#: src/tachyon/connectionWizard.ts:7318
 msgid "LAN Device IPs for direct bypass (optional)"
 msgstr "用於直連繞過的 LAN 裝置 IP（選填）"
 
@@ -13434,7 +13606,7 @@ msgid ""
 "(source_hostname)."
 msgstr "在核心路由規則中直接比對的 LAN 用戶端主機名稱（source_hostname）。"
 
-#: src/tachyon/connectionWizard.ts:6431
+#: src/tachyon/connectionWizard.ts:6918
 msgid ""
 "LAN devices receive no IPv6 addresses (RA/DHCPv6/ULA disabled) and operate "
 "strictly over IPv4."
@@ -13588,7 +13760,7 @@ msgstr "最新版本"
 msgid "Latest version is installed"
 msgstr "已安裝最新版本"
 
-#: src/tachyon/connectionWizard.ts:1956
+#: src/tachyon/connectionWizard.ts:2385
 msgid "Launch Settings"
 msgstr "啟動設定"
 
@@ -13629,7 +13801,7 @@ msgstr "最低負載（活躍連線數 × RTT）"
 msgid "Least Load (Active Streams × RTT)"
 msgstr "最低負載（活躍串流數量 × RTT）"
 
-#: src/tachyon/connectionWizard.ts:2896
+#: src/tachyon/connectionWizard.ts:3383
 msgid "Leave blank to auto-generate on start or click button above"
 msgstr "留空以在啟動時自動產生，或點選上方按鈕"
 
@@ -13734,7 +13906,7 @@ msgstr ""
 "自動偵測到的網域及其已新增到的分流組清單。如需編輯或刪除，請開啟對應分流組的"
 "路由規則。"
 
-#: src/tachyon/connectionWizard.ts:6956
+#: src/tachyon/connectionWizard.ts:7443
 msgid "Listen Port"
 msgstr "監聽連接埠"
 
@@ -13993,7 +14165,7 @@ msgstr "載入中..."
 msgid "Loading…"
 msgstr "載入中…"
 
-#: src/tachyon/connectionWizard.ts:4753
+#: src/tachyon/connectionWizard.ts:5240
 msgid "Local"
 msgstr "本地"
 
@@ -14022,7 +14194,7 @@ msgstr "本地 DNS 快取已停用（0 筆記錄）"
 msgid "Local Process (process)"
 msgstr "本地處理程序 (process)"
 
-#: src/tachyon/connectionWizard.ts:5367
+#: src/tachyon/connectionWizard.ts:5854
 msgid "Local Tor Daemon SOCKS5 Port (127.0.0.1)"
 msgstr "本地 Tor 常駐程式 SOCKS5 連接埠 (127.0.0.1)"
 
@@ -14034,11 +14206,15 @@ msgstr "路由器上的本地 Tor SOCKS5 連接埠（預設：9050）。"
 msgid "Local Tor SOCKS5 proxy running on router"
 msgstr "執行在路由器上的本地 Tor SOCKS5 代理"
 
-#: src/tachyon/connectionWizard.ts:2964
+#: src/tachyon/connectionWizard.ts:1288
+msgid "Local Traffic Direct"
+msgstr "本地流量直連"
+
+#: src/tachyon/connectionWizard.ts:3451
 msgid "Local Tunnel IPv4 CIDR"
 msgstr "本地隧道 IPv4 CIDR"
 
-#: src/tachyon/connectionWizard.ts:4068
+#: src/tachyon/connectionWizard.ts:4555
 msgid "Local Tunnel IPv4 CIDR / MTU"
 msgstr "本地隧道 IPv4 CIDR / MTU"
 
@@ -14109,7 +14285,7 @@ msgstr "下限必須小於或等於上限"
 msgid "Lower bound must be >= 1 and <= upper bound"
 msgstr "下限必須大於或等於 1 且小於或等於上限"
 
-#: src/tachyon/connectionWizard.ts:912
+#: src/tachyon/connectionWizard.ts:962
 msgid "Lowest latency in RU and accurate local CDN resolution"
 msgstr "在俄羅斯延遲最低，且本地 CDN 解析準確"
 
@@ -14161,7 +14337,7 @@ msgstr "MASQUE 設定"
 msgid "MASQUE QUIC / TLS Parameters"
 msgstr "MASQUE QUIC / TLS 參數"
 
-#: src/tachyon/connectionWizard.ts:4049
+#: src/tachyon/connectionWizard.ts:4536
 msgid "MASQUE Server Public Key (Base64)"
 msgstr "MASQUE 伺服器公鑰 (Base64)"
 
@@ -14173,7 +14349,7 @@ msgstr "MASQUE TLS SNI"
 msgid "MASQUE URI"
 msgstr "MASQUE URI"
 
-#: src/tachyon/connectionWizard.ts:4116
+#: src/tachyon/connectionWizard.ts:4603
 msgid "MASQUE URI Template"
 msgstr "MASQUE URI 範本"
 
@@ -14205,7 +14381,7 @@ msgstr "MTU"
 msgid "MTU (AWG Tunnel MTU)"
 msgstr "MTU（AWG 隧道 MTU）"
 
-#: src/tachyon/connectionWizard.ts:4533
+#: src/tachyon/connectionWizard.ts:5020
 msgid "MTU (optional)"
 msgstr "MTU（選填）"
 
@@ -14224,7 +14400,7 @@ msgid ""
 "backup."
 msgstr "主 DNS 伺服器。如果選擇了多個伺服器，逾時時將切換至備用伺服器。"
 
-#: src/tachyon/connectionWizard.ts:1902
+#: src/tachyon/connectionWizard.ts:2331
 msgid "Main Subscription"
 msgstr "主訂閱"
 
@@ -14300,7 +14476,7 @@ msgstr "手動更新清單"
 msgid "Manual only"
 msgstr "僅手動"
 
-#: src/tachyon/connectionWizard.ts:2294
+#: src/tachyon/connectionWizard.ts:2781
 msgid ""
 "Manual protocol selection (Subscription, VLESS / HY2 / TUIC / SS, AmneziaWG, "
 "WARP, Core Desync, OpenVPN, Tor, etc.) and routing."
@@ -14604,7 +14780,7 @@ msgstr "MiB"
 msgid "Microsoft & GitHub Copilot"
 msgstr "Microsoft 與 GitHub Copilot"
 
-#: src/tachyon/connectionWizard.ts:800
+#: src/tachyon/connectionWizard.ts:850
 msgid "Microsoft & Xbox Live (Windows / Xbox CDN)"
 msgstr "Microsoft 與 Xbox Live (Windows / Xbox CDN)"
 
@@ -14620,7 +14796,7 @@ msgstr "中間"
 msgid "Midjourney, Flux и Civitai (AI-графика)"
 msgstr "Midjourney、Flux 與 Civitai（AI 繪圖）"
 
-#: src/tachyon/connectionWizard.ts:3803
+#: src/tachyon/connectionWizard.ts:4290
 msgid "Mieru Server Address"
 msgstr "Mieru 伺服器位址"
 
@@ -14632,7 +14808,7 @@ msgstr "Mieru 傳輸協定"
 msgid "Mieru protocol over TCP or UDP with port ranges"
 msgstr "基於 TCP 或 UDP 並支援連接埠範圍的 Mieru 協定"
 
-#: src/tachyon/connectionWizard.ts:3622
+#: src/tachyon/connectionWizard.ts:4109
 msgid "Min Idle Sessions / Timeout"
 msgstr "最小閒置工作階段 / 逾時"
 
@@ -14905,7 +15081,7 @@ msgstr "多連線選擇模式"
 msgid "Multi-Disorder (TLSRec + Fake + 3-way Out-of-order Split)"
 msgstr "Multi-Disorder（TLSRec + Fake + 3 路亂序分段）"
 
-#: src/tachyon/connectionWizard.ts:3043
+#: src/tachyon/connectionWizard.ts:3530
 msgid "Multi-Disorder (multi-cut reverse TCP segments)"
 msgstr "Multi-Disorder（多切分逆序 TCP 分段）"
 
@@ -14913,7 +15089,7 @@ msgstr "Multi-Disorder（多切分逆序 TCP 分段）"
 msgid "Multi-Split (3-way TLS Record + SNI + MidSLD)"
 msgstr "Multi-Split（3 路 TLS Record + SNI + MidSLD）"
 
-#: src/tachyon/connectionWizard.ts:3057
+#: src/tachyon/connectionWizard.ts:3544
 msgid "Multi-Split (multiple small TCP segments)"
 msgstr "Multi-Split（多個小型 TCP 分段）"
 
@@ -14952,7 +15128,7 @@ msgstr ""
 msgid "Multiplex"
 msgstr "多工"
 
-#: src/tachyon/connectionWizard.ts:3870
+#: src/tachyon/connectionWizard.ts:4357
 msgid "Multiplexing & Handshake Mode"
 msgstr "多工與交握模式"
 
@@ -14992,7 +15168,7 @@ msgstr "我的策略"
 msgid "NAND Flash Guard"
 msgstr "NAND 快閃記憶體保護"
 
-#: src/tachyon/connectionWizard.ts:1234
+#: src/tachyon/connectionWizard.ts:1588
 msgid "NO VPN NEEDED"
 msgstr "無需 VPN"
 
@@ -15051,7 +15227,9 @@ msgid ""
 "Native MTProto over TLS WebSocket bridge (wss://kws{dc}.web.telegram.org/"
 "apiws). Leave Server empty for official Telegram WS gateways or set a custom "
 "WS relay."
-msgstr "原生 MTProto over TLS WebSocket 橋接（wss://kws{dc}.web.telegram.org/apiws）。伺服器留空則使用 Telegram 官方 WS 閘道器，也可自定義 WS 中繼。"
+msgstr ""
+"原生 MTProto over TLS WebSocket 橋接（wss://kws{dc}.web.telegram.org/"
+"apiws）。伺服器留空則使用 Telegram 官方 WS 閘道器，也可自定義 WS 中繼。"
 
 #: src/views/balancers.ts:870
 msgid ""
@@ -15144,7 +15322,7 @@ msgstr "網路介面（WireGuard / OpenVPN / TUN）"
 msgid "Network Interface Name"
 msgstr "網路介面名稱"
 
-#: src/tachyon/connectionWizard.ts:5395
+#: src/tachyon/connectionWizard.ts:5882
 msgid "Network Interface Name (wg0, awg0, tun0)"
 msgstr "網路介面名稱 (wg0, awg0, tun0)"
 
@@ -15172,7 +15350,7 @@ msgstr "網路介面設定"
 msgid "Network routing core"
 msgstr "網路路由核心"
 
-#: src/tachyon/connectionWizard.ts:5953
+#: src/tachyon/connectionWizard.ts:6440
 msgid "New Section Name"
 msgstr "新分流組名稱"
 
@@ -15212,7 +15390,7 @@ msgstr "新聞、BT 種子與 Tor"
 msgid "Next"
 msgstr "下一步"
 
-#: src/tachyon/connectionWizard.ts:9649
+#: src/tachyon/connectionWizard.ts:10166
 msgid "Next →"
 msgstr "下一步 →"
 
@@ -15275,7 +15453,7 @@ msgstr ""
 "在 LAN 中未發現智慧電視或 Android TV 裝置。請確保裝置位於同一網路，或在下方輸"
 "入電視代碼。"
 
-#: src/tachyon/connectionWizard.ts:1232
+#: src/tachyon/connectionWizard.ts:1586
 msgid "No Subscription: Built-in Packet Desync (YouTube + Discord)"
 msgstr "無需訂閱：內建封包分段/Desync（YouTube + Discord）"
 
@@ -15689,7 +15867,7 @@ msgstr "沒有策略符合目前篩選條件。"
 msgid "No subscription URL"
 msgstr "無訂閱 URL"
 
-#: src/tachyon/connectionWizard.ts:1255
+#: src/tachyon/connectionWizard.ts:1609
 msgid "No subscription needed"
 msgstr "無需訂閱"
 
@@ -15802,7 +15980,7 @@ msgstr "非音樂片段"
 msgid "Non-music in music videos"
 msgstr "音樂影片中的非音樂片段"
 
-#: src/tachyon/connectionWizard.ts:3996
+#: src/tachyon/connectionWizard.ts:4483
 #: src/tachyon/tabs/diagnostic/partials/renderAiDoctorModal.ts:238
 #: src/views/balancers.ts:118 src/views/conditions.ts:477
 #: src/views/conditions.ts:487 src/views/outbounds.ts:11259
@@ -15834,7 +16012,7 @@ msgstr "不適用於目前引擎"
 msgid "Not attached to any section yet"
 msgstr "尚未關聯到任何分流組"
 
-#: src/tachyon/connectionWizard.ts:2810
+#: src/tachyon/connectionWizard.ts:3297
 msgid "Not available in demo mode — enter WARP private key manually"
 msgstr "展示模式下不可用 — 請手動輸入 WARP 私鑰"
 
@@ -16082,7 +16260,7 @@ msgstr "OR（任意所選條件匹配）"
 msgid "OS"
 msgstr "作業系統"
 
-#: src/tachyon/connectionWizard.ts:853
+#: src/tachyon/connectionWizard.ts:903
 msgid "OS Updates & OTA (Windows Update, Apple, Android direct)"
 msgstr "系統更新與 OTA（Windows Update、Apple、Android 直連）"
 
@@ -16094,7 +16272,7 @@ msgstr "作業系統版本 (x-ver-os)"
 msgid "OVHcloud (подсети ДЦ)"
 msgstr "OVHcloud（資料中心子網）"
 
-#: src/tachyon/connectionWizard.ts:4013
+#: src/tachyon/connectionWizard.ts:4500
 msgid "Obfs Host Domain"
 msgstr "混淆主機網域"
 
@@ -16110,7 +16288,7 @@ msgstr "混淆"
 msgid "Obfuscation Host"
 msgstr "混淆主機"
 
-#: src/tachyon/connectionWizard.ts:3982 src/views/outbounds.ts:9927
+#: src/tachyon/connectionWizard.ts:4469 src/views/outbounds.ts:9927
 msgid "Obfuscation Mode"
 msgstr "混淆模式"
 
@@ -16355,7 +16533,7 @@ msgstr "開啟優先順序設定並輸入顯示名稱"
 msgid "OpenAI (ChatGPT / Sora)"
 msgstr "OpenAI (ChatGPT / Sora)"
 
-#: src/tachyon/connectionWizard.ts:4924
+#: src/tachyon/connectionWizard.ts:5411
 msgid "OpenConnect Gateway Protocol"
 msgstr "OpenConnect 閘道協定"
 
@@ -16363,7 +16541,7 @@ msgstr "OpenConnect 閘道協定"
 msgid "OpenRouter, Poe, Groq и Mistral"
 msgstr "OpenRouter、Poe、Groq 和 Mistral"
 
-#: src/tachyon/connectionWizard.ts:5108
+#: src/tachyon/connectionWizard.ts:5595
 msgid "OpenVPN Configuration Profile (.ovpn)"
 msgstr "OpenVPN 設定檔 (.ovpn)"
 
@@ -16375,7 +16553,7 @@ msgstr "需要 OpenVPN 憑證"
 msgid "OpenVPN Protocol"
 msgstr "OpenVPN 協定"
 
-#: src/tachyon/connectionWizard.ts:5129
+#: src/tachyon/connectionWizard.ts:5616
 msgid "OpenVPN Remote Server"
 msgstr "OpenVPN 遠端伺服器"
 
@@ -16778,7 +16956,7 @@ msgid ""
 "subscription."
 msgstr "選填：將其他訂閱來源的節點合併至此訂閱中。"
 
-#: src/tachyon/connectionWizard.ts:2038
+#: src/tachyon/connectionWizard.ts:2472
 msgid ""
 "Optional: leave blank for proxy-free Desync or paste a subscription URL "
 "https://..."
@@ -16837,7 +17015,9 @@ msgid ""
 "Optional: the official Amnezia Premium gateway and S3 relay failover are "
 "used automatically. Expand only to override the gateway API endpoint or RSA "
 "public key PEM."
-msgstr "可選：預設會自動使用官方 Amnezia Premium 閘道器與 S3 中繼故障轉移。僅在需要覆蓋閘道器 API 端點或 RSA 公鑰 PEM 時展開。"
+msgstr ""
+"可選：預設會自動使用官方 Amnezia Premium 閘道器與 S3 中繼故障轉移。僅在需要覆"
+"蓋閘道器 API 端點或 RSA 公鑰 PEM 時展開。"
 
 #: src/views/outbounds.ts:5370
 msgid ""
@@ -16853,7 +17033,7 @@ msgstr ""
 "選填，指定不在設定檔中的單個裝置。即使 IP 發生變化，MAC 位址（例如 AA:BB:CC:"
 "DD:EE:FF）依然有效。"
 
-#: src/tachyon/connectionWizard.ts:2262
+#: src/tachyon/connectionWizard.ts:2749
 msgid "Or choose manual step-by-step configuration"
 msgstr "或選擇手動分步設定"
 
@@ -17223,9 +17403,9 @@ msgstr "被動斷路器（提前中止隔離）"
 msgid "Passive Failure Detection"
 msgstr "被動故障偵測"
 
-#: src/tachyon/connectionWizard.ts:3692 src/tachyon/connectionWizard.ts:3826
-#: src/tachyon/connectionWizard.ts:4174 src/tachyon/connectionWizard.ts:4995
-#: src/tachyon/connectionWizard.ts:5197 src/views/section.ts:14205
+#: src/tachyon/connectionWizard.ts:4179 src/tachyon/connectionWizard.ts:4313
+#: src/tachyon/connectionWizard.ts:4661 src/tachyon/connectionWizard.ts:5482
+#: src/tachyon/connectionWizard.ts:5684 src/views/section.ts:14205
 #: src/views/section.ts:14367 src/views/section.ts:14414
 #: src/views/section.ts:15183 src/views/section.ts:15255
 #: src/views/section.ts:15827 src/views/section.ts:16242
@@ -17277,7 +17457,7 @@ msgstr "歷史序號偏移 (pastseq)"
 msgid "Paste Transfer Code"
 msgstr "貼上傳輸碼"
 
-#: src/tachyon/connectionWizard.ts:1289
+#: src/tachyon/connectionWizard.ts:1677
 msgid ""
 "Paste a subscription URL (https://...) or proxy share links (vless://, "
 "hy2://, tuic://, trojan://, ss://, vpn://)"
@@ -17307,7 +17487,7 @@ msgstr "貼上內容或上傳檔案以預覽匯入的 DNS 記錄。"
 msgid "Paste fptn://, fptn:..., or fptnb:... access token."
 msgstr "貼上 fptn://、fptn:... 或 fptnb:... 存取權杖。"
 
-#: src/tachyon/connectionWizard.ts:2097
+#: src/tachyon/connectionWizard.ts:2531
 msgid "Paste from clipboard"
 msgstr "從剪貼簿貼上"
 
@@ -17329,7 +17509,7 @@ msgid ""
 "fastest selection"
 msgstr "每行貼上一條代理連結，它們將組成一個 URLTest 分組並自動選擇最快節點"
 
-#: src/tachyon/connectionWizard.ts:2034
+#: src/tachyon/connectionWizard.ts:2468
 msgid ""
 "Paste subscription URL (https://...) or proxy links (vless://, hysteria2://, "
 "tuic://, trojan://, ss://, vpn://)"
@@ -17345,7 +17525,9 @@ msgstr "貼上主題 JSON / JSONC（支援 colors 映射、// 註解和 #hex 色
 msgid ""
 "Paste your Amnezia Premium subscription key (vpn://...). Gateway parameters "
 "and server locations will be synced automatically."
-msgstr "貼上你的 Amnezia Premium 訂閱金鑰（vpn://...）。閘道器引數與伺服器位置將自動同步。"
+msgstr ""
+"貼上你的 Amnezia Premium 訂閱金鑰（vpn://...）。閘道器引數與伺服器位置將自動"
+"同步。"
 
 #: src/views/outbounds.ts:5884
 msgid ""
@@ -17439,7 +17621,7 @@ msgstr "酬載 (I4)"
 msgid "Payload (I5)"
 msgstr "酬載 (I5)"
 
-#: src/tachyon/connectionWizard.ts:4496
+#: src/tachyon/connectionWizard.ts:4983
 msgid "Peer Hashes (comma-separated)"
 msgstr "對端雜湊（逗號分隔）"
 
@@ -17659,7 +17841,7 @@ msgstr "PlayStation Network (PSN / PS5 / PS4 / Portal + AS33353)"
 msgid "Player URL (Lampa / TorrServe / Kodi):"
 msgstr "播放器 URL (Lampa / TorrServe / Kodi)："
 
-#: src/tachyon/connectionWizard.ts:7289 src/tachyon/connectionWizard.ts:9588
+#: src/tachyon/connectionWizard.ts:10105 src/tachyon/connectionWizard.ts:7776
 msgid "Please enter Subscription URL"
 msgstr "請輸入訂閱 URL"
 
@@ -17671,7 +17853,7 @@ msgstr "請輸入名稱。"
 msgid "Please enter a target domain, URL, or IP address."
 msgstr "請輸入目標網域、URL 或 IP 位址。"
 
-#: src/tachyon/connectionWizard.ts:7319 src/tachyon/connectionWizard.ts:9625
+#: src/tachyon/connectionWizard.ts:10142 src/tachyon/connectionWizard.ts:7806
 msgid "Please enter a valid Amnezia Premium key (vpn://)"
 msgstr "請輸入有效的 Amnezia Premium 金鑰（vpn://）"
 
@@ -17696,7 +17878,7 @@ msgstr "匯入前請修正無效的 MASQUE 節點欄位。"
 msgid "Please fix invalid MASQUE node fields before saving."
 msgstr "儲存前請修正無效的 MASQUE 節點欄位。"
 
-#: src/tachyon/connectionWizard.ts:9636
+#: src/tachyon/connectionWizard.ts:10153
 msgid "Please paste FPTN access token"
 msgstr "請貼上 FPTN 存取權杖"
 
@@ -17704,15 +17886,15 @@ msgstr "請貼上 FPTN 存取權杖"
 msgid "Please paste a vpn:// key first."
 msgstr "請先貼上 vpn:// 金鑰。"
 
-#: src/tachyon/connectionWizard.ts:7244
+#: src/tachyon/connectionWizard.ts:7731
 msgid "Please paste a vpn:// link or upload a .conf file"
 msgstr "請貼上 vpn:// 連結或上傳 .conf 檔案"
 
-#: src/tachyon/connectionWizard.ts:2508
+#: src/tachyon/connectionWizard.ts:2995
 msgid "Please paste an Amnezia Premium key (vpn://...) first"
 msgstr "請先貼上 Amnezia Premium 金鑰（vpn://...）"
 
-#: src/tachyon/connectionWizard.ts:7296 src/tachyon/connectionWizard.ts:9601
+#: src/tachyon/connectionWizard.ts:10118 src/tachyon/connectionWizard.ts:7783
 msgid "Please paste at least one share link"
 msgstr "請至少貼上一條分享連結"
 
@@ -17755,7 +17937,10 @@ msgid ""
 "(up to 256 recent records) for HTTPS HEAD batch probing with a short "
 "recheck. Root-domain expansion via Public Suffix List is controlled by the "
 "option below."
-msgstr "進階：把異常閾值降到 1 次失敗，並額外檢查 /tachyon/flight 中重複出現的短時直連完成會話（最近最多 256 條 TProxy/eBPF/TUN 記錄），用 HTTPS HEAD 批次探測並短暫複檢。根域名展開（Public Suffix List）由下方選項控制。"
+msgstr ""
+"進階：把異常閾值降到 1 次失敗，並額外檢查 /tachyon/flight 中重複出現的短時直"
+"連完成會話（最近最多 256 條 TProxy/eBPF/TUN 記錄），用 HTTPS HEAD 批次探測並"
+"短暫複檢。根域名展開（Public Suffix List）由下方選項控制。"
 
 #: src/tachyon/tabs/diagnostic/partials/renderLeakCheckModal.ts:613
 msgid "Plus: router DNS and configured transport"
@@ -17809,9 +17994,9 @@ msgstr "熱門"
 msgid "Popular domains:"
 msgstr "熱門網域："
 
-#: src/helpers/formatOutboundType.ts:451 src/tachyon/connectionWizard.ts:3532
-#: src/tachyon/connectionWizard.ts:4242 src/tachyon/connectionWizard.ts:4410
-#: src/tachyon/connectionWizard.ts:4917 src/tachyon/connectionWizard.ts:5130
+#: src/helpers/formatOutboundType.ts:451 src/tachyon/connectionWizard.ts:4019
+#: src/tachyon/connectionWizard.ts:4729 src/tachyon/connectionWizard.ts:4897
+#: src/tachyon/connectionWizard.ts:5404 src/tachyon/connectionWizard.ts:5617
 #: src/tachyon/studioDeck.ts:8063
 #: src/tachyon/tabs/diagnostic/partials/renderRouteExplainModal.ts:745
 #: src/views/outbounds.ts:10863 src/views/section.ts:4122
@@ -17854,7 +18039,7 @@ msgstr "連接埠必須在 1 到 65535 之間"
 msgid "Port must be in range 1..65535"
 msgstr "連接埠必須在 1..65535 範圍內"
 
-#: src/tachyon/connectionWizard.ts:3804
+#: src/tachyon/connectionWizard.ts:4291
 msgid "Port or Range"
 msgstr "連接埠或範圍"
 
@@ -17947,11 +18132,11 @@ msgstr "預先定義的服務網域/子網清單。"
 msgid "Prefer Fastest IP (dns.fastest_ip)"
 msgstr "優先最快 IP (dns.fastest_ip)"
 
-#: src/tachyon/connectionWizard.ts:6465 src/views/settings.ts:5453
+#: src/tachyon/connectionWizard.ts:6952 src/views/settings.ts:5453
 msgid "Prefer IPv4"
 msgstr "優先 IPv4"
 
-#: src/tachyon/connectionWizard.ts:6466 src/views/settings.ts:5454
+#: src/tachyon/connectionWizard.ts:6953 src/views/settings.ts:5454
 msgid "Prefer IPv6"
 msgstr "優先 IPv6"
 
@@ -17963,7 +18148,7 @@ msgstr "首選"
 msgid "Preferred FPTN Server (Optional)"
 msgstr "首選 FPTN 伺服器（選填）"
 
-#: src/tachyon/connectionWizard.ts:3465
+#: src/tachyon/connectionWizard.ts:3952
 msgid "Preferred FPTN Server Host/IP (optional)"
 msgstr "首選 FPTN 伺服器主機/IP（選填）"
 
@@ -18090,7 +18275,7 @@ msgstr ""
 "禁止訪客裝置存取路由器管理服務（LuCI Web 介面、SSH、Clash API）。DHCP 與 DNS "
 "仍可正常存取。"
 
-#: src/tachyon/connectionWizard.ts:6283
+#: src/tachyon/connectionWizard.ts:6770
 msgid ""
 "Prevents ISP DNS interference when using foreign resolvers like Cloudflare "
 "or Google"
@@ -18144,7 +18329,7 @@ msgstr "主強調色 (--accent)"
 msgid "Primary DNS"
 msgstr "主 DNS"
 
-#: src/tachyon/connectionWizard.ts:885
+#: src/tachyon/connectionWizard.ts:935
 msgid "Primary DoH + fast Bootstrap + Fallback based on live router benchmark"
 msgstr "基於路由器即時基準測試的主 DoH + 快速引導 DNS + 回退方案"
 
@@ -18252,6 +18437,14 @@ msgstr "優先順序設定"
 #: src/tachyon/switchHistory.ts:311
 msgid "Priority tiers"
 msgstr "優先順序層級"
+
+#: src/tachyon/connectionWizard.ts:763
+msgid "Private & LAN Domains (geosite-private Direct)"
+msgstr "私有與 LAN 網域 (geosite-private 直連)"
+
+#: src/tachyon/connectionWizard.ts:768
+msgid "Private & LAN IPs (geoip-private Direct)"
+msgstr "私有與 LAN IP (geoip-private 直連)"
 
 #: src/constants.ts:24
 msgid "Private / LAN Domains (Direct)"
@@ -18448,7 +18641,7 @@ msgstr "協定版本"
 msgid "Protocol for the routed DNS resolver."
 msgstr "路由 DNS 解析器使用的協定。"
 
-#: src/tachyon/connectionWizard.ts:3490
+#: src/tachyon/connectionWizard.ts:3977
 msgid "Protocol or Source"
 msgstr "協定或來源"
 
@@ -18468,7 +18661,7 @@ msgid ""
 msgstr ""
 "協定版本：2.0（標準整數標頭）或 3.1（標頭保護金鑰、填充範圍、進階計時器）"
 
-#: src/tachyon/connectionWizard.ts:2612 src/views/outbounds.ts:6179
+#: src/tachyon/connectionWizard.ts:3099 src/views/outbounds.ts:6179
 #: src/views/outbounds.ts:6752
 msgid "Protocols"
 msgstr "協議"
@@ -18529,7 +18722,7 @@ msgstr "代理連結"
 msgid "Proxy Links"
 msgstr "代理連結"
 
-#: src/tachyon/connectionWizard.ts:1907 src/tachyon/connectionWizard.ts:7274
+#: src/tachyon/connectionWizard.ts:2336 src/tachyon/connectionWizard.ts:7761
 msgid "Proxy Nodes"
 msgstr "代理節點"
 
@@ -18615,7 +18808,7 @@ msgstr ""
 msgid "Purple"
 msgstr "紫色"
 
-#: src/tachyon/connectionWizard.ts:848
+#: src/tachyon/connectionWizard.ts:898
 msgid "Push Notifications (Apple APNs, Google FCM, Xiaomi, Huawei)"
 msgstr "推播通知 (Apple APNs、Google FCM、小米、華為)"
 
@@ -18668,7 +18861,7 @@ msgstr "QUIC / HTTP/3 (UDP 443)"
 msgid "QUIC Congestion Control"
 msgstr "QUIC 壅塞控制"
 
-#: src/tachyon/connectionWizard.ts:3725
+#: src/tachyon/connectionWizard.ts:4212
 msgid "QUIC Congestion Control & Concurrency"
 msgstr "QUIC 壅塞控制與併發"
 
@@ -18692,11 +18885,11 @@ msgstr "QoS 優先順序引擎 (DSCP)"
 msgid "QoS update failed"
 msgstr "QoS 更新失敗"
 
-#: src/tachyon/connectionWizard.ts:985
+#: src/tachyon/connectionWizard.ts:1077
 msgid "Quad9 DNS (9.9.9.9, DoH HTTPS — security & privacy)"
 msgstr "Quad9 DNS (9.9.9.9，DoH HTTPS — 安全與隱私)"
 
-#: src/tachyon/connectionWizard.ts:987
+#: src/tachyon/connectionWizard.ts:1079
 msgid "Quad9 DoH"
 msgstr "Quad9 DoH"
 
@@ -18730,7 +18923,7 @@ msgstr "快捷操作"
 msgid "Quick Benchmark (Presets ~30+)"
 msgstr "快速基準測試（約 30+ 預設）"
 
-#: src/tachyon/connectionWizard.ts:5562
+#: src/tachyon/connectionWizard.ts:6049
 msgid "Quick Routing Presets (tachyon-lists)"
 msgstr "快速路由預設 (tachyon-lists)"
 
@@ -18760,11 +18953,11 @@ msgstr "快速預設："
 msgid "Quick search and commands (Ctrl+K)"
 msgstr "快速搜尋與指令 (Ctrl+K)"
 
-#: src/tachyon/connectionWizard.ts:9519
+#: src/tachyon/connectionWizard.ts:10036
 msgid "Quick setup for hosting your own VPN / Proxy server"
 msgstr "快速設定自架 VPN / 代理伺服器"
 
-#: src/tachyon/connectionWizard.ts:9515
+#: src/tachyon/connectionWizard.ts:10032
 msgid "Quick setup for outbound routing & traffic optimization"
 msgstr "快速設定出站路由與流量最佳化"
 
@@ -18845,7 +19038,8 @@ msgstr "RDP"
 msgid "REALITY Handshake"
 msgstr "REALITY 交握"
 
-#: src/tachyon/connectionWizard.ts:1082
+#: src/tachyon/connectionWizard.ts:1222 src/tachyon/connectionWizard.ts:1341
+#: src/tachyon/connectionWizard.ts:1428
 msgid "RECOMMENDED"
 msgstr "推薦"
 
@@ -18865,19 +19059,19 @@ msgstr "輪詢 • 節點池"
 msgid "RU / CIS Registries"
 msgstr "俄羅斯 / 獨立國協名單庫"
 
-#: src/tachyon/connectionWizard.ts:1188
+#: src/tachyon/connectionWizard.ts:1538
 msgid "RU Banks & Games Direct"
 msgstr "俄羅斯銀行與遊戲直連"
 
-#: src/tachyon/connectionWizard.ts:1112
+#: src/tachyon/connectionWizard.ts:1458
 msgid "RU Banks & Steam Direct"
 msgstr "俄羅斯銀行與 Steam 直連"
 
-#: src/tachyon/connectionWizard.ts:822
+#: src/tachyon/connectionWizard.ts:872
 msgid "RU Banks, Gov & Marketplaces (compact router list)"
 msgstr "俄羅斯銀行、政務與電商平台（路由器精簡清單）"
 
-#: src/tachyon/connectionWizard.ts:816
+#: src/tachyon/connectionWizard.ts:866
 msgid "RU Whitelist (Gosuslugi, Banks, Ozon, WB, Yandex, VK)"
 msgstr "俄羅斯白名單（Gosuslugi、銀行、Ozon、WB、Yandex、VK）"
 
@@ -18949,7 +19143,7 @@ msgstr "原始 IPv4 位址池（選填）"
 msgid "Raw OpenVPN Configuration (.ovpn)"
 msgstr "原始 OpenVPN 設定 (.ovpn)"
 
-#: src/tachyon/connectionWizard.ts:5445
+#: src/tachyon/connectionWizard.ts:5932
 msgid "Raw Outbound JSON Object (Tachyon Core)"
 msgstr "原始出站 JSON 物件 (Tachyon Core)"
 
@@ -18990,7 +19184,7 @@ msgstr "重新執行診斷"
 msgid "Re-scan"
 msgstr "重新掃描"
 
-#: src/tachyon/connectionWizard.ts:6188
+#: src/tachyon/connectionWizard.ts:6675
 msgid "Re-test"
 msgstr "重新測試"
 
@@ -19022,7 +19216,7 @@ msgstr "已就緒，可開始基準測試 DNS 提供商"
 msgid "Ready to start."
 msgstr "已準備就緒。"
 
-#: src/tachyon/connectionWizard.ts:5478
+#: src/tachyon/connectionWizard.ts:5965
 msgid "Ready-made routing preset — 1-click launch right from this step:"
 msgstr "現成路由預設 — 在此步驟即可一鍵啟動："
 
@@ -19036,7 +19230,7 @@ msgstr "除交握/RTT 外，經由隧道驗證的實際酬載位元組數（8–
 msgid "Real-Time Traffic Monitor"
 msgstr "即時流量監控"
 
-#: src/tachyon/connectionWizard.ts:6975
+#: src/tachyon/connectionWizard.ts:7462
 msgid "Reality Camouflage Domain (SNI)"
 msgstr "Reality 偽裝網域 (SNI)"
 
@@ -19258,17 +19452,30 @@ msgstr "正在重新整理 Tailscale DERP 對映…"
 msgid "Regex"
 msgstr "正規表示式"
 
+#: src/tachyon/connectionWizard.ts:1643
+msgid "Region-Agnostic Split"
+msgstr "通用分流模式"
+
+#: src/tachyon/connectionWizard.ts:1626
+msgid ""
+"Region-agnostic split routing: route AI (ChatGPT, Claude, Gemini), YouTube, "
+"social media, streaming, and GitHub via proxy while keeping everything else "
+"direct."
+msgstr ""
+"無地區限制的通用分流路由：將 AI（ChatGPT、Claude、Gemini）、YouTube、社群媒"
+"體、串流媒體及 GitHub 經由代理轉發，其餘流量維持直連。"
+
 #: src/views/outbounds.ts:11814 src/views/server.ts:8144
 msgid ""
 "Register as an ephemeral node that is automatically removed from the tailnet "
 "when the service stops."
 msgstr "註冊為暫時節點，服務停止時自動從 tailnet 移除。"
 
-#: src/tachyon/connectionWizard.ts:2862
+#: src/tachyon/connectionWizard.ts:3349
 msgid "Registering Cloudflare WARP account..."
 msgstr "正在註冊 Cloudflare WARP 帳號..."
 
-#: src/tachyon/connectionWizard.ts:7478
+#: src/tachyon/connectionWizard.ts:7965
 msgid "Registering Cloudflare WARP keys..."
 msgstr "正在註冊 Cloudflare WARP 金鑰..."
 
@@ -19309,7 +19516,7 @@ msgstr "拒絕流量"
 msgid "RejectAfterTime (s)"
 msgstr "RejectAfterTime (s)"
 
-#: src/tachyon/connectionWizard.ts:6545
+#: src/tachyon/connectionWizard.ts:7032
 msgid ""
 "Rejects unproxied IPv6 traffic across WAN/LAN boundaries when IPv6 proxying "
 "is disabled or unavailable"
@@ -19347,7 +19554,7 @@ msgstr "中繼伺服器靜態端點"
 msgid "Release"
 msgstr "發行版本"
 
-#: src/tachyon/connectionWizard.ts:964
+#: src/tachyon/connectionWizard.ts:1056
 msgid "Reliable global encrypted DNS over HTTPS by Google"
 msgstr "由 Google 提供的可靠全球 DoH 加密 DNS"
 
@@ -19926,7 +20133,7 @@ msgstr "檢視未儲存的變更與還原點"
 msgid "Revision"
 msgstr "修訂版本"
 
-#: src/tachyon/connectionWizard.ts:775
+#: src/tachyon/connectionWizard.ts:825
 msgid "Riot Games (Valorant / LoL — low ping direct)"
 msgstr "Riot Games（Valorant / LoL — 低延遲直連）"
 
@@ -19943,7 +20150,7 @@ msgstr "漫遊 / 切換"
 msgid "Roblox"
 msgstr "Roblox"
 
-#: src/tachyon/connectionWizard.ts:1225
+#: src/tachyon/connectionWizard.ts:1577
 msgid "Roblox / Supercell / EA"
 msgstr "Roblox / Supercell / EA"
 
@@ -20020,7 +20227,7 @@ msgstr "路由"
 msgid "Route / Target"
 msgstr "路由 / 目標"
 
-#: src/tachyon/connectionWizard.ts:6274
+#: src/tachyon/connectionWizard.ts:6761
 msgid "Route DNS queries through this tunnel (DNS Detour)"
 msgstr "經由此隧道轉發 DNS 查詢（DNS 繞行）"
 
@@ -20106,7 +20313,7 @@ msgstr "路由決策追蹤已完成。"
 msgid "Route explanation failed."
 msgstr "路由解譯失敗。"
 
-#: src/tachyon/connectionWizard.ts:6599
+#: src/tachyon/connectionWizard.ts:7086
 msgid ""
 "Route games & Russian services directly via ISP with Yandex DNS (77.88.8.8)"
 msgstr "使用 Yandex DNS (77.88.8.8) 將遊戲與俄羅斯服務直接經由電信業者直連"
@@ -20280,7 +20487,7 @@ msgstr "路由器自身流量目標分流組"
 msgid "Router address"
 msgstr "路由器位址"
 
-#: src/tachyon/connectionWizard.ts:5993
+#: src/tachyon/connectionWizard.ts:6480
 msgid ""
 "Router automatically measures latency and switches to the fastest available "
 "server without dropping connections"
@@ -20331,7 +20538,7 @@ msgstr "僅路由設定（分流組、節點、訂閱、負載平衡器、條件
 msgid "Routing"
 msgstr "路由"
 
-#: src/tachyon/connectionWizard.ts:1950
+#: src/tachyon/connectionWizard.ts:2379
 msgid "Routing & Lists"
 msgstr "路由與清單"
 
@@ -20523,6 +20730,10 @@ msgstr "代理規則計數器"
 msgid "Rules proxy exist"
 msgstr "代理規則已存在"
 
+#: src/tachyon/connectionWizard.ts:2548
+msgid "Ruleset Region:"
+msgstr "規則集區域："
+
 #: src/tachyon/tabs/diagnostic/partials/renderAvailableActions.ts:254
 msgid "Run AI Doctor"
 msgstr "執行 AI 診斷助手"
@@ -20568,7 +20779,7 @@ msgstr "執行 DNS 測速以檢視結果。"
 msgid "RunPod, Vast.ai, Replicate и Fal.ai (Облачные GPU)"
 msgstr "RunPod、Vast.ai、Replicate 與 Fal.ai（雲端 GPU）"
 
-#: src/tachyon/connectionWizard.ts:838
+#: src/tachyon/connectionWizard.ts:888
 msgid "Runet & CIS TLDs (.ru, .рф, .su, .by, .kz)"
 msgstr "俄語區及獨立國協頂級網域 (.ru, .рф, .su, .by, .kz)"
 
@@ -20634,6 +20845,10 @@ msgstr "透過核心 CLI 對此來源中的節點執行快速並行連通性與�
 msgid "Runtime state is not on RAM tmpfs — increased USB/flash wear possible"
 msgstr "執行期狀態未位於記憶體 tmpfs — 可能會增加 USB/快閃記憶體磨損"
 
+#: src/tachyon/connectionWizard.ts:1184
+msgid "Russia (RU)"
+msgstr "俄羅斯 (RU)"
+
 #: src/views/conditions.ts:2902 src/views/section.ts:18939
 msgid "Russia (ru)"
 msgstr "俄羅斯 (ru)"
@@ -20642,19 +20857,19 @@ msgstr "俄羅斯 (ru)"
 msgid "Russia / CIS (RU)"
 msgstr "俄羅斯 / 獨立國協 (RU)"
 
-#: src/tachyon/connectionWizard.ts:1080
+#: src/tachyon/connectionWizard.ts:1426
 msgid "Russia: All-in-One (Recommended)"
 msgstr "俄羅斯：全能方案（推薦）"
 
-#: src/tachyon/connectionWizard.ts:1119
+#: src/tachyon/connectionWizard.ts:1467
 msgid "Russia: Essential Routing + AI (Lightweight)"
 msgstr "俄羅斯：基礎分流 + AI（輕量版）"
 
-#: src/tachyon/connectionWizard.ts:1146
+#: src/tachyon/connectionWizard.ts:1496
 msgid "Russia: Full Profile + AdBlock"
 msgstr "俄羅斯：完整設定 + 廣告攔截"
 
-#: src/tachyon/connectionWizard.ts:843
+#: src/tachyon/connectionWizard.ts:893
 msgid "Russian Streaming & Services (Kinopoisk, Ivi, Wink)"
 msgstr "俄羅斯串流媒體與服務（Kinopoisk、Ivi、Wink）"
 
@@ -20745,6 +20960,10 @@ msgstr "SOCKS 模式完全不攔截 LAN 流量。"
 #: src/views/settings.ts:6104
 msgid "SOCKS/HTTP only (no interception)"
 msgstr "僅 SOCKS/HTTP（不攔截）"
+
+#: src/tachyon/connectionWizard.ts:1265
+msgid "SPLIT / GFW"
+msgstr "分片 / GFW"
 
 #: src/views/conditions.ts:2800 src/views/section.ts:19722
 #: src/views/section.ts:19757
@@ -20956,7 +21175,7 @@ msgstr "掃描 / 修復連線池"
 msgid "Scan MTU"
 msgstr "掃描 MTU"
 
-#: src/tachyon/connectionWizard.ts:3382 src/views/outbounds.ts:4320
+#: src/tachyon/connectionWizard.ts:3869 src/views/outbounds.ts:4320
 #: src/views/section.ts:12001
 msgid "Scan Strategies"
 msgstr "掃描策略"
@@ -21289,7 +21508,7 @@ msgstr ""
 "選擇要指派到此設定檔的 LAN 裝置，或手動輸入 IP 或 MAC 位址。即使裝置透過 "
 "DHCP 變更了 IP，MAC 位址（例如 AA:BB:CC:DD:EE:FF）仍然有效。"
 
-#: src/tachyon/connectionWizard.ts:5890
+#: src/tachyon/connectionWizard.ts:6377
 msgid "Select Section"
 msgstr "選擇分流組"
 
@@ -21333,7 +21552,7 @@ msgstr "選擇預設文字顏色或輸入任意 HEX/CSS 顏色（留空使用自
 msgid "Select a routing section or outbound source"
 msgstr "選擇路由分流組或出站來源"
 
-#: src/tachyon/connectionWizard.ts:2173
+#: src/tachyon/connectionWizard.ts:2659
 msgid ""
 "Select a scenario, paste your subscription URL or proxy links, and click "
 "\"Connect & Launch in 1 Click\"."
@@ -21544,7 +21763,7 @@ msgstr "選擇流量來源的網路介面"
 msgid "Select the network interface to which the traffic will originate"
 msgstr "選擇流量目標的網路介面"
 
-#: src/tachyon/connectionWizard.ts:6895
+#: src/tachyon/connectionWizard.ts:7382
 msgid ""
 "Select the protocol for your router inbound server. Encryption keys, UUIDs, "
 "and certificates will be generated automatically."
@@ -21900,11 +22119,11 @@ msgstr "伺服器"
 msgid "Server Address"
 msgstr "伺服器位址"
 
-#: src/tachyon/connectionWizard.ts:3528
+#: src/tachyon/connectionWizard.ts:4015
 msgid "Server Address (Host / IP)"
 msgstr "伺服器位址（主機 / IP）"
 
-#: src/tachyon/connectionWizard.ts:5011
+#: src/tachyon/connectionWizard.ts:5498
 msgid "Server Certificate Fingerprint (pin-sha256:..., optional)"
 msgstr "伺服器憑證指紋（pin-sha256:...，選填）"
 
@@ -21932,7 +22151,7 @@ msgstr "伺服器叢集與排名"
 msgid "Server Host / IP"
 msgstr "伺服器主機 / IP"
 
-#: src/tachyon/connectionWizard.ts:6941
+#: src/tachyon/connectionWizard.ts:7428
 msgid "Server Label"
 msgstr "伺服器標籤"
 
@@ -21961,7 +22180,7 @@ msgstr "伺服器連接埠"
 msgid "Server Private Key"
 msgstr "伺服器私鑰"
 
-#: src/tachyon/connectionWizard.ts:1955
+#: src/tachyon/connectionWizard.ts:2384
 msgid "Server Protocol"
 msgstr "伺服器協定"
 
@@ -22039,7 +22258,7 @@ msgstr "伺服器探測失敗"
 msgid "Server received fakes"
 msgstr "伺服器收到了偽造封包"
 
-#: src/tachyon/connectionWizard.ts:2419
+#: src/tachyon/connectionWizard.ts:2906
 msgid "Server share links (one per line)"
 msgstr "伺服器分享連結（每行一條）"
 
@@ -22087,7 +22306,7 @@ msgid ""
 "asynchronously in the background."
 msgstr "立即傳回快取的 DNS 回應，同時在背景非同步重新整理記錄。"
 
-#: src/tachyon/commandPalette.ts:289 src/tachyon/connectionWizard.ts:2607
+#: src/tachyon/commandPalette.ts:289 src/tachyon/connectionWizard.ts:3094
 #: src/tachyon/studioDeck.ts:6950
 #: src/tachyon/tabs/diagnostic/partials/renderStabilityModal.ts:621
 #: src/views/outbounds.ts:6171
@@ -22235,7 +22454,7 @@ msgstr "設定已重設為預設值。頁面即將重新載入。"
 msgid "Settings saved and applied"
 msgstr "設定已儲存並套用"
 
-#: src/tachyon/connectionWizard.ts:7178 src/tachyon/connectionWizard.ts:7198
+#: src/tachyon/connectionWizard.ts:7665 src/tachyon/connectionWizard.ts:7685
 msgid "Settings saved, but service reload failed"
 msgstr "設定已儲存，但服務重新載入失敗"
 
@@ -22247,11 +22466,11 @@ msgstr "設定精靈"
 msgid "Severity"
 msgstr "嚴重程度"
 
-#: src/tachyon/connectionWizard.ts:4851
+#: src/tachyon/connectionWizard.ts:5338
 msgid "ShadowTLS Password"
 msgstr "ShadowTLS 密碼"
 
-#: src/tachyon/connectionWizard.ts:4866 src/views/outbounds.ts:11199
+#: src/tachyon/connectionWizard.ts:5353 src/views/outbounds.ts:11199
 #: src/views/section.ts:15195
 msgid "ShadowTLS Version"
 msgstr "ShadowTLS 版本"
@@ -22279,6 +22498,10 @@ msgstr "共享 CDN / Anycast 警告"
 #: src/views/balancers.ts:1022
 msgid "Shared Priority Tiers (Groups / Sources / Servers)"
 msgstr "共享優先順序層級（分組 / 來源 / 伺服器）"
+
+#: src/tachyon/connectionWizard.ts:1133
+msgid "Shecan DNS (UDP 178.22.122.100, 185.51.200.2) — Iran"
+msgstr "Shecan DNS（UDP 178.22.122.100、185.51.200.2）— 伊朗"
 
 #: src/tachyon/studioDeck.ts:1647
 msgid ""
@@ -22510,7 +22733,7 @@ msgstr "單連接埠多對等端端點"
 msgid "Single ports or ranges (e.g. 80, 443, 1000-2000)."
 msgstr "單一連接埠或範圍（例如 80、443、1000-2000）。"
 
-#: src/tachyon/connectionWizard.ts:1141
+#: src/tachyon/connectionWizard.ts:1489
 msgid "Single section"
 msgstr "單一分流組"
 
@@ -22526,7 +22749,7 @@ msgstr "顯示活動連接埠、協定與用戶端的單行標籤"
 msgid "Single-row system status bar with quick Lite mode switch"
 msgstr "帶快速精簡模式開關的單行系統狀態列"
 
-#: src/tachyon/connectionWizard.ts:1125
+#: src/tachyon/connectionWizard.ts:1473
 msgid ""
 "Single-section lightweight setup: YouTube, Discord, Telegram, base Russia "
 "list + GeoBlock 150+ and AI services. Everything else goes direct."
@@ -22554,7 +22777,7 @@ msgstr "略過代理節點的 TLS 驗證（不安全）"
 msgid "Skip TLS Verification when Downloading Subscription"
 msgstr "下載訂閱時略過 TLS 驗證"
 
-#: src/tachyon/connectionWizard.ts:3662
+#: src/tachyon/connectionWizard.ts:4149
 msgid "Skip TLS certificate verification (Allow Insecure)"
 msgstr "略過 TLS 憑證驗證（允許不安全連線）"
 
@@ -22652,11 +22875,11 @@ msgstr "快照已儲存"
 msgid "Snapshot skipped"
 msgstr "已略過快照"
 
-#: src/tachyon/connectionWizard.ts:3935
+#: src/tachyon/connectionWizard.ts:4422
 msgid "Snell PSK"
 msgstr "Snell PSK"
 
-#: src/tachyon/connectionWizard.ts:3950 src/views/outbounds.ts:9914
+#: src/tachyon/connectionWizard.ts:4437 src/views/outbounds.ts:9914
 msgid "Snell Protocol Version"
 msgstr "Snell 協定版本"
 
@@ -22840,7 +23063,7 @@ msgstr "請至少指定一個 HTTP 狀態碼（100-599）"
 msgid "Specify different files"
 msgstr "請指定不同的檔案"
 
-#: src/tachyon/connectionWizard.ts:1003
+#: src/tachyon/connectionWizard.ts:1095
 msgid "Specify your own UDP, DoH, or DoT resolver address"
 msgstr "指定自訂的 UDP、DoH 或 DoT 解析器位址"
 
@@ -22877,7 +23100,7 @@ msgstr "分段延遲（ms）"
 msgid "Split Delays ms (--split-delay)"
 msgstr "分段延遲 ms（--split-delay）"
 
-#: src/tachyon/connectionWizard.ts:3178 src/views/outbounds.ts:12137
+#: src/tachyon/connectionWizard.ts:3665 src/views/outbounds.ts:12137
 #: src/views/section.ts:14593
 msgid "Split Position"
 msgstr "分段位置"
@@ -22890,6 +23113,15 @@ msgstr "分段位置（--split-pos）"
 msgid ""
 "Split TLS records or TCP segments during handshake on imported TLS/TCP nodes."
 msgstr "在已匯入的 TLS/TCP 節點交握期間拆分 TLS 記錄或 TCP 分段。"
+
+#: src/tachyon/connectionWizard.ts:1269
+msgid ""
+"Split/blacklist mode for China: direct by default; foreign & GFW-blocked "
+"domains (geolocation-!cn, gfw), AI, YouTube, Telegram, and Discord route via "
+"proxy."
+msgstr ""
+"中國大陸分流/黑名單模式：預設直連；境外及被 GFW 封鎖的網域（geolocation-!cn、"
+"gfw）、AI、YouTube、Telegram 與 Discord 走代理。"
 
 #: src/helpers/clientHelloVisualizer.ts:109
 msgid "Splits"
@@ -23241,15 +23473,15 @@ msgstr "基於標準 HTTPS / HTTP/3 的隱蔽隧道"
 msgid "Steam"
 msgstr "Steam"
 
-#: src/tachyon/connectionWizard.ts:753
+#: src/tachyon/connectionWizard.ts:803
 msgid "Steam (Valve store & fast CDN downloads)"
 msgstr "Steam（Valve 商店與高速 CDN 下載）"
 
-#: src/tachyon/connectionWizard.ts:1226
+#: src/tachyon/connectionWizard.ts:1578
 msgid "Steam / Riot / Tarkov Direct"
 msgstr "Steam / Riot / Tarkov 直連"
 
-#: src/tachyon/connectionWizard.ts:758
+#: src/tachyon/connectionWizard.ts:808
 msgid "Steam CDN (game download servers only, direct bypass)"
 msgstr "Steam CDN（僅遊戲下載伺服器，直連繞過）"
 
@@ -23257,7 +23489,7 @@ msgstr "Steam CDN（僅遊戲下載伺服器，直連繞過）"
 msgid "Steam CDN и загрузка игр (Direct)"
 msgstr "Steam CDN 與遊戲下載（直連）"
 
-#: src/tachyon/connectionWizard.ts:2284
+#: src/tachyon/connectionWizard.ts:2771
 msgid "Step-by-Step Outbound Connection (Client / DPI)"
 msgstr "分步出站連線（用戶端 / DPI）"
 
@@ -23436,7 +23668,7 @@ msgid ""
 "not resolve."
 msgstr "已啟用嚴格 ipv6_only DNS 策略 — 沒有 AAAA 記錄的網域將無法解析。"
 
-#: src/tachyon/connectionWizard.ts:827
+#: src/tachyon/connectionWizard.ts:877
 msgid "Strictly Inside RU (Gov portals, courts, EMIAS)"
 msgstr "僅限俄羅斯境內（政府入口網站、法院、EMIAS）"
 
@@ -23498,7 +23730,7 @@ msgstr "清單中的子網將被擷取並新增至 nftables"
 msgid "Subscribe / like reminders"
 msgstr "訂閱 / 按讚提醒"
 
-#: src/tachyon/connectionWizard.ts:7272 src/tachyon/studioDeck.ts:791
+#: src/tachyon/connectionWizard.ts:7759 src/tachyon/studioDeck.ts:791
 #: src/tachyon/tabs/dashboard/partials/renderSections.ts:1096
 #: src/tachyon/tabs/dashboard/partials/renderSections.ts:3242
 #: src/tachyon/tabs/dashboard/partials/renderSections.ts:3243
@@ -23526,11 +23758,11 @@ msgstr "訂閱 QR Code"
 msgid "Subscription URL"
 msgstr "訂閱 URL"
 
-#: src/tachyon/connectionWizard.ts:2400
+#: src/tachyon/connectionWizard.ts:2887
 msgid "Subscription URL (HTTPS)"
 msgstr "訂閱 URL（HTTPS）"
 
-#: src/tachyon/connectionWizard.ts:2189
+#: src/tachyon/connectionWizard.ts:2676
 msgid "Subscription URL or Proxy Share Links"
 msgstr "訂閱 URL 或代理分享連結"
 
@@ -23554,7 +23786,7 @@ msgstr "訂閱排除關鍵字"
 msgid "Subscription include keywords"
 msgstr "訂閱包含關鍵字"
 
-#: src/tachyon/connectionWizard.ts:2193
+#: src/tachyon/connectionWizard.ts:2680
 msgid "Subscription or Links (optional for DPI Desync mode)"
 msgstr "訂閱或連結（DPI Desync 模式下選填）"
 
@@ -23693,7 +23925,7 @@ msgstr "表面與卡片（--surface）"
 msgid "Sweden (se)"
 msgstr "瑞典（se）"
 
-#: src/tachyon/connectionWizard.ts:990
+#: src/tachyon/connectionWizard.ts:1082
 msgid "Swiss privacy-focused encrypted DNS with malware protection"
 msgstr "注重隱私且具惡意軟體防護的瑞士加密 DNS"
 
@@ -23923,7 +24155,7 @@ msgstr "TCP FIN|RST 誘餌失效器（finrst）"
 msgid "TCP Fast Open SYN Data (syndata)"
 msgstr "TCP Fast Open SYN 資料（syndata）"
 
-#: src/tachyon/connectionWizard.ts:4399
+#: src/tachyon/connectionWizard.ts:4886
 msgid "TCP First-Flight Desync (ClientHello Split)"
 msgstr "TCP 首封包 Desync（ClientHello 分段）"
 
@@ -23947,7 +24179,7 @@ msgstr "TCP MD5 + BadAck + TS-Up（有效校驗和組合）"
 msgid "TCP MD5 Signature (Option 19 via TCP_REPAIR)"
 msgstr "TCP MD5 簽章（透過 TCP_REPAIR 的 Option 19）"
 
-#: src/tachyon/connectionWizard.ts:3092
+#: src/tachyon/connectionWizard.ts:3579
 msgid "TCP Out-of-Band (URG byte at SNI)"
 msgstr "TCP 帶外資料（在 SNI 處插入 URG 位元組）"
 
@@ -23975,7 +24207,7 @@ msgstr "TCP 序列重疊位元組數（seqovl）"
 msgid "TCP Split Only (midsld)"
 msgstr "僅 TCP 分段（midsld）"
 
-#: src/tachyon/connectionWizard.ts:3078
+#: src/tachyon/connectionWizard.ts:3565
 msgid "TCP Split at SNI (pure segmentation without fake)"
 msgstr "在 SNI 處進行 TCP 分段（純分段，無偽造封包）"
 
@@ -24133,7 +24365,7 @@ msgstr "TLS Crypt 金鑰"
 msgid "TLS Fingerprint Override (uTLS)"
 msgstr "TLS 指紋覆寫（uTLS）"
 
-#: src/tachyon/connectionWizard.ts:4897
+#: src/tachyon/connectionWizard.ts:5384
 msgid "TLS Handshake Camouflage Domain (SNI)"
 msgstr "TLS 交握偽裝網域（SNI）"
 
@@ -24165,7 +24397,7 @@ msgstr "TLS 記錄拆分"
 msgid "TLS Record Split Before TCP Desync (tlsrec_first)"
 msgstr "在 TCP Desync 前拆分 TLS 記錄（tlsrec_first）"
 
-#: src/tachyon/connectionWizard.ts:3064
+#: src/tachyon/connectionWizard.ts:3551
 msgid "TLS Record Split before SNI (clean, no fake packets)"
 msgstr "在 SNI 前拆分 TLS 記錄（純淨模式，無偽造封包）"
 
@@ -24178,9 +24410,9 @@ msgstr "TLS SNI"
 msgid "TLS SNI (Server Name)"
 msgstr "TLS SNI（伺服器名稱）"
 
-#: src/tachyon/connectionWizard.ts:3585 src/tachyon/connectionWizard.ts:3709
-#: src/tachyon/connectionWizard.ts:4100 src/tachyon/connectionWizard.ts:4190
-#: src/tachyon/connectionWizard.ts:4282
+#: src/tachyon/connectionWizard.ts:4072 src/tachyon/connectionWizard.ts:4196
+#: src/tachyon/connectionWizard.ts:4587 src/tachyon/connectionWizard.ts:4677
+#: src/tachyon/connectionWizard.ts:4769
 msgid "TLS SNI Domain"
 msgstr "TLS SNI 網域"
 
@@ -24331,22 +24563,22 @@ msgstr "TUN UDP 工作階段逾時"
 msgid "TUN kill-switch if the core fails"
 msgstr "核心故障時啟用 TUN 斷網保護（Kill-Switch）"
 
-#: src/tachyon/connectionWizard.ts:4650 src/views/outbounds.ts:11419
+#: src/tachyon/connectionWizard.ts:5137 src/views/outbounds.ts:11419
 #: src/views/section.ts:15648
 msgid "TURN Password (optional)"
 msgstr "TURN 密碼（選填）"
 
-#: src/tachyon/connectionWizard.ts:4584 src/views/outbounds.ts:11387
+#: src/tachyon/connectionWizard.ts:5071 src/views/outbounds.ts:11387
 #: src/views/section.ts:15614
 msgid "TURN Server (optional)"
 msgstr "TURN 伺服器（選填）"
 
-#: src/tachyon/connectionWizard.ts:4551 src/views/outbounds.ts:11371
+#: src/tachyon/connectionWizard.ts:5038 src/views/outbounds.ts:11371
 #: src/views/section.ts:15598
 msgid "TURN Transport"
 msgstr "TURN 傳輸協定"
 
-#: src/tachyon/connectionWizard.ts:4602
+#: src/tachyon/connectionWizard.ts:5089
 msgid "TURN URLs (comma-separated)"
 msgstr "TURN URL（逗號分隔）"
 
@@ -24354,7 +24586,7 @@ msgstr "TURN URL（逗號分隔）"
 msgid "TURN URLs (optional)"
 msgstr "TURN URL（選填）"
 
-#: src/tachyon/connectionWizard.ts:4635 src/views/outbounds.ts:11409
+#: src/tachyon/connectionWizard.ts:5122 src/views/outbounds.ts:11409
 #: src/views/section.ts:15637
 msgid "TURN Username (optional)"
 msgstr "TURN 使用者名稱（選填）"
@@ -24402,7 +24634,7 @@ msgstr "Tachyon"
 msgid "Tachyon Command Palette"
 msgstr "Tachyon 命令面板"
 
-#: src/tachyon/connectionWizard.ts:9509
+#: src/tachyon/connectionWizard.ts:10026
 msgid "Tachyon Connection Wizard"
 msgstr "Tachyon 連線精靈"
 
@@ -24411,7 +24643,7 @@ msgstr "Tachyon 連線精靈"
 msgid "Tachyon Core"
 msgstr "Tachyon Core"
 
-#: src/tachyon/connectionWizard.ts:1256
+#: src/tachyon/connectionWizard.ts:1610
 msgid "Tachyon Core Desync"
 msgstr "Tachyon Core 封包分段/Desync"
 
@@ -24443,7 +24675,7 @@ msgstr "Tachyon Core 服務已存在"
 msgid "Tachyon Core version is compatible"
 msgstr "Tachyon Core 版本相容"
 
-#: src/tachyon/connectionWizard.ts:878
+#: src/tachyon/connectionWizard.ts:928
 msgid "Tachyon DNS Auto-Tune (Benchmark Best Stack)"
 msgstr "Tachyon DNS 自動調校（基準測試最佳方案）"
 
@@ -24565,11 +24797,11 @@ msgstr "支援 Exit Node 與 LAN 子網路由的 Tailnet 端點"
 msgid "Tailscale"
 msgstr "Tailscale"
 
-#: src/tachyon/connectionWizard.ts:5213
+#: src/tachyon/connectionWizard.ts:5700
 msgid "Tailscale Auth Key (optional)"
 msgstr "Tailscale 驗證金鑰（選填）"
 
-#: src/tachyon/connectionWizard.ts:5259
+#: src/tachyon/connectionWizard.ts:5746
 msgid "Tailscale Control URL"
 msgstr "Tailscale 控制伺服器 URL"
 
@@ -24581,7 +24813,7 @@ msgstr "Tailscale DERP 快取為空（未重新整理前 DERP 規則保持關閉
 msgid "Tailscale DERP map refreshed."
 msgstr "Tailscale DERP 對映已重新整理。"
 
-#: src/tachyon/connectionWizard.ts:5243
+#: src/tachyon/connectionWizard.ts:5730
 msgid "Tailscale Hostname"
 msgstr "Tailscale 主機名稱"
 
@@ -24605,7 +24837,9 @@ msgstr "Tailscale 控制伺服器 URL"
 msgid ""
 "Tailscale devices connect through the Tailscale app by signing in to the "
 "same account (tailnet), so a share link or QR code is not needed."
-msgstr "Tailscale 裝置透過 Tailscale App 登入同一賬號（tailnet）即可互通，因此不需要分享連結或二維碼。"
+msgstr ""
+"Tailscale 裝置透過 Tailscale App 登入同一賬號（tailnet）即可互通，因此不需要"
+"分享連結或二維碼。"
 
 #: src/tachyon/tabs/diagnostic/checks/runInboundsCheck.ts:281
 msgid "Tailscale does not require public WAN"
@@ -24666,7 +24900,7 @@ msgstr ""
 "目標 IPv4/IPv6 位址或 CIDR 網段，每行一個或以逗號分隔（支援 // 註解）。即時檢"
 "查語法錯誤與重複項目。"
 
-#: src/tachyon/connectionWizard.ts:7075
+#: src/tachyon/connectionWizard.ts:7562
 msgid "Target Routing Section for All Inbound Traffic"
 msgstr "所有入站流量的目標路由分流組"
 
@@ -24937,11 +25171,11 @@ msgstr "正在測試："
 msgid "Testing…"
 msgstr "測試中…"
 
-#: src/tachyon/connectionWizard.ts:4265
+#: src/tachyon/connectionWizard.ts:4752
 msgid "TewFai Key / Password"
 msgstr "TewFai 金鑰 / 密碼"
 
-#: src/tachyon/connectionWizard.ts:4241
+#: src/tachyon/connectionWizard.ts:4728
 msgid "TewFai Server Host"
 msgstr "TewFai 伺服器主機"
 
@@ -24971,7 +25205,7 @@ msgstr "TUN 介面的 MTU。值過大會導致封包傳輸失敗，值過小會�
 msgid "The TLS certificate or DNS answer could not be verified."
 msgstr "無法驗證 TLS 憑證或 DNS 回應。"
 
-#: src/tachyon/connectionWizard.ts:5879
+#: src/tachyon/connectionWizard.ts:6366
 msgid ""
 "The connection will be added to Outbound Connections without creating or "
 "modifying routing sections."
@@ -25154,13 +25388,17 @@ msgid ""
 "This vpn:// key is an Amnezia Cloud API / Amnezia Premium key without "
 "embedded WireGuard keys. Switch connection type to \"Amnezia Premium\" or "
 "export a .conf file."
-msgstr "此 vpn:// 金鑰是 Amnezia Cloud API / Amnezia Premium 金鑰，其中不含 WireGuard 金鑰。請把連線型別改為「Amnezia Premium」，或匯出 .conf 檔案。"
+msgstr ""
+"此 vpn:// 金鑰是 Amnezia Cloud API / Amnezia Premium 金鑰，其中不含 "
+"WireGuard 金鑰。請把連線型別改為「Amnezia Premium」，或匯出 .conf 檔案。"
 
 #: src/validators/validateVpnUrl.ts:609
 msgid ""
 "This vpn:// link is a static AmneziaWG config; use the Amnezia / AmneziaWG "
 "Multi-Config source type instead."
-msgstr "此 vpn:// 連結是靜態 AmneziaWG 配置；請改用「Amnezia / AmneziaWG 多配置」源型別。"
+msgstr ""
+"此 vpn:// 連結是靜態 AmneziaWG 配置；請改用「Amnezia / AmneziaWG 多配置」源型"
+"別。"
 
 #: src/views/settings.ts:1342
 msgid ""
@@ -25178,7 +25416,7 @@ msgstr "此操作將使用該快照取代目前的 Tachyon 設定"
 msgid "Throttled at 16KB"
 msgstr "在 16KB 處限速"
 
-#: src/tachyon/connectionWizard.ts:7014
+#: src/tachyon/connectionWizard.ts:7501
 msgid "Through Tachyon Routing Rules"
 msgstr "透過 Tachyon 路由規則"
 
@@ -25390,7 +25628,7 @@ msgstr "Tor 網路 (SOCKS5)"
 msgid "Tor SOCKS5 Port"
 msgstr "Tor SOCKS5 連接埠"
 
-#: src/tachyon/connectionWizard.ts:5346
+#: src/tachyon/connectionWizard.ts:5833
 msgid "Tor SOCKS5 Server Host (empty = 127.0.0.1)"
 msgstr "Tor SOCKS5 伺服器主機（留空 = 127.0.0.1）"
 
@@ -25533,11 +25771,11 @@ msgstr "流量圖表"
 msgid "Traffic Interception Mode"
 msgstr "流量接管模式"
 
-#: src/tachyon/connectionWizard.ts:3413
+#: src/tachyon/connectionWizard.ts:3900
 msgid "Traffic Masking Method"
 msgstr "流量偽裝方式"
 
-#: src/tachyon/connectionWizard.ts:4349
+#: src/tachyon/connectionWizard.ts:4836
 msgid "Traffic Morphing Profile"
 msgstr "流量變形設定"
 
@@ -25633,15 +25871,15 @@ msgstr "中轉限速：傳輸約 16KB 酬載後串流被中斷"
 msgid "Transport"
 msgstr "傳輸協定"
 
-#: src/tachyon/connectionWizard.ts:5138
+#: src/tachyon/connectionWizard.ts:5625
 msgid "Transport & Cipher"
 msgstr "傳輸與加密"
 
-#: src/tachyon/connectionWizard.ts:4298
+#: src/tachyon/connectionWizard.ts:4785
 msgid "Transport Fallback Chain"
 msgstr "傳輸回退鏈"
 
-#: src/tachyon/connectionWizard.ts:3843
+#: src/tachyon/connectionWizard.ts:4330
 msgid "Transport Protocol"
 msgstr "傳輸協定"
 
@@ -25708,7 +25946,7 @@ msgstr ""
 "密碼或權杖開啟 Web UI。在自動模式下，僅當路由器設定了 Tailscale 介面、防火牆"
 "區域或 Tailscale 節點時生效。"
 
-#: src/tachyon/connectionWizard.ts:4151
+#: src/tachyon/connectionWizard.ts:4638
 msgid "TrustTunnel Endpoint Host"
 msgstr "TrustTunnel 端點主機"
 
@@ -25801,7 +26039,7 @@ msgstr ""
 "兩位 ISO 國家/地區代碼（例如 RU、NL、DE），在用戶端連結與訂閱中顯示為國旗圖"
 "示。"
 
-#: src/tachyon/connectionWizard.ts:1948 src/tachyon/connectionWizard.ts:1954
+#: src/tachyon/connectionWizard.ts:2377 src/tachyon/connectionWizard.ts:2383
 #: src/tachyon/tabs/diagnostic/partials/renderStabilityModal.ts:968
 #: src/tachyon/tabs/monitoring/initController.ts:1524
 #: src/tachyon/tabs/monitoring/initController.ts:1719
@@ -25885,6 +26123,10 @@ msgstr "支援 audio、rtp、dtls 與 raw 訊框封裝設定的 UDP/DTLS 隧道"
 #: src/tachyon/tabs/diagnostic/partials/renderLeakCheckModal.ts:500
 msgid "UNCONFIRMED"
 msgstr "未確認"
+
+#: src/tachyon/connectionWizard.ts:1622
+msgid "UNIVERSAL"
+msgstr "通用"
 
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:713
 msgid "UPLINK (TX)"
@@ -26203,7 +26445,7 @@ msgstr "取消固定"
 msgid "Unreachable"
 msgstr "無法連線"
 
-#: src/tachyon/connectionWizard.ts:1363
+#: src/tachyon/connectionWizard.ts:1751
 msgid ""
 "Unrecognized format — enter an https:// subscription URL or vless://, "
 "hy2://, tuic://, trojan://, ss://, vpn:// links"
@@ -26417,11 +26659,11 @@ msgstr "上行"
 msgid "Uplink Stream"
 msgstr "上行流"
 
-#: src/tachyon/connectionWizard.ts:2468
+#: src/tachyon/connectionWizard.ts:2955
 msgid "Upload .conf file"
 msgstr "上傳 .conf 檔案"
 
-#: src/tachyon/connectionWizard.ts:5098
+#: src/tachyon/connectionWizard.ts:5585
 msgid "Upload .ovpn profile"
 msgstr "上傳 .ovpn 設定檔"
 
@@ -26510,11 +26752,11 @@ msgstr "使用全寬版面配置"
 msgid "Use Global DNS Servers"
 msgstr "使用全域 DNS 伺服器"
 
-#: src/tachyon/connectionWizard.ts:4213
+#: src/tachyon/connectionWizard.ts:4700
 msgid "Use HTTP/3 QUIC transport instead of HTTP/2"
 msgstr "使用 HTTP/3 QUIC 傳輸代替 HTTP/2"
 
-#: src/tachyon/connectionWizard.ts:3779
+#: src/tachyon/connectionWizard.ts:4266
 msgid "Use HTTP/3 QUIC transport instead of HTTP/2 TLS"
 msgstr "使用 HTTP/3 QUIC 傳輸代替 HTTP/2 TLS"
 
@@ -26653,7 +26895,7 @@ msgstr "用於分流組"
 msgid "User"
 msgstr "使用者"
 
-#: src/tachyon/connectionWizard.ts:4250
+#: src/tachyon/connectionWizard.ts:4737
 msgid "User ID / UUID"
 msgstr "使用者 ID / UUID"
 
@@ -26677,16 +26919,16 @@ msgstr ""
 msgid "User-Agent"
 msgstr "User-Agent"
 
-#: src/tachyon/connectionWizard.ts:3677 src/tachyon/connectionWizard.ts:3811
-#: src/tachyon/connectionWizard.ts:4159 src/tachyon/connectionWizard.ts:4980
-#: src/tachyon/connectionWizard.ts:5188 src/views/section.ts:14356
+#: src/tachyon/connectionWizard.ts:4164 src/tachyon/connectionWizard.ts:4298
+#: src/tachyon/connectionWizard.ts:4646 src/tachyon/connectionWizard.ts:5467
+#: src/tachyon/connectionWizard.ts:5675 src/views/section.ts:14356
 #: src/views/section.ts:14403 src/views/section.ts:15245
 #: src/views/section.ts:15817 src/views/section.ts:16231
 #: src/views/server.ts:7469
 msgid "Username"
 msgstr "使用者名稱"
 
-#: src/tachyon/connectionWizard.ts:5179
+#: src/tachyon/connectionWizard.ts:5666
 msgid "Username & Password (optional)"
 msgstr "使用者名稱與密碼（選填）"
 
@@ -26746,7 +26988,7 @@ msgid ""
 "verification."
 msgstr "使用 WARP Auto 掃描器（真實 Noise/QUIC/TLS 探測）並結合核心連線驗證。"
 
-#: src/tachyon/connectionWizard.ts:4667 src/views/outbounds.ts:11430
+#: src/tachyon/connectionWizard.ts:5154 src/views/outbounds.ts:11430
 #: src/views/section.ts:15660
 msgid "VK Auth Mode"
 msgstr "VK 驗證模式"
@@ -26755,7 +26997,7 @@ msgstr "VK 驗證模式"
 msgid "VK Call Hashes / Peer Hashes"
 msgstr "VK 通話雜湊 / Peer 雜湊"
 
-#: src/tachyon/connectionWizard.ts:4720
+#: src/tachyon/connectionWizard.ts:5207
 msgid "VK Client IDs (comma-separated)"
 msgstr "VK 用戶端 ID（逗號分隔）"
 
@@ -26763,7 +27005,7 @@ msgstr "VK 用戶端 ID（逗號分隔）"
 msgid "VK Client IDs (optional)"
 msgstr "VK 用戶端 ID（選填）"
 
-#: src/tachyon/connectionWizard.ts:4702
+#: src/tachyon/connectionWizard.ts:5189
 msgid "VK Cookie (cookie mode)"
 msgstr "VK Cookie（cookie 模式）"
 
@@ -26785,7 +27027,9 @@ msgstr ""
 msgid ""
 "VK call links (https://vk.com/call/join/...) or call hashes for VK TURN "
 "relay (whitelist mode)."
-msgstr "VK 通話連結（https://vk.com/call/join/...）或用於 VK TURN 中繼的通話雜湊（白名單模式）。"
+msgstr ""
+"VK 通話連結（https://vk.com/call/join/...）或用於 VK TURN 中繼的通話雜湊（白"
+"名單模式）。"
 
 #: src/views/outbounds.ts:11452 src/views/section.ts:15682
 msgid ""
@@ -26803,7 +27047,7 @@ msgstr "VLESS 流量控制（flow）"
 msgid "VPN Flavor"
 msgstr "VPN 類型"
 
-#: src/tachyon/connectionWizard.ts:4916
+#: src/tachyon/connectionWizard.ts:5403
 msgid "VPN Gateway Host / IP"
 msgstr "VPN 閘道主機 / IP"
 
@@ -27064,7 +27308,7 @@ msgstr "WAN 網路抖動次數："
 msgid "WAN public IP"
 msgstr "WAN 公網 IP"
 
-#: src/tachyon/connectionWizard.ts:6375 src/views/settings.ts:312
+#: src/tachyon/connectionWizard.ts:6862 src/views/settings.ts:312
 msgid "WAN6: not detected (IPv4 only)"
 msgstr "WAN6：未偵測到（僅 IPv4）"
 
@@ -27112,7 +27356,7 @@ msgstr "WARP Auto 節點池已更新。"
 msgid "WARP Auto sources"
 msgstr "WARP Auto 來源"
 
-#: src/tachyon/connectionWizard.ts:2930
+#: src/tachyon/connectionWizard.ts:3417
 msgid "WARP Endpoint Host"
 msgstr "WARP 端點主機"
 
@@ -27124,7 +27368,7 @@ msgstr "WARP 端點連接埠"
 msgid "WARP Endpoint Server"
 msgstr "WARP 端點伺服器"
 
-#: src/tachyon/connectionWizard.ts:2841 src/tachyon/connectionWizard.ts:2850
+#: src/tachyon/connectionWizard.ts:3328 src/tachyon/connectionWizard.ts:3337
 msgid "WARP Generation Error"
 msgstr "WARP 產生錯誤"
 
@@ -27220,7 +27464,7 @@ msgstr "WDTT 連線 URI（wdtt://...）"
 msgid "WEIGHTED • SMOOTH WRR"
 msgstr "加權 • 平滑 WRR"
 
-#: src/tachyon/connectionWizard.ts:4738
+#: src/tachyon/connectionWizard.ts:5225
 msgid "WG Port / Local Port"
 msgstr "WG 連接埠 / 本機連接埠"
 
@@ -27261,7 +27505,7 @@ msgstr ""
 "警告：「僅 IPv6（AAAA）」會停用 IPv4（A）DNS 查詢。除非具備端對端 IPv6 連通"
 "性，否則沒有 AAAA 記錄的資源將無法開啟。"
 
-#: src/tachyon/connectionWizard.ts:6558
+#: src/tachyon/connectionWizard.ts:7045
 msgid ""
 "Warning: DNS strategy is currently set to \"IPv6 DNS only (AAAA)\". "
 "Destinations without AAAA records may fail without end-to-end IPv6."
@@ -27281,7 +27525,9 @@ msgstr ""
 msgid ""
 "Warning: at the router level a STUN exception applies to all applications on "
 "the selected device (by IP/CIDR/MAC), not just a single program."
-msgstr "警告：在路由器層面，STUN 例外會按 IP/CIDR/MAC 對所選裝置上的所有應用生效，而不只是某一個程式。"
+msgstr ""
+"警告：在路由器層面，STUN 例外會按 IP/CIDR/MAC 對所選裝置上的所有應用生效，而"
+"不只是某一個程式。"
 
 #: src/views/section.ts:4509
 msgid "Warning: current filter excludes all servers!"
@@ -27433,7 +27679,7 @@ msgid ""
 msgstr ""
 "切換到另一層級時，測試所有伺服器並選擇最快的節點，而不是第一個可用的節點。"
 
-#: src/tachyon/connectionWizard.ts:6687
+#: src/tachyon/connectionWizard.ts:7174
 msgid "Which games & services should go directly through your ISP?"
 msgstr "哪些遊戲和服務應透過電信業者直連？"
 
@@ -27467,6 +27713,24 @@ msgstr "白名單"
 #: src/views/settings.ts:7158
 msgid "Whitelist Mode"
 msgstr "白名單模式"
+
+#: src/tachyon/connectionWizard.ts:1226
+msgid ""
+"Whitelist mode for China Mainland: domestic domains & IPs (geosite-cn, geoip-"
+"cn, Apple CN, LAN/private) go direct via AliDNS; all overseas traffic goes "
+"via proxy with URLTest and encrypted anti-poisoning DNS."
+msgstr ""
+"中國大陸白名單模式：境內網域與 IP（geosite-cn、geoip-cn、Apple CN、LAN/私有位"
+"址）透過 AliDNS 直連；所有海外流量經由代理，並啟用 URLTest 與防汙染加密 DNS。"
+
+#: src/tachyon/connectionWizard.ts:1345
+msgid ""
+"Whitelist mode for Iran powered by Iran-sing-box-rules: .ir domains, Iranian "
+"banks (Shaparak), and domestic IPs (geosite-ir, geoip-ir) go direct; all "
+"international traffic routes via proxy with encrypted DoH."
+msgstr ""
+"基於 Iran-sing-box-rules 的伊朗白名單模式：.ir 網域、伊朗銀行（Shaparak）及本"
+"國 IP（geosite-ir、geoip-ir）走直連；所有國際流量經由代理並使用加密 DoH。"
 
 #: src/views/settings.ts:9219
 msgid "Whitelisted Channels"
@@ -27508,7 +27772,7 @@ msgstr "成功 / 失敗"
 msgid "WireGuard (Standard)"
 msgstr "WireGuard（標準）"
 
-#: src/tachyon/connectionWizard.ts:4785
+#: src/tachyon/connectionWizard.ts:5272
 msgid "WireGuard Peer Public Key (wg mode)"
 msgstr "WireGuard 對端公鑰（wg 模式）"
 
@@ -27520,7 +27784,7 @@ msgstr "WireGuard 對端公鑰（wg 模式，選填）"
 msgid "WireGuard Port (wg mode, optional)"
 msgstr "WireGuard 連接埠（wg 模式，選填）"
 
-#: src/tachyon/connectionWizard.ts:4767
+#: src/tachyon/connectionWizard.ts:5254
 msgid "WireGuard Private Key (wg mode)"
 msgstr "WireGuard 私鑰（wg 模式）"
 
@@ -27528,7 +27792,7 @@ msgstr "WireGuard 私鑰（wg 模式）"
 msgid "WireGuard Private Key (wg mode, optional)"
 msgstr "WireGuard 私鑰（wg 模式，選填）"
 
-#: src/tachyon/connectionWizard.ts:4805
+#: src/tachyon/connectionWizard.ts:5292
 msgid "WireGuard Tunnel Address (wg mode)"
 msgstr "WireGuard 隧道位址（wg 模式）"
 
@@ -27576,7 +27840,7 @@ msgstr "若未啟用 TUN 斷網保護開關，核心停止運作時所有 LAN �
 msgid "Wizard"
 msgstr "精靈"
 
-#: src/tachyon/connectionWizard.ts:4517 src/views/outbounds.ts:11360
+#: src/tachyon/connectionWizard.ts:5004 src/views/outbounds.ts:11360
 #: src/views/section.ts:15587
 msgid "Workers"
 msgstr "工作執行緒"
@@ -27590,7 +27854,7 @@ msgstr "正常"
 msgid "Working only"
 msgstr "僅可用"
 
-#: src/tachyon/connectionWizard.ts:1238
+#: src/tachyon/connectionWizard.ts:1592
 msgid ""
 "Works without any proxy subscription! Enables built-in adaptive Tachyon Core "
 "Desync (Adaptive 2.0) for direct YouTube and Discord traffic delivery."
@@ -27630,31 +27894,31 @@ msgstr "Xbox Live、Game Pass、Microsoft 登入與 Bethesda"
 msgid "YACD Secret Key"
 msgstr "YACD 金鑰"
 
-#: src/tachyon/connectionWizard.ts:907
+#: src/tachyon/connectionWizard.ts:957
 msgid "Yandex DNS (77.88.8.8 / 77.88.8.1, UDP) — fast for RU & games"
 msgstr "Yandex DNS（77.88.8.8 / 77.88.8.1，UDP）— 俄羅斯與遊戲場景低延遲"
 
-#: src/tachyon/connectionWizard.ts:920
+#: src/tachyon/connectionWizard.ts:970
 msgid "Yandex DNS (DoH HTTPS — common.dot.dns.yandex.net)"
 msgstr "Yandex DNS（DoH HTTPS — common.dot.dns.yandex.net）"
 
-#: src/tachyon/connectionWizard.ts:1034
+#: src/tachyon/connectionWizard.ts:1154
 msgid "Yandex DNS (DoH HTTPS — common.dot.dns.yandex.net/dns-query)"
 msgstr "Yandex DNS（DoH HTTPS — common.dot.dns.yandex.net/dns-query）"
 
-#: src/tachyon/connectionWizard.ts:1027
+#: src/tachyon/connectionWizard.ts:1147
 msgid "Yandex DNS (DoT TLS — common.dot.dns.yandex.net)"
 msgstr "Yandex DNS（DoT TLS — common.dot.dns.yandex.net）"
 
-#: src/tachyon/connectionWizard.ts:1020
+#: src/tachyon/connectionWizard.ts:1140
 msgid "Yandex DNS (UDP 77.88.8.8, 77.88.8.1) — Recommended for games"
 msgstr "Yandex DNS（UDP 77.88.8.8、77.88.8.1）— 推薦用於遊戲"
 
-#: src/tachyon/connectionWizard.ts:909
+#: src/tachyon/connectionWizard.ts:959
 msgid "Yandex DNS (UDP)"
 msgstr "Yandex DNS（UDP）"
 
-#: src/tachyon/connectionWizard.ts:922
+#: src/tachyon/connectionWizard.ts:972
 msgid "Yandex DoH"
 msgstr "Yandex DoH"
 
@@ -27690,7 +27954,7 @@ msgstr "YouTube（community-youtube.trs）"
 msgid "YouTube (только превью и аватарки без видео)"
 msgstr "YouTube（僅封面縮圖與頭像，不含影片串流）"
 
-#: src/tachyon/connectionWizard.ts:1257
+#: src/tachyon/connectionWizard.ts:1611
 msgid "YouTube + Discord"
 msgstr "YouTube + Discord"
 
@@ -27698,7 +27962,7 @@ msgstr "YouTube + Discord"
 msgid "YouTube + Discord + CS2"
 msgstr "YouTube + Discord + CS2"
 
-#: src/tachyon/connectionWizard.ts:1110 src/tachyon/connectionWizard.ts:1141
+#: src/tachyon/connectionWizard.ts:1456 src/tachyon/connectionWizard.ts:1489
 msgid "YouTube + Discord + TG"
 msgstr "YouTube + Discord + TG"
 
@@ -27718,7 +27982,7 @@ msgstr ""
 msgid "YouTube on TV -> Settings -> Link with TV code"
 msgstr "電視端 YouTube -> 設定 -> 使用電視代碼關聯"
 
-#: src/tachyon/connectionWizard.ts:1086
+#: src/tachyon/connectionWizard.ts:1432
 msgid ""
 "YouTube, Discord, Telegram, AI services (ChatGPT, Claude, Gemini), Meta, X, "
 "Spotify & Russia list via subscription with URLTest. RU banks, Gov portals & "
@@ -27905,7 +28169,10 @@ msgid ""
 "аналитики, трекеров и фишинга Hagezi Multi PRO. Может блокировать трекеры "
 "вроде statsigapi.net и sentry.io — при использовании ChatGPT/Claude в секции "
 "ниже BLOCK добавьте их в исключения BLOCK при необходимости"
-msgstr "[路由：攔截] Hagezi Multi PRO 綜合過濾廣告網路、分析、追蹤與釣魚站點。它可能攔截 statsigapi.net、sentry.io 等追蹤域名——使用 ChatGPT/Claude 時，請在下方 BLOCK 段按需將其加入例外"
+msgstr ""
+"[路由：攔截] Hagezi Multi PRO 綜合過濾廣告網路、分析、追蹤與釣魚站點。它可能"
+"攔截 statsigapi.net、sentry.io 等追蹤域名——使用 ChatGPT/Claude 時，請在下方 "
+"BLOCK 段按需將其加入例外"
 
 #: src/constants.ts:541
 msgid ""
@@ -27914,7 +28181,10 @@ msgid ""
 "Повышенное потребление памяти — рекомендуется ≥256 МБ RAM на роутере. Может "
 "блокировать statsigapi.net и sentry.io — при проблемах с ChatGPT/Claude "
 "добавьте их в исключения BLOCK"
-msgstr "[路由：攔截] 最嚴格的廣告、追蹤、遙測、釣魚與惡意域名過濾（Hagezi Multi ULTIMATE）。記憶體佔用更高——建議路由器記憶體 ≥256 MB。可能攔截 statsigapi.net 與 sentry.io——若 ChatGPT/Claude 出現異常，請將它們加入 BLOCK 例外"
+msgstr ""
+"[路由：攔截] 最嚴格的廣告、追蹤、遙測、釣魚與惡意域名過濾（Hagezi Multi "
+"ULTIMATE）。記憶體佔用更高——建議路由器記憶體 ≥256 MB。可能攔截 statsigapi."
+"net 與 sentry.io——若 ChatGPT/Claude 出現異常，請將它們加入 BLOCK 例外"
 
 #: src/constants.ts:543
 msgid ""
@@ -27945,7 +28215,10 @@ msgid ""
 "срабатываний. Может блокировать statsigapi.net и api.statsigcdn.com — при "
 "использовании ChatGPT/Claude в секции ниже BLOCK добавьте их в исключения "
 "BLOCK при необходимости"
-msgstr "[路由：攔截] OISD Big：熱門廣告與追蹤過濾列表，過濾均衡、誤殺少。可能攔截 statsigapi.net 與 api.statsigcdn.com——使用 ChatGPT/Claude 時，請在下方 BLOCK 段按需加入例外"
+msgstr ""
+"[路由：攔截] OISD Big：熱門廣告與追蹤過濾列表，過濾均衡、誤殺少。可能攔截 "
+"statsigapi.net 與 api.statsigcdn.com——使用 ChatGPT/Claude 時，請在下方 BLOCK "
+"段按需加入例外"
 
 #: src/constants.ts:561
 msgid ""
@@ -29898,7 +30171,7 @@ msgstr "例如: 兒童（Alice & Tim）、青少年、學習電腦、訪客"
 msgid "e.g. Kids Phone (Night YouTube)"
 msgstr "例如: 兒童手機（夜間 YouTube）"
 
-#: src/tachyon/connectionWizard.ts:5958
+#: src/tachyon/connectionWizard.ts:6445
 msgid "e.g. Main Route, Streaming, Work"
 msgstr "例如: 主路由、串流媒體、辦公"
 
@@ -29906,7 +30179,7 @@ msgstr "例如: 主路由、串流媒體、辦公"
 msgid "e.g. Main Subscription, EU VLESS, YouTube Desync"
 msgstr "例如: 主訂閱、歐洲 VLESS、YouTube Desync"
 
-#: src/tachyon/connectionWizard.ts:2382
+#: src/tachyon/connectionWizard.ts:2869
 msgid "e.g. Main Subscription, Germany VLESS, My AWG"
 msgstr "例如: 主訂閱、德國 VLESS、我的 AWG"
 
@@ -29998,7 +30271,7 @@ msgstr "eBPF TC（bpf_sk_assign，無需 nftables）"
 msgid "elapsed"
 msgstr "耗時"
 
-#: src/tachyon/connectionWizard.ts:2102 src/tachyon/studioDeck.ts:6770
+#: src/tachyon/studioDeck.ts:6770
 msgid "en"
 msgstr "en"
 
@@ -30085,6 +30358,18 @@ msgstr "gVisor"
 #: src/views/outbounds.ts:8672
 msgid "geo"
 msgstr "地區"
+
+#: src/tachyon/connectionWizard.ts:1286
+msgid "geolocation-!cn + GFW Proxied"
+msgstr "geolocation-!cn + GFW 走代理"
+
+#: src/tachyon/connectionWizard.ts:1252 src/tachyon/connectionWizard.ts:1328
+msgid "geosite-cn + geoip-cn Direct"
+msgstr "geosite-cn + geoip-cn 直連"
+
+#: src/tachyon/connectionWizard.ts:1369 src/tachyon/connectionWizard.ts:1415
+msgid "geosite-ir + geoip-ir Direct"
+msgstr "geosite-ir + geoip-ir 直連"
 
 #: src/tachyon/tabs/diagnostic/initController.ts:2365
 msgid "guard on"
@@ -30362,7 +30647,7 @@ msgstr "override — 直接監聽 53 連接埠"
 msgid "padencap (max.ru + TLS Padding 1:1 exact length)"
 msgstr "padencap（max.ru + 1:1 等長 TLS 填充）"
 
-#: src/tachyon/connectionWizard.ts:3241
+#: src/tachyon/connectionWizard.ts:3728
 msgid "padencap (max.ru + exact-length TLS Padding)"
 msgstr "padencap（max.ru + 等長 TLS 填充）"
 
@@ -30441,7 +30726,7 @@ msgstr "請求"
 msgid "rndsni (Random same-length ASCII SNI)"
 msgstr "rndsni（隨機等長 ASCII SNI）"
 
-#: src/tachyon/connectionWizard.ts:3248
+#: src/tachyon/connectionWizard.ts:3735
 msgid "rndsni (random same-length SNI)"
 msgstr "rndsni（隨機等長 SNI）"
 
@@ -30552,7 +30837,7 @@ msgstr ""
 "目前已安裝 tachyon-core Light 版，但設定中啟用了入站伺服器。請將 tachyon-"
 "core 切換為 Full 版以啟動入站伺服器。"
 
-#: src/tachyon/connectionWizard.ts:3018
+#: src/tachyon/connectionWizard.ts:3505
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:1516
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:1556
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:4395
@@ -30649,7 +30934,7 @@ msgstr ""
 msgid "vpn:// is available only with Tachyon Core"
 msgstr "vpn:// 僅在使用 Tachyon Core 時可用"
 
-#: src/tachyon/connectionWizard.ts:2477
+#: src/tachyon/connectionWizard.ts:2964
 msgid "vpn:// link or .conf file content"
 msgstr "vpn:// 連結或 .conf 設定檔內容"
 
@@ -31121,11 +31406,11 @@ msgstr "琥珀"
 msgid "— select section —"
 msgstr "— 選擇分流組 —"
 
-#: src/tachyon/connectionWizard.ts:9572
+#: src/tachyon/connectionWizard.ts:10089
 msgid "← Back"
 msgstr "← 返回"
 
-#: src/tachyon/connectionWizard.ts:5650
+#: src/tachyon/connectionWizard.ts:6137
 msgid "▲ Hide full catalog"
 msgstr "▲ 收合完整目錄"
 
@@ -31149,7 +31434,7 @@ msgstr "● 延遲較高"
 msgid "⚠ мимо прокси"
 msgstr "⚠ 繞過代理"
 
-#: src/tachyon/connectionWizard.ts:1329
+#: src/tachyon/connectionWizard.ts:1717
 msgid "✓ AmneziaWG / WireGuard config detected"
 msgstr "✓ 已偵測到 AmneziaWG / WireGuard 設定"
 
@@ -31157,16 +31442,16 @@ msgstr "✓ 已偵測到 AmneziaWG / WireGuard 設定"
 msgid "✓ Background animation: On"
 msgstr "✓ 背景動畫: 開啟"
 
-#: src/tachyon/connectionWizard.ts:1305
+#: src/tachyon/connectionWizard.ts:1693
 msgid "✓ FPTN VPN access token detected"
 msgstr "✓ 已偵測到 FPTN VPN 存取權杖"
 
-#: src/tachyon/connectionWizard.ts:2020 src/tachyon/connectionWizard.ts:2058
+#: src/tachyon/connectionWizard.ts:2454 src/tachyon/connectionWizard.ts:2492
 msgid ""
 "✓ No subscription needed for this preset — uses built-in Tachyon Core Desync"
 msgstr "✓ 此預設無需訂閱 — 使用內建 Tachyon Core Desync"
 
-#: src/tachyon/connectionWizard.ts:1352
+#: src/tachyon/connectionWizard.ts:1740
 msgid "✓ Subscription URL detected"
 msgstr "✓ 已偵測到訂閱 URL"
 
@@ -31202,59 +31487,8 @@ msgstr "🇱🇻 拉脫維亞 (lv)"
 msgid "🇵🇱 Poland (pl)"
 msgstr "🇵🇱 波蘭 (pl)"
 
-#~ msgid "AI + Media + GitHub Proxied"
-#~ msgstr "AI + 媒體 + GitHub 走代理"
-
-#~ msgid "AdBlock (category-ads-all)"
-#~ msgstr "廣告攔截（category-ads-all）"
-
-#~ msgid "AliDNS (223.5.5.5, DoH HTTPS — China Mainland)"
-#~ msgstr "AliDNS（223.5.5.5，DoH HTTPS — 中國大陸）"
-
-#~ msgid "AliDNS (DoH HTTPS — dns.alidns.com) — China"
-#~ msgstr "AliDNS（DoH HTTPS — dns.alidns.com）— 中國"
-
-#~ msgid "AliDNS (UDP 223.5.5.5, 223.6.6.6) — Recommended for China"
-#~ msgstr "AliDNS（UDP 223.5.5.5、223.6.6.6）— 中國推薦"
-
-#~ msgid "AliDNS + Anti-Poisoning DoH"
-#~ msgstr "AliDNS + 防汙染 DoH"
-
-#~ msgid "AliDNS DoH"
-#~ msgstr "AliDNS DoH"
-
-#~ msgid "All Foreign Traffic Proxied"
-#~ msgstr "全部海外流量走代理"
-
-#~ msgid "Apple China CDN (apple-cn Direct)"
-#~ msgstr "Apple 中國 CDN（apple-cn 直連）"
-
 #~ msgid "Applying fix"
 #~ msgstr "正在套用修復"
-
-#~ msgid "ChatGPT / Claude / Gemini"
-#~ msgstr "ChatGPT / Claude / Gemini"
-
-#~ msgid "China Game Servers & CDN (games@cn Direct)"
-#~ msgstr "中國遊戲伺服器與 CDN（games@cn 直連）"
-
-#~ msgid "China Mainland Domains (geosite-cn Direct)"
-#~ msgstr "中國大陸網域（geosite-cn 直連）"
-
-#~ msgid "China Mainland IPs (geoip-cn Direct)"
-#~ msgstr "中國大陸 IP（geoip-cn 直連）"
-
-#~ msgid "China: Bypass Mainland + AdBlock"
-#~ msgstr "中國：繞過大陸 + 廣告攔截"
-
-#~ msgid "China: Bypass Mainland Direct (Recommended)"
-#~ msgstr "中國：繞過大陸直連（建議）"
-
-#~ msgid "China: Foreign & GFW List Split (Lightweight)"
-#~ msgstr "中國：海外與 GFW 清單分流（輕量）"
-
-#~ msgid "Cloudflare DNS (1.1.1.1, DoH HTTPS — anti-poisoning)"
-#~ msgstr "Cloudflare DNS (1.1.1.1, DoH HTTPS — 防汙染)"
 
 #~ msgid ""
 #~ "Consecutive failures before early abort switches the active node (leave "
@@ -31268,15 +31502,6 @@ msgstr "🇵🇱 波蘭 (pl)"
 #~ msgstr ""
 #~ "重試已提前中止節點前的冷卻時間（如 30s 或 1m30s；留空則使用預設值）。"
 
-#~ msgid "DNSPod / Tencent (119.29.29.29, DoH HTTPS — China Mainland)"
-#~ msgstr "DNSPod / 騰訊 (119.29.29.29, DoH HTTPS — 中國大陸)"
-
-#~ msgid "DNSPod / Tencent (UDP 119.29.29.29, 1.12.12.12) — China"
-#~ msgstr "DNSPod / 騰訊 (UDP 119.29.29.29, 1.12.12.12) — 中國"
-
-#~ msgid "DNSPod DoH"
-#~ msgstr "DNSPod DoH"
-
 #~ msgid ""
 #~ "Default: uses Tachyon Core error logs and HTTPS HEAD probes. Adds the "
 #~ "detected hostname after repeated Direct failures confirmed at least 120 "
@@ -31285,74 +31510,11 @@ msgstr "🇵🇱 波蘭 (pl)"
 #~ "預設：使用 Tachyon Core 錯誤日誌與 HTTPS HEAD 探測。在相隔至少 120 秒確認"
 #~ "多次直連失敗且共用代理探測成功後，新增偵測到的主機名稱。"
 
-#~ msgid ""
-#~ "Direct access for domestic Iranian sites (geosite-ir + geoip-ir), proxied "
-#~ "international traffic, plus ad, malware, and phishing protection from "
-#~ "Iran-sing-box-rules."
-#~ msgstr ""
-#~ "伊朗本土網站直連存取（geosite-ir + geoip-ir），國際流量走代理，並包含來自 "
-#~ "Iran-sing-box-rules 的廣告、惡意軟體與網路釣魚防護。"
-
-#~ msgid "Encrypted DoH resolver by Tencent DNSPod (doh.pub)"
-#~ msgstr "騰訊 DNSPod 提供的加密 DoH 解析器 (doh.pub)"
-
-#~ msgid "FULL + SHIELD"
-#~ msgstr "完整 + 防護盾"
-
 #~ msgid "Failed to restore native internet"
 #~ msgstr "還原原生網路連線失敗"
 
-#~ msgid "Fast encrypted DoH resolver for China Mainland (dns.alidns.com)"
-#~ msgstr "適用於中國大陸的高速加密 DoH 解析器 (dns.alidns.com)"
-
-#~ msgid ""
-#~ "Full China bypass whitelist (geosite-cn + geoip-cn direct) plus ad and "
-#~ "tracker blocking (MetaCubeX category-ads-all + HaGeZi Pro)."
-#~ msgstr ""
-#~ "完整中國大陸分流白名單（geosite-cn + geoip-cn 直連）及廣告與追蹤器攔截"
-#~ "（MetaCubeX category-ads-all + HaGeZi Pro）。"
-
-#~ msgid "Global"
-#~ msgstr "全域"
-
-#~ msgid "Global encrypted DoH by Cloudflare (recommended for proxied traffic)"
-#~ msgstr "Cloudflare 全球加密 DoH（推薦用於代理流量）"
-
-#~ msgid "Global: AI, Streaming & Social Split"
-#~ msgstr "全球：AI、串流媒體與社群分流"
-
-#~ msgid "Google China Services (google-cn Direct)"
-#~ msgstr "Google 中國服務（google-cn 直連）"
-
-#~ msgid "IR Ads / Malware / Phishing Block"
-#~ msgstr "伊朗廣告 / 惡意軟體 / 釣魚攔截"
-
-#~ msgid "International Traffic Proxied"
-#~ msgstr "國際流量走代理"
-
-#~ msgid "Iran Domestic Banking & Categories (Direct)"
-#~ msgstr "伊朗國內銀行與分類（直連）"
-
-#~ msgid "Iran Domestic Domains (geosite-ir Direct)"
-#~ msgstr "伊朗國內網域（geosite-ir 直連）"
-
-#~ msgid "Iran Domestic IPs (geoip-ir Direct)"
-#~ msgstr "伊朗國內 IP（geoip-ir 直連）"
-
-#~ msgid "Iran: Bypass Local + Ad & Malware Shield"
-#~ msgstr "伊朗：本地繞過 + 廣告與惡意軟體防護"
-
-#~ msgid "Iran: Bypass Local Direct (Recommended)"
-#~ msgstr "伊朗：本地流量直連繞過（建議）"
-
-#~ msgid "Iranian Banks & Shaparak Direct"
-#~ msgstr "伊朗銀行與 Shaparak 直連"
-
 #~ msgid "Issues"
 #~ msgstr "問題"
-
-#~ msgid "Local Traffic Direct"
-#~ msgstr "本地流量直連"
 
 #~ msgid "Native internet restored. Tachyon stopped."
 #~ msgstr "已還原原生網際網路連線。Tachyon 已停止。"
@@ -31370,70 +31532,12 @@ msgstr "🇵🇱 波蘭 (pl)"
 #~ "連 GET 探測失敗且共享代理 GET 成功才會觸發。將使用公共後綴清單 (Public "
 #~ "Suffix List) 儲存主網域及其子網域。DNS 解析錯誤與本機憑證錯誤會延後偵測。"
 
-#~ msgid "Private & LAN Domains (geosite-private Direct)"
-#~ msgstr "私有與 LAN 網域 (geosite-private 直連)"
-
-#~ msgid "Private & LAN IPs (geoip-private Direct)"
-#~ msgstr "私有與 LAN IP (geoip-private 直連)"
-
-#~ msgid "Region-Agnostic Split"
-#~ msgstr "通用分流模式"
-
-#~ msgid ""
-#~ "Region-agnostic split routing: route AI (ChatGPT, Claude, Gemini), "
-#~ "YouTube, social media, streaming, and GitHub via proxy while keeping "
-#~ "everything else direct."
-#~ msgstr ""
-#~ "無地區限制的通用分流路由：將 AI（ChatGPT、Claude、Gemini）、YouTube、社群"
-#~ "媒體、串流媒體及 GitHub 經由代理轉發，其餘流量維持直連。"
-
-#~ msgid "Ruleset Region:"
-#~ msgstr "規則集區域："
-
-#~ msgid "Russia (RU)"
-#~ msgstr "俄羅斯 (RU)"
-
-#~ msgid "SPLIT / GFW"
-#~ msgstr "分片 / GFW"
-
-#~ msgid "Shecan DNS (UDP 178.22.122.100, 185.51.200.2) — Iran"
-#~ msgstr "Shecan DNS（UDP 178.22.122.100、185.51.200.2）— 伊朗"
-
-#~ msgid ""
-#~ "Split/blacklist mode for China: direct by default; foreign & GFW-blocked "
-#~ "domains (geolocation-!cn, gfw), AI, YouTube, Telegram, and Discord route "
-#~ "via proxy."
-#~ msgstr ""
-#~ "中國大陸分流/黑名單模式：預設直連；境外及被 GFW 封鎖的網域（geolocation-!"
-#~ "cn、gfw）、AI、YouTube、Telegram 與 Discord 走代理。"
-
 #~ msgid ""
 #~ "This vpn:// key is an Amnezia Cloud API token without embedded WireGuard "
 #~ "keys. Export a .conf file or full container config in the Amnezia app."
 #~ msgstr ""
 #~ "此 vpn:// 金鑰為 Amnezia Cloud API 權杖，不包含內嵌的 WireGuard 金鑰。請"
 #~ "在 Amnezia 應用程式中匯出 .conf 檔案或完整的容器設定。"
-
-#~ msgid "UNIVERSAL"
-#~ msgstr "通用"
-
-#~ msgid ""
-#~ "Whitelist mode for China Mainland: domestic domains & IPs (geosite-cn, "
-#~ "geoip-cn, Apple CN, LAN/private) go direct via AliDNS; all overseas "
-#~ "traffic goes via proxy with URLTest and encrypted anti-poisoning DNS."
-#~ msgstr ""
-#~ "中國大陸白名單模式：境內網域與 IP（geosite-cn、geoip-cn、Apple CN、LAN/私"
-#~ "有位址）透過 AliDNS 直連；所有海外流量經由代理，並啟用 URLTest 與防汙染加"
-#~ "密 DNS。"
-
-#~ msgid ""
-#~ "Whitelist mode for Iran powered by Iran-sing-box-rules: .ir domains, "
-#~ "Iranian banks (Shaparak), and domestic IPs (geosite-ir, geoip-ir) go "
-#~ "direct; all international traffic routes via proxy with encrypted DoH."
-#~ msgstr ""
-#~ "基於 Iran-sing-box-rules 的伊朗白名單模式：.ir 網域、伊朗銀行（Shaparak）"
-#~ "及本國 IP（geosite-ir、geoip-ir）走直連；所有國際流量經由代理並使用加密 "
-#~ "DoH。"
 
 #~ msgid ""
 #~ "[Маршрут: Блокировать (Block)] Комплексная фильтрация рекламных сетей, "
@@ -31448,12 +31552,3 @@ msgstr "🇵🇱 波蘭 (pl)"
 #~ "срабатываний"
 #~ msgstr ""
 #~ "[路由: 攔截] 廣受歡迎的 OISD Big 廣告與追蹤器過濾清單，過濾均衡且誤報極少"
-
-#~ msgid "geolocation-!cn + GFW Proxied"
-#~ msgstr "geolocation-!cn + GFW 走代理"
-
-#~ msgid "geosite-cn + geoip-cn Direct"
-#~ msgstr "geosite-cn + geoip-cn 直連"
-
-#~ msgid "geosite-ir + geoip-ir Direct"
-#~ msgstr "geosite-ir + geoip-ir 直連"

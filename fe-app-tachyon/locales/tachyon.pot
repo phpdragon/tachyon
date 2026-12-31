@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TACHYON\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-31 11:32+0800\n"
-"PO-Revision-Date: 2026-12-31 11:32+0800\n"
+"POT-Creation-Date: 2026-12-31 11:38+0800\n"
+"PO-Revision-Date: 2026-12-31 11:38+0800\n"
 "Last-Translator: Tachyon <dushnilin@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
@@ -85,7 +85,7 @@ msgstr ""
 msgid "+ Create custom theme..."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5853
+#: src/tachyon/connectionWizard.ts:6340
 msgid "+ Create new routing section"
 msgstr ""
 
@@ -229,7 +229,7 @@ msgstr ""
 msgid "1,sniext+1,midsld (3-way compound split)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2164
+#: src/tachyon/connectionWizard.ts:2650
 msgid "1-Click Preset Quick Start — paste subscription & launch"
 msgstr ""
 
@@ -237,7 +237,7 @@ msgstr ""
 msgid "1. Dashboard Presets (5 layouts)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6129
+#: src/tachyon/connectionWizard.ts:6616
 msgid "1. Router Primary DNS"
 msgstr ""
 
@@ -245,7 +245,7 @@ msgstr ""
 msgid "1. Where is the argument present? (Presence Search)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5820
+#: src/tachyon/connectionWizard.ts:6307
 msgid "1. Where should this connection be used?"
 msgstr ""
 
@@ -312,7 +312,7 @@ msgstr ""
 msgid "2-letter ISO country codes (e.g. ru, us, de, nl). Automatically downloads and caches the corresponding GeoIP rule-sets."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6574
+#: src/tachyon/connectionWizard.ts:7061
 msgid "2. Direct ISP Route for Games & RU Services + Yandex DNS"
 msgstr ""
 
@@ -445,7 +445,11 @@ msgstr ""
 msgid "AI & Watchdog"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1186
+#: src/tachyon/connectionWizard.ts:1644
+msgid "AI + Media + GitHub Proxied"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1536
 msgid "AI + Social + Streaming"
 msgstr ""
 
@@ -544,7 +548,7 @@ msgstr ""
 msgid "ALPN"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3603
+#: src/tachyon/connectionWizard.ts:4090
 msgid "ALPN Protocols (comma-separated)"
 msgstr ""
 
@@ -597,7 +601,7 @@ msgstr ""
 msgid "AWG 3.1 (Random Trailers & Cookie Control)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2980
+#: src/tachyon/connectionWizard.ts:3467
 msgid "AWG Fake Packets / MTU"
 msgstr ""
 
@@ -609,7 +613,7 @@ msgstr ""
 msgid "Accent Hover (--accent-hover)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5316
+#: src/tachyon/connectionWizard.ts:5803
 #: src/views/outbounds.ts:11773
 #: src/views/server.ts:8156
 msgid "Accept Tailscale DNS (MagicDNS)"
@@ -632,7 +636,7 @@ msgstr ""
 msgid "Accept routes"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5302
+#: src/tachyon/connectionWizard.ts:5789
 msgid "Accept subnet routes"
 msgstr ""
 
@@ -885,20 +889,24 @@ msgstr ""
 msgid "Ad & unwanted traffic blocking"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:8294
-#: src/tachyon/connectionWizard.ts:8300
+#: src/tachyon/connectionWizard.ts:8795
+#: src/tachyon/connectionWizard.ts:8801
 msgid "Ad Blocker"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:972
+#: src/tachyon/connectionWizard.ts:1329
+msgid "AdBlock (category-ads-all)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1064
 msgid "AdGuard DNS (94.140.14.14, DoH HTTPS — ad blocking)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1041
+#: src/tachyon/connectionWizard.ts:1161
 msgid "AdGuard DNS (UDP 94.140.14.14, 94.140.15.15)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:974
+#: src/tachyon/connectionWizard.ts:1066
 msgid "AdGuard DoH"
 msgstr ""
 
@@ -1132,7 +1140,7 @@ msgstr ""
 msgid "Add subscription, proxy link, tunnel or server step by step"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5868
+#: src/tachyon/connectionWizard.ts:6355
 msgid "Add to Connections Pool only"
 msgstr ""
 
@@ -1160,7 +1168,7 @@ msgstr ""
 msgid "Additional candidate endpoint IPs, CIDRs, or IP:port pairs to probe."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5790
+#: src/tachyon/connectionWizard.ts:6277
 msgid "Additional custom domains (optional, comma or newline separated)"
 msgstr ""
 
@@ -1238,7 +1246,7 @@ msgstr ""
 msgid "Administrator Chat IDs"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:8279
+#: src/tachyon/connectionWizard.ts:8780
 msgid "Ads & Telemetry"
 msgstr ""
 
@@ -1260,7 +1268,7 @@ msgstr ""
 msgid "Advanced Boolean Expression"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2737
+#: src/tachyon/connectionWizard.ts:3224
 #: src/views/outbounds.ts:6415
 msgid "Advanced Gateway Overrides (Optional)"
 msgstr ""
@@ -1308,6 +1316,26 @@ msgstr ""
 msgid "Algorithm"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:1009
+msgid "AliDNS (223.5.5.5, DoH HTTPS — China Mainland)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1126
+msgid "AliDNS (DoH HTTPS — dns.alidns.com) — China"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1112
+msgid "AliDNS (UDP 223.5.5.5, 223.6.6.6) — Recommended for China"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1254
+msgid "AliDNS + Anti-Poisoning DoH"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1011
+msgid "AliDNS DoH"
+msgstr ""
+
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:229
 msgid "Aligned Rows (Table)"
 msgstr ""
@@ -1336,6 +1364,11 @@ msgstr ""
 
 #: src/views/parental.ts:1538
 msgid "All Devices are Guests EXCEPT Trusted (Zero-Trust)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1253
+#: src/tachyon/connectionWizard.ts:1330
+msgid "All Foreign Traffic Proxied"
 msgstr ""
 
 #: src/views/server.ts:5195
@@ -1389,7 +1422,7 @@ msgstr ""
 msgid "All URLs must respond (worst latency)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2694
+#: src/tachyon/connectionWizard.ts:3181
 #: src/views/outbounds.ts:6260
 msgid "All available (1 country only)"
 msgstr ""
@@ -1496,7 +1529,7 @@ msgstr ""
 msgid "All traffic from these IP addresses will be routed through the section unconditionally, ignoring all other conditions."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7040
+#: src/tachyon/connectionWizard.ts:7527
 msgid "All traffic through selected section"
 msgstr ""
 
@@ -1591,11 +1624,11 @@ msgstr ""
 msgid "Allows access to YACD from the WAN. Make sure to open the appropriate port in your firewall."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5938
+#: src/tachyon/connectionWizard.ts:6425
 msgid "Allows attaching selected service lists and custom domains to the existing section right away"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7133
+#: src/tachyon/connectionWizard.ts:7620
 msgid "Allows inbound WAN connections to the selected server port"
 msgstr ""
 
@@ -1603,7 +1636,7 @@ msgstr ""
 msgid "Allows limiting the list of servers for URLTest"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5930
+#: src/tachyon/connectionWizard.ts:6417
 msgid "Also add tachyon-lists rules to the selected section"
 msgstr ""
 
@@ -1689,7 +1722,7 @@ msgstr ""
 msgid "Amnezia Premium (vpn:// Subscription Key)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2706
+#: src/tachyon/connectionWizard.ts:3193
 msgid "Amnezia Premium Countries (up to 3 codes, empty = first 1)"
 msgstr ""
 
@@ -1701,12 +1734,12 @@ msgstr ""
 msgid "Amnezia Premium Key (vpn://)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2649
+#: src/tachyon/connectionWizard.ts:3136
 #: src/views/outbounds.ts:6244
 msgid "Amnezia Premium Protocol"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2623
+#: src/tachyon/connectionWizard.ts:3110
 msgid "Amnezia Premium Subscription Key (vpn://)"
 msgstr ""
 
@@ -1722,7 +1755,7 @@ msgstr ""
 msgid "Amnezia Premium key is missing api_key / cloud_api_key"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2599
+#: src/tachyon/connectionWizard.ts:3086
 #: src/views/outbounds.ts:6163
 msgid "Amnezia Premium key is valid"
 msgstr ""
@@ -1732,7 +1765,7 @@ msgstr ""
 msgid "Amnezia Premium key must start with vpn://"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1315
+#: src/tachyon/connectionWizard.ts:1703
 msgid "Amnezia Premium subscription key (vpn://) detected"
 msgstr ""
 
@@ -1949,7 +1982,7 @@ msgstr ""
 msgid "AnyConnect, GlobalProtect, Juniper NC, F5, and Fortinet server"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3570
+#: src/tachyon/connectionWizard.ts:4057
 msgid "AnyTLS Password"
 msgstr ""
 
@@ -1981,11 +2014,15 @@ msgstr ""
 msgid "Apple China CDN (Direct)"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:773
+msgid "Apple China CDN (apple-cn Direct)"
+msgstr ""
+
 #: src/constants.ts:144
 msgid "Apple и iCloud"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:805
+#: src/tachyon/connectionWizard.ts:855
 msgid "Apple, App Store & iCloud (fast CDN)"
 msgstr ""
 
@@ -2016,7 +2053,7 @@ msgstr ""
 msgid "Apply JSON"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5521
+#: src/tachyon/connectionWizard.ts:6008
 msgid "Apply Preset & Launch in 1 Click"
 msgstr ""
 
@@ -2156,7 +2193,7 @@ msgstr ""
 msgid "Attach initial payload to TCP SYN packet when supported by kernel."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5837
+#: src/tachyon/connectionWizard.ts:6324
 msgid "Attach to existing routing section"
 msgstr ""
 
@@ -2177,7 +2214,7 @@ msgstr ""
 msgid "Auth Group"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4959
+#: src/tachyon/connectionWizard.ts:5446
 msgid "Auth Group (optional)"
 msgstr ""
 
@@ -2247,7 +2284,7 @@ msgstr ""
 msgid "Auto (cooperative with SQM/CAKE)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3234
+#: src/tachyon/connectionWizard.ts:3721
 msgid "Auto (domain pool / ClientHello clone)"
 msgstr ""
 
@@ -2263,7 +2300,7 @@ msgstr ""
 msgid "Auto (follow LuCI)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2669
+#: src/tachyon/connectionWizard.ts:3156
 #: src/views/outbounds.ts:6254
 msgid "Auto (from key default)"
 msgstr ""
@@ -2290,7 +2327,7 @@ msgstr ""
 msgid "Auto (when Tailscale is active)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4365
+#: src/tachyon/connectionWizard.ts:4852
 #: src/views/outbounds.ts:11270
 #: src/views/section.ts:15392
 #: src/views/server.ts:7587
@@ -2302,7 +2339,7 @@ msgstr ""
 msgid "Auto / Adaptive Transformer (Default)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4562
+#: src/tachyon/connectionWizard.ts:5049
 #: src/views/outbounds.ts:11374
 #: src/views/section.ts:15601
 msgid "Auto / None"
@@ -2316,7 +2353,11 @@ msgstr ""
 msgid "Auto Branch · MASQUE"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1113
+#: src/tachyon/connectionWizard.ts:1255
+#: src/tachyon/connectionWizard.ts:1372
+#: src/tachyon/connectionWizard.ts:1417
+#: src/tachyon/connectionWizard.ts:1459
+#: src/tachyon/connectionWizard.ts:1645
 msgid "Auto URLTest"
 msgstr ""
 
@@ -2332,7 +2373,7 @@ msgstr ""
 msgid "Auto update"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3029
+#: src/tachyon/connectionWizard.ts:3516
 msgid "Auto — adaptive strategy selection (recommended)"
 msgstr ""
 
@@ -2353,7 +2394,7 @@ msgstr ""
 msgid "Auto-Tune & Benchmark DNS"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:880
+#: src/tachyon/connectionWizard.ts:930
 msgid "Auto-Tune DNS"
 msgstr ""
 
@@ -2414,7 +2455,7 @@ msgstr ""
 msgid "Auto-fallback eBPF TC to TProxy on unsupported kernels"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2873
+#: src/tachyon/connectionWizard.ts:3360
 msgid "Auto-generate Cloudflare WARP keys in 1 click"
 msgstr ""
 
@@ -2438,11 +2479,11 @@ msgstr ""
 msgid "Auto-rollback"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3473
+#: src/tachyon/connectionWizard.ts:3960
 msgid "Auto-select fastest node from token"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5985
+#: src/tachyon/connectionWizard.ts:6472
 msgid "Auto-select fastest server (URLTest)"
 msgstr ""
 
@@ -2565,7 +2606,7 @@ msgstr ""
 msgid "Automatically increase check intervals when healthy (to 5 min) and decrease on problems (to 120s)."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7124
+#: src/tachyon/connectionWizard.ts:7611
 msgid "Automatically open port in router firewall (nftables)"
 msgstr ""
 
@@ -2717,7 +2758,7 @@ msgstr ""
 msgid "Background maintenance check interval (minimum 15 mins; 0 = manual only). Conservative mode preserves healthy slots."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4231
+#: src/tachyon/connectionWizard.ts:4718
 msgid "Background tunnel health check"
 msgstr ""
 
@@ -2822,7 +2863,7 @@ msgstr ""
 msgid "Bar Spectrum (Histogram)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1141
+#: src/tachyon/connectionWizard.ts:1489
 msgid "Base RU List + AI"
 msgstr ""
 
@@ -2902,7 +2943,7 @@ msgstr ""
 msgid "Benchmark stopped"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6092
+#: src/tachyon/connectionWizard.ts:6579
 msgid "Benchmarking DNS..."
 msgstr ""
 
@@ -2914,7 +2955,7 @@ msgstr ""
 msgid "Benchmarking in progress..."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6141
+#: src/tachyon/connectionWizard.ts:6628
 #: src/views/outbounds.ts:4925
 msgid "Benchmarking..."
 msgstr ""
@@ -3008,7 +3049,7 @@ msgstr ""
 msgid "Block / Disable in scheduled hours (Standard)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6869
+#: src/tachyon/connectionWizard.ts:7356
 msgid "Block Ads, Trackers & Windows Telemetry (Hagezi PRO + WinSpy)"
 msgstr ""
 
@@ -3350,7 +3391,7 @@ msgstr ""
 msgid "CPU Load & Temp"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:770
+#: src/tachyon/connectionWizard.ts:820
 msgid "CS2 / Dota 2 (Valve game servers — low ping)"
 msgstr ""
 
@@ -3366,7 +3407,7 @@ msgstr ""
 msgid "CSQTT / WDTT Mode"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4409
+#: src/tachyon/connectionWizard.ts:4896
 msgid "CSQTT / WDTT Server Host"
 msgstr ""
 
@@ -3379,12 +3420,12 @@ msgstr ""
 msgid "CSQTT / WDTT v3 transport with server pools"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4433
+#: src/tachyon/connectionWizard.ts:4920
 #: src/views/outbounds.ts:11292
 msgid "CSQTT Mode"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4418
+#: src/tachyon/connectionWizard.ts:4905
 msgid "CSQTT Password / Key"
 msgstr ""
 
@@ -3416,7 +3457,7 @@ msgstr ""
 msgid "Camou"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3445
+#: src/tachyon/connectionWizard.ts:3932
 msgid "Camouflage SNI Domain (optional)"
 msgstr ""
 
@@ -3425,7 +3466,7 @@ msgid "Camouflages TLS 1.3 handshake as a popular website (e.g. microsoft.com), 
 msgstr ""
 
 #: src/helpers/formatOutboundType.ts:336
-#: src/tachyon/connectionWizard.ts:9556
+#: src/tachyon/connectionWizard.ts:10073
 #: src/tachyon/studioDeck.ts:2743
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:2406
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:4051
@@ -3521,7 +3562,7 @@ msgstr ""
 msgid "Captive"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:858
+#: src/tachyon/connectionWizard.ts:908
 msgid "Captive Portal, NTP & STUN (Wi-Fi check & time sync)"
 msgstr ""
 
@@ -3645,7 +3686,11 @@ msgstr ""
 msgid "Channel: Stable"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1111
+#: src/tachyon/connectionWizard.ts:1287
+msgid "ChatGPT / Claude / Gemini"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1457
 msgid "ChatGPT / Gemini / Claude"
 msgstr ""
 
@@ -3863,6 +3908,7 @@ msgid "Child"
 msgstr ""
 
 #: src/helpers/communityListPicker.ts:221
+#: src/tachyon/connectionWizard.ts:1182
 msgid "China (CN)"
 msgstr ""
 
@@ -3875,6 +3921,10 @@ msgstr ""
 msgid "China Game Servers & CDN (Direct)"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:783
+msgid "China Game Servers & CDN (games@cn Direct)"
+msgstr ""
+
 #: src/views/settings.ts:4617
 msgid "China Mainland (CN)"
 msgstr ""
@@ -3883,8 +3933,28 @@ msgstr ""
 msgid "China Mainland Domains (Direct)"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:753
+msgid "China Mainland Domains (geosite-cn Direct)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:758
+msgid "China Mainland IPs (geoip-cn Direct)"
+msgstr ""
+
 #: src/constants.ts:21
 msgid "China Mainland IPs / GeoIP CN (Direct)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1297
+msgid "China: Bypass Mainland + AdBlock"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1220
+msgid "China: Bypass Mainland Direct (Recommended)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1263
+msgid "China: Foreign & GFW List Split (Lightweight)"
 msgstr ""
 
 #: src/views/section.ts:12349
@@ -3971,7 +4041,7 @@ msgstr ""
 msgid "Chrome (Recommended for REALITY + ML-KEM)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4837
+#: src/tachyon/connectionWizard.ts:5324
 #: src/views/outbounds.ts:11482
 #: src/views/section.ts:15713
 msgid "Chunk1 Framing (chunk1)"
@@ -4030,7 +4100,7 @@ msgstr ""
 msgid "Classic Card"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:951
+#: src/tachyon/connectionWizard.ts:1001
 msgid "Classic Cloudflare UDP 53 resolver (1.1.1.1 / 1.0.0.1)"
 msgstr ""
 
@@ -4282,7 +4352,7 @@ msgstr ""
 msgid "Client Private Key (Base64 DER / PEM)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2888
+#: src/tachyon/connectionWizard.ts:3375
 msgid "Client Private Key (Base64)"
 msgstr ""
 
@@ -4290,7 +4360,7 @@ msgstr ""
 msgid "Client Public Key"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6996
+#: src/tachyon/connectionWizard.ts:7483
 msgid "Client Traffic Routing"
 msgstr ""
 
@@ -4508,23 +4578,28 @@ msgstr ""
 msgid "Cloudflare CDN"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:946
+#: src/tachyon/connectionWizard.ts:996
 msgid "Cloudflare DNS (1.1.1.1 / 1.0.0.1, UDP)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:933
+#: src/tachyon/connectionWizard.ts:1036
+msgid "Cloudflare DNS (1.1.1.1, DoH HTTPS — anti-poisoning)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:983
 msgid "Cloudflare DNS (1.1.1.1, DoH HTTPS)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:935
+#: src/tachyon/connectionWizard.ts:1038
+#: src/tachyon/connectionWizard.ts:985
 msgid "Cloudflare DoH"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2910
+#: src/tachyon/connectionWizard.ts:3397
 msgid "Cloudflare Peer Public Key"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:948
+#: src/tachyon/connectionWizard.ts:998
 msgid "Cloudflare UDP"
 msgstr ""
 
@@ -4553,7 +4628,7 @@ msgstr ""
 msgid "Cloudflare WARP account / device ID"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2831
+#: src/tachyon/connectionWizard.ts:3318
 msgid "Cloudflare WARP keys registered!"
 msgstr ""
 
@@ -5007,7 +5082,7 @@ msgstr ""
 msgid "Congestion control"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2218
+#: src/tachyon/connectionWizard.ts:2705
 msgid "Connect & Launch in 1 Click"
 msgstr ""
 
@@ -5048,7 +5123,7 @@ msgid "Connected clients and active connections"
 msgstr ""
 
 #: src/tachyon/appShell.ts:2641
-#: src/tachyon/connectionWizard.ts:1949
+#: src/tachyon/connectionWizard.ts:2378
 #: src/tachyon/studioDeck.ts:780
 #: src/tachyon/tabs/diagnostic/initController.ts:1317
 #: src/views/section.ts:11362
@@ -5067,7 +5142,7 @@ msgstr ""
 msgid "Connection Handover"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2377
+#: src/tachyon/connectionWizard.ts:2864
 #: src/views/outbounds.ts:4408
 msgid "Connection Name"
 msgstr ""
@@ -5151,7 +5226,7 @@ msgstr ""
 msgid "Conservative Slot Updates"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:765
+#: src/tachyon/connectionWizard.ts:815
 msgid "Consoles CDN (Xbox, PSN, Nintendo, Quest, SteamOS game downloads direct)"
 msgstr ""
 
@@ -5437,7 +5512,7 @@ msgstr ""
 msgid "Counters and top blocked domains with share bars"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2612
+#: src/tachyon/connectionWizard.ts:3099
 msgid "Countries"
 msgstr ""
 
@@ -5450,7 +5525,7 @@ msgstr ""
 msgid "Country"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7054
+#: src/tachyon/connectionWizard.ts:7541
 msgid "Country Flag Code"
 msgstr ""
 
@@ -5462,7 +5537,7 @@ msgstr ""
 msgid "Country filter"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:9692
+#: src/tachyon/connectionWizard.ts:10209
 msgid "Create & Apply"
 msgstr ""
 
@@ -5470,11 +5545,11 @@ msgstr ""
 msgid "Create & Configure"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:9693
+#: src/tachyon/connectionWizard.ts:10210
 msgid "Create & Start"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:9671
+#: src/tachyon/connectionWizard.ts:10188
 msgid "Create (Draft)"
 msgstr ""
 
@@ -5510,7 +5585,7 @@ msgstr ""
 msgid "Create Schedule Rule"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:9672
+#: src/tachyon/connectionWizard.ts:10189
 msgid "Create Server (Draft)"
 msgstr ""
 
@@ -5526,11 +5601,11 @@ msgstr ""
 msgid "Create a token in the Keenetic web interface: Users → Access Tokens → Add Token."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6878
+#: src/tachyon/connectionWizard.ts:7365
 msgid "Creates a router-level Block section using ads_hagezi_pro and win_spy lists from tachyon-lists"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6608
+#: src/tachyon/connectionWizard.ts:7095
 msgid "Creates a top-priority direct bypass section with Russian DNS resolution (Yandex 77.88.8.8) so games and local services get minimal latency and connect to the nearest ISP CDN servers."
 msgstr ""
 
@@ -5610,7 +5685,7 @@ msgstr ""
 msgid "Custom Application Check URL"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1000
+#: src/tachyon/connectionWizard.ts:1092
 msgid "Custom DNS"
 msgstr ""
 
@@ -5622,7 +5697,7 @@ msgstr ""
 msgid "Custom DNS Route"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:998
+#: src/tachyon/connectionWizard.ts:1090
 msgid "Custom DNS Server (enter manually)"
 msgstr ""
 
@@ -5655,7 +5730,7 @@ msgstr ""
 msgid "Custom HWID (x-hwid)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1048
+#: src/tachyon/connectionWizard.ts:1168
 msgid "Custom ISP / Local DNS Server"
 msgstr ""
 
@@ -5719,7 +5794,7 @@ msgstr ""
 msgid "Custom device headers"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6809
+#: src/tachyon/connectionWizard.ts:7296
 msgid "Custom direct domains/games (optional)"
 msgstr ""
 
@@ -5755,7 +5830,7 @@ msgstr ""
 msgid "Custom outbound configurations in JSON format"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3099
+#: src/tachyon/connectionWizard.ts:3586
 msgid "Custom parameters (Manual)"
 msgstr ""
 
@@ -5784,7 +5859,7 @@ msgstr ""
 msgid "Custom • Widgets"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2251
+#: src/tachyon/connectionWizard.ts:2738
 msgid "Customize Step-by-Step (4 steps) →"
 msgstr ""
 
@@ -5836,7 +5911,7 @@ msgstr ""
 msgid "DNS"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1951
+#: src/tachyon/connectionWizard.ts:2380
 msgid "DNS & Games / Direct"
 msgstr ""
 
@@ -5850,7 +5925,7 @@ msgstr ""
 msgid "DNS & Protection"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6060
+#: src/tachyon/connectionWizard.ts:6547
 msgid "DNS Auto-Tune completed! Optimal stack selected."
 msgstr ""
 
@@ -5878,8 +5953,8 @@ msgstr ""
 msgid "DNS Failures Before Switching"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6449
-#: src/tachyon/connectionWizard.ts:6502
+#: src/tachyon/connectionWizard.ts:6936
+#: src/tachyon/connectionWizard.ts:6989
 #: src/views/settings.ts:5447
 #: src/views/settings.ts:5506
 msgid "DNS IPv4 / IPv6 Priority"
@@ -5897,7 +5972,7 @@ msgstr ""
 msgid "DNS Path Doctor"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6208
+#: src/tachyon/connectionWizard.ts:6695
 #: src/tachyon/tabs/diagnostic/partials/renderDnsBenchmarkModal.ts:232
 msgid "DNS Protocol"
 msgstr ""
@@ -5918,7 +5993,7 @@ msgstr ""
 msgid "DNS Resolution Filtering"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6623
+#: src/tachyon/connectionWizard.ts:7110
 msgid "DNS Resolver for Direct Games & RU Route"
 msgstr ""
 
@@ -5942,7 +6017,7 @@ msgstr ""
 msgid "DNS Server"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6240
+#: src/tachyon/connectionWizard.ts:6727
 msgid "DNS Server Address"
 msgstr ""
 
@@ -5982,8 +6057,8 @@ msgstr ""
 msgid "DNS failovers:"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:8411
-#: src/tachyon/connectionWizard.ts:8417
+#: src/tachyon/connectionWizard.ts:8920
+#: src/tachyon/connectionWizard.ts:8926
 msgid "DNS for Games & RU"
 msgstr ""
 
@@ -6156,6 +6231,18 @@ msgstr ""
 msgid "DNS: remote proxy"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:1023
+msgid "DNSPod / Tencent (119.29.29.29, DoH HTTPS — China Mainland)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1119
+msgid "DNSPod / Tencent (UDP 119.29.29.29, 1.12.12.12) — China"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1025
+msgid "DNSPod DoH"
+msgstr ""
+
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:687
 msgid "DOWNLINK (RX)"
 msgstr ""
@@ -6314,8 +6401,8 @@ msgstr ""
 msgid "DeepSeek и Manus"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4374
-#: src/tachyon/connectionWizard.ts:4678
+#: src/tachyon/connectionWizard.ts:4861
+#: src/tachyon/connectionWizard.ts:5165
 #: src/tachyon/tabs/dashboard/dashboardLayout.ts:518
 #: src/views/outbounds.ts:11436
 #: src/views/outbounds.ts:12419
@@ -6531,7 +6618,7 @@ msgstr ""
 msgid "Desync (Built-in TCP/UDP Fragmentation)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3142
+#: src/tachyon/connectionWizard.ts:3629
 #: src/views/outbounds.ts:12055
 #: src/views/section.ts:14510
 msgid "Desync Mode"
@@ -6541,7 +6628,7 @@ msgstr ""
 msgid "Desync Modes (--mode)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3110
+#: src/tachyon/connectionWizard.ts:3597
 #: src/views/outbounds.ts:12014
 #: src/views/section.ts:14474
 msgid "Desync Preset"
@@ -6621,7 +6708,7 @@ msgstr ""
 msgid "Device Cards Grid"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4618
+#: src/tachyon/connectionWizard.ts:5105
 #: src/views/outbounds.ts:11492
 #: src/views/section.ts:15723
 msgid "Device ID (optional)"
@@ -6886,6 +6973,10 @@ msgstr ""
 msgid "Direct WAN probes (work with a single WAN / USB modem):"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:1392
+msgid "Direct access for domestic Iranian sites (geosite-ir + geoip-ir), proxied international traffic, plus ad, malware, and phishing protection from Iran-sing-box-rules."
+msgstr ""
+
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:3056
 msgid "Direct bypass"
 msgstr ""
@@ -6914,7 +7005,7 @@ msgstr ""
 msgid "Direct routing bypassing proxy (WAN)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7026
+#: src/tachyon/connectionWizard.ts:7513
 msgid "Direct via router WAN"
 msgstr ""
 
@@ -6947,7 +7038,7 @@ msgstr ""
 msgid "Disable TLS certificate validation when connecting to proxy nodes imported from this source (only enable if a server uses a self-signed or mismatched certificate)."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5037
+#: src/tachyon/connectionWizard.ts:5524
 msgid "Disable UDP DTLS (force TCP TLS only)"
 msgstr ""
 
@@ -7047,7 +7138,7 @@ msgstr ""
 msgid "Discord (text, voice & CDN)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1224
+#: src/tachyon/connectionWizard.ts:1576
 msgid "Discord + YouTube + Twitch"
 msgstr ""
 
@@ -7055,7 +7146,7 @@ msgstr ""
 msgid "Discord Voice (только голосовые UDP-серверы)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1200
+#: src/tachyon/connectionWizard.ts:1552
 msgid "Discord voice/CDN, YouTube, Twitch, Roblox, Supercell, EA & FACEIT via proxy; Steam, Riot, Epic Games & Tarkov direct for lowest ping."
 msgstr ""
 
@@ -7081,7 +7172,7 @@ msgstr ""
 msgid "Disorder (Out-of-order TCP Split)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3071
+#: src/tachyon/connectionWizard.ts:3558
 msgid "Disorder (out-of-order TCP segments without fake)"
 msgstr ""
 
@@ -7491,11 +7582,11 @@ msgstr ""
 msgid "EA App (ex-Origin): Apex / Battlefield / EA FC"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:790
+#: src/tachyon/connectionWizard.ts:840
 msgid "EA App (ex-Origin): Apex Legends, Battlefield, EA FC"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1121
+#: src/tachyon/connectionWizard.ts:1469
 msgid "ESSENTIAL"
 msgstr ""
 
@@ -7761,12 +7852,12 @@ msgstr ""
 msgid "Enable Telegram Bot"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3796
-#: src/tachyon/connectionWizard.ts:4037
+#: src/tachyon/connectionWizard.ts:4283
+#: src/tachyon/connectionWizard.ts:4524
 msgid "Enable UDP over TCP (UoT)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4141
+#: src/tachyon/connectionWizard.ts:4628
 msgid "Enable Virtual HTTP/3 Wrapper (vHTTP)"
 msgstr ""
 
@@ -7880,11 +7971,15 @@ msgstr ""
 msgid "Encapsulates UDP inside a TCP/TLS stream (UoT / xudp). Essential for mobile/LTE operators (MegaFon, MTS, etc.) that throttle, block, or drop incoming raw UDP in games (GTA RP, CS, etc.)."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:977
+#: src/tachyon/connectionWizard.ts:1028
+msgid "Encrypted DoH resolver by Tencent DNSPod (doh.pub)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1069
 msgid "Encrypted DoH with built-in ad, tracker, and phishing blocker"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:925
+#: src/tachyon/connectionWizard.ts:975
 msgid "Encrypted Russian DNS over HTTPS with local CDN accuracy"
 msgstr ""
 
@@ -7924,7 +8019,7 @@ msgstr ""
 msgid "Endpoint"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2946
+#: src/tachyon/connectionWizard.ts:3433
 msgid "Endpoint UDP Port"
 msgstr ""
 
@@ -8114,11 +8209,11 @@ msgstr ""
 msgid "Ephemeral node"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5333
+#: src/tachyon/connectionWizard.ts:5820
 msgid "Ephemeral node (remove on disconnect)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:780
+#: src/tachyon/connectionWizard.ts:830
 msgid "Epic Games (Fortnite / Rocket League / EasyAntiCheat)"
 msgstr ""
 
@@ -8158,7 +8253,7 @@ msgstr ""
 msgid "Error running trace:"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6119
+#: src/tachyon/connectionWizard.ts:6606
 msgid "Error starting DNS benchmark"
 msgstr ""
 
@@ -8178,7 +8273,7 @@ msgstr ""
 msgid "Escape from Tarkov"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:785
+#: src/tachyon/connectionWizard.ts:835
 msgid "Escape from Tarkov (Battlestate Games servers)"
 msgstr ""
 
@@ -8369,7 +8464,7 @@ msgstr ""
 msgid "Exit Country"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5276
+#: src/tachyon/connectionWizard.ts:5763
 msgid "Exit Node (optional)"
 msgstr ""
 
@@ -8567,7 +8662,7 @@ msgstr ""
 msgid "External storage ready"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3340
+#: src/tachyon/connectionWizard.ts:3827
 msgid "Extra CLI Strategy String (optional)"
 msgstr ""
 
@@ -8583,7 +8678,7 @@ msgstr ""
 msgid "Extracting"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:795
+#: src/tachyon/connectionWizard.ts:845
 msgid "FACEIT (CS2 servers & anti-cheat)"
 msgstr ""
 
@@ -8616,7 +8711,7 @@ msgstr ""
 msgid "FPTN Access Token"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3393
+#: src/tachyon/connectionWizard.ts:3880
 msgid "FPTN Access Token (fptn:// or fptnb://)"
 msgstr ""
 
@@ -8652,8 +8747,13 @@ msgstr ""
 msgid "FPTN section accepts only fptn:// or fptnb:// links"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1148
+#: src/tachyon/connectionWizard.ts:1299
+#: src/tachyon/connectionWizard.ts:1498
 msgid "FULL + ADBLOCK"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1388
+msgid "FULL + SHIELD"
 msgstr ""
 
 #: src/views/section.ts:18150
@@ -8956,7 +9056,7 @@ msgstr ""
 msgid "Failed to inspect filtered connections"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2537
+#: src/tachyon/connectionWizard.ts:3024
 #: src/views/outbounds.ts:6147
 msgid "Failed to inspect key"
 msgstr ""
@@ -9116,7 +9216,7 @@ msgstr ""
 msgid "Failed to save changes."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7208
+#: src/tachyon/connectionWizard.ts:7695
 msgid "Failed to save configuration"
 msgstr ""
 
@@ -9158,7 +9258,7 @@ msgstr ""
 msgid "Failed to set temporary override"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6106
+#: src/tachyon/connectionWizard.ts:6593
 #: src/tachyon/methods/shell/index.ts:2254
 msgid "Failed to start DNS benchmark"
 msgstr ""
@@ -9353,7 +9453,7 @@ msgstr ""
 msgid "Fake + Disorder (RAW Fake + Out-of-order MidSLD)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3036
+#: src/tachyon/connectionWizard.ts:3523
 msgid "Fake + Disorder (fake + out-of-order TCP segments)"
 msgstr ""
 
@@ -9362,11 +9462,11 @@ msgstr ""
 msgid "Fake + Split (RAW Fake + MidSLD Split)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3050
+#: src/tachyon/connectionWizard.ts:3537
 msgid "Fake + Split at SNI (fake + 2 TCP segments)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3085
+#: src/tachyon/connectionWizard.ts:3572
 msgid "Fake ClientHello with low TTL / Fooling"
 msgstr ""
 
@@ -9380,7 +9480,7 @@ msgstr ""
 msgid "Fake Packet Injection Only (RAW/TTL)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3280
+#: src/tachyon/connectionWizard.ts:3767
 #: src/views/outbounds.ts:12180
 #: src/views/section.ts:14637
 msgid "Fake Packet TTL"
@@ -9416,7 +9516,7 @@ msgstr ""
 msgid "Fake SNI (RU Allowlist / Custom)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3296
+#: src/tachyon/connectionWizard.ts:3783
 msgid "Fake SNI Domain (Whitelist)"
 msgstr ""
 
@@ -9484,7 +9584,7 @@ msgstr ""
 msgid "FakeIP: Off"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6389
+#: src/tachyon/connectionWizard.ts:6876
 msgid "FakeIPv6: off"
 msgstr ""
 
@@ -9567,7 +9667,11 @@ msgstr ""
 msgid "Fast AEAD cipher proxy with minimal router CPU overhead"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:938
+#: src/tachyon/connectionWizard.ts:1015
+msgid "Fast encrypted DoH resolver for China Mainland (dns.alidns.com)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:988
 msgid "Fast global encrypted DNS resolver (cloudflare-dns.com)"
 msgstr ""
 
@@ -9907,7 +10011,7 @@ msgstr ""
 msgid "Fragment fake/split packets at IPv4/IPv6 network layer."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4466
+#: src/tachyon/connectionWizard.ts:4953
 #: src/views/outbounds.ts:11306
 #: src/views/section.ts:15530
 #: src/views/server.ts:7658
@@ -9948,15 +10052,19 @@ msgstr ""
 msgid "Fronting proxy protocol"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:1303
+msgid "Full China bypass whitelist (geosite-cn + geoip-cn direct) plus ad and tracker blocking (MetaCubeX category-ads-all + HaGeZi Pro)."
+msgstr ""
+
 #: src/views/settings.ts:9369
 msgid "Full Edition Only"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1185
+#: src/tachyon/connectionWizard.ts:1535
 msgid "Full RU + Re:filter"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1152
+#: src/tachyon/connectionWizard.ts:1502
 msgid "Full RU/Antifilter/Re:filter registries, YouTube, Discord, Telegram, AI, social & streaming, GitHub/Docker + HaGeZi Pro AdBlock and direct routing for RU banks & games."
 msgstr ""
 
@@ -10012,7 +10120,7 @@ msgstr ""
 msgid "Further narrow the selected Outbound Groups/Sources for this section (e.g. exclude |WL| or Обход) before feeding servers into Balancers."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1196
+#: src/tachyon/connectionWizard.ts:1548
 msgid "GAMING"
 msgstr ""
 
@@ -10064,12 +10172,12 @@ msgstr ""
 msgid "Games & Launchers"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:8460
-#: src/tachyon/connectionWizard.ts:8466
+#: src/tachyon/connectionWizard.ts:8969
+#: src/tachyon/connectionWizard.ts:8975
 msgid "Games & RU Direct"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:8333
+#: src/tachyon/connectionWizard.ts:8834
 msgid "Games & RU Services (Direct)"
 msgstr ""
 
@@ -10089,11 +10197,11 @@ msgstr ""
 msgid "Gaming anti-cheat direct bypass enabled"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1194
+#: src/tachyon/connectionWizard.ts:1546
 msgid "Gaming, Discord, YouTube & Streaming"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2607
+#: src/tachyon/connectionWizard.ts:3094
 #: src/views/outbounds.ts:6171
 msgid "Gateway"
 msgstr ""
@@ -10102,7 +10210,7 @@ msgstr ""
 msgid "Gateway API Endpoint Override"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2753
+#: src/tachyon/connectionWizard.ts:3240
 msgid "Gateway Endpoint Override"
 msgstr ""
 
@@ -10110,7 +10218,7 @@ msgstr ""
 msgid "Gateway IP addresses, CIDRs, or hostnames for corporate SSL-VPN clients to always bypass interception."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2770
+#: src/tachyon/connectionWizard.ts:3257
 #: src/views/outbounds.ts:6478
 msgid "Gateway RSA Public Key (PEM Override)"
 msgstr ""
@@ -10247,6 +10355,10 @@ msgstr ""
 msgid "GitLab, Atlassian (Jira, Trello), Notion и Miro"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:1185
+msgid "Global"
+msgstr ""
+
 #: src/constants.ts:29
 msgid "Global & China AdBlock — Category Ads All (Block)"
 msgstr ""
@@ -10276,6 +10388,10 @@ msgstr ""
 msgid "Global check failed"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:1043
+msgid "Global encrypted DoH by Cloudflare (recommended for proxied traffic)"
+msgstr ""
+
 #: src/views/settings.ts:8517
 msgid "Global peer cap for router conntrack safety (4..256)."
 msgstr ""
@@ -10286,6 +10402,10 @@ msgstr ""
 
 #: src/views/section.ts:19456
 msgid "Global rules"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1620
+msgid "Global: AI, Streaming & Social Split"
 msgstr ""
 
 #: src/tachyon/appShell.ts:2942
@@ -10304,15 +10424,19 @@ msgstr ""
 msgid "Google China Services (Direct)"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:778
+msgid "Google China Services (google-cn Direct)"
+msgstr ""
+
 #: src/constants.ts:180
 msgid "Google Cloud Platform / GCP (подсети ДЦ)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:959
+#: src/tachyon/connectionWizard.ts:1051
 msgid "Google DNS (8.8.8.8, DoH HTTPS — dns.google)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:961
+#: src/tachyon/connectionWizard.ts:1053
 msgid "Google DoH"
 msgstr ""
 
@@ -10324,7 +10448,7 @@ msgstr ""
 msgid "Google Meet"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:810
+#: src/tachyon/connectionWizard.ts:860
 msgid "Google Play (Android APK downloads)"
 msgstr ""
 
@@ -10491,7 +10615,7 @@ msgstr ""
 msgid "HTTPS / HTTP/3 tunnel compatible with modern web edge infrastructure"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4152
+#: src/tachyon/connectionWizard.ts:4639
 msgid "HTTPS / QUIC Port"
 msgstr ""
 
@@ -10515,7 +10639,7 @@ msgstr ""
 msgid "HWID"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1187
+#: src/tachyon/connectionWizard.ts:1537
 msgid "HaGeZi Pro AdBlock"
 msgstr ""
 
@@ -10824,7 +10948,7 @@ msgstr ""
 msgid "Host your own VLESS Reality, Hysteria2, TUIC, AmneziaWG, or SOCKS5 server for remote access."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2327
+#: src/tachyon/connectionWizard.ts:2814
 msgid "Host your own VPN/proxy server on this router (VLESS Reality, AmneziaWG, Hysteria2, TUIC, TewFai, AnyTLS) with 1-click key generation."
 msgstr ""
 
@@ -11072,11 +11196,11 @@ msgstr ""
 msgid "IPv4 CIDR range reserved for FakeIP responses (default: 198.18.0.0/15). Must not overlap with the TUN IPv4 subnet."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6469
+#: src/tachyon/connectionWizard.ts:6956
 msgid "IPv4 DNS only (A)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6510
+#: src/tachyon/connectionWizard.ts:6997
 msgid "IPv4 DNS only (A) — locked in IPv4 Only mode"
 msgstr ""
 
@@ -11126,7 +11250,7 @@ msgstr ""
 msgid "IPv6 CIDR range reserved for FakeIP responses (default: 2001:2::/48). Must not overlap with the TUN IPv6 subnet."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6473
+#: src/tachyon/connectionWizard.ts:6960
 msgid "IPv6 DNS only (AAAA)"
 msgstr ""
 
@@ -11160,7 +11284,7 @@ msgstr ""
 msgid "IPv6 Leak Guard: Off"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6537
+#: src/tachyon/connectionWizard.ts:7024
 msgid "IPv6 Leak Protection (IPv6 Leak Guard)"
 msgstr ""
 
@@ -11168,7 +11292,7 @@ msgstr ""
 msgid "IPv6 Leak Protection (Leak Guard)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6397
+#: src/tachyon/connectionWizard.ts:6884
 #: src/views/settings.ts:5991
 msgid "IPv6 Mode"
 msgstr ""
@@ -11202,8 +11326,12 @@ msgstr ""
 msgid "IPv6 pool (CIDR)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6350
+#: src/tachyon/connectionWizard.ts:6837
 msgid "IPv6, FakeIPv6 & Leak Protection"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1416
+msgid "IR Ads / Malware / Phishing Block"
 msgstr ""
 
 #: src/tachyon/tabs/diagnostic/partials/renderLeakCheckModal.ts:208
@@ -11214,7 +11342,7 @@ msgstr ""
 msgid "ISP DNS"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6656
+#: src/tachyon/connectionWizard.ts:7143
 msgid "ISP DNS IP address (comma separated)"
 msgstr ""
 
@@ -11271,7 +11399,7 @@ msgstr ""
 msgid "If all Main DNS fail 3 times, queries will be sent to your ISP's DNS in plaintext. Only use as a last resort to prevent complete internet loss."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5232
+#: src/tachyon/connectionWizard.ts:5719
 msgid "If omitted, an interactive login URL is printed in the service logs."
 msgstr ""
 
@@ -11422,7 +11550,7 @@ msgstr ""
 msgid "Inbound JSON must be an object with a type field"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2317
+#: src/tachyon/connectionWizard.ts:2804
 msgid "Inbound Server on Router (Host)"
 msgstr ""
 
@@ -11607,7 +11735,7 @@ msgstr ""
 msgid "Indigo"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5632
+#: src/tachyon/connectionWizard.ts:6119
 msgid "Individual Lists from tachyon-lists Catalog"
 msgstr ""
 
@@ -11705,7 +11833,7 @@ msgstr ""
 msgid "Inner Cipher"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4319
+#: src/tachyon/connectionWizard.ts:4806
 msgid "Inner PQC Cipher"
 msgstr ""
 
@@ -11721,7 +11849,7 @@ msgstr ""
 msgid "Inspect"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2555
+#: src/tachyon/connectionWizard.ts:3042
 #: src/views/outbounds.ts:6220
 msgid "Inspect key"
 msgstr ""
@@ -11730,7 +11858,7 @@ msgstr ""
 msgid "Inspecting key metadata..."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2554
+#: src/tachyon/connectionWizard.ts:3041
 msgid "Inspecting key..."
 msgstr ""
 
@@ -11862,6 +11990,10 @@ msgstr ""
 
 #: src/views/settings.ts:6209
 msgid "Interfaces where the eBPF TC ingress program attaches (e.g. br-lan). Leave empty to reuse the managed LAN interfaces."
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1371
+msgid "International Traffic Proxied"
 msgstr ""
 
 #: src/views/balancers.ts:1415
@@ -12344,7 +12476,7 @@ msgstr ""
 msgid "Invalid global rule \"%s\": expected \"option: value\" with a supported option"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7256
+#: src/tachyon/connectionWizard.ts:7743
 msgid "Invalid link format"
 msgstr ""
 
@@ -12477,12 +12609,25 @@ msgid "Iran & Global Phishing Domains (Block)"
 msgstr ""
 
 #: src/helpers/communityListPicker.ts:239
+#: src/tachyon/connectionWizard.ts:1183
 #: src/views/settings.ts:4618
 msgid "Iran (IR)"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:798
+msgid "Iran Domestic Banking & Categories (Direct)"
+msgstr ""
+
 #: src/constants.ts:33
 msgid "Iran Domestic Categories & Banking (Direct)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:788
+msgid "Iran Domestic Domains (geosite-ir Direct)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:793
+msgid "Iran Domestic IPs (geoip-ir Direct)"
 msgstr ""
 
 #: src/constants.ts:31
@@ -12491,6 +12636,18 @@ msgstr ""
 
 #: src/constants.ts:32
 msgid "Iran Local IPs / GeoIP IR (Direct)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1386
+msgid "Iran: Bypass Local + Ad & Malware Shield"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1339
+msgid "Iran: Bypass Local Direct (Recommended)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1370
+msgid "Iranian Banks & Shaparak Direct"
 msgstr ""
 
 #: src/views/parental.ts:1596
@@ -12665,7 +12822,7 @@ msgstr ""
 msgid "KB"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:833
+#: src/tachyon/connectionWizard.ts:883
 msgid "Kazakhstan (inside): Kaspi, Halyk, Freedom, eGov & KZ services"
 msgstr ""
 
@@ -12717,7 +12874,7 @@ msgstr ""
 msgid "Keep (default behavior)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:895
+#: src/tachyon/connectionWizard.ts:945
 msgid "Keep Current"
 msgstr ""
 
@@ -12735,11 +12892,11 @@ msgstr ""
 msgid "Keep UDP Socket"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:893
+#: src/tachyon/connectionWizard.ts:943
 msgid "Keep current router DNS settings unchanged"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:898
+#: src/tachyon/connectionWizard.ts:948
 msgid "Keep existing router DNS settings untouched"
 msgstr ""
 
@@ -12784,7 +12941,7 @@ msgstr ""
 msgid "Key direction for tls-auth (0 = server, 1 = client, empty = bidirectional)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2546
+#: src/tachyon/connectionWizard.ts:3033
 #: src/views/outbounds.ts:6211
 msgid "Key inspection failed"
 msgstr ""
@@ -12835,7 +12992,7 @@ msgstr ""
 msgid "LAN Clients"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6831
+#: src/tachyon/connectionWizard.ts:7318
 msgid "LAN Device IPs for direct bypass (optional)"
 msgstr ""
 
@@ -12864,7 +13021,7 @@ msgstr ""
 msgid "LAN client hostnames matched directly in core routing rules (source_hostname)."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6431
+#: src/tachyon/connectionWizard.ts:6918
 msgid "LAN devices receive no IPv6 addresses (RA/DHCPv6/ULA disabled) and operate strictly over IPv4."
 msgstr ""
 
@@ -13011,7 +13168,7 @@ msgstr ""
 msgid "Latest version is installed"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1956
+#: src/tachyon/connectionWizard.ts:2385
 msgid "Launch Settings"
 msgstr ""
 
@@ -13048,7 +13205,7 @@ msgstr ""
 msgid "Least Load (Active Streams × RTT)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2896
+#: src/tachyon/connectionWizard.ts:3383
 msgid "Leave blank to auto-generate on start or click button above"
 msgstr ""
 
@@ -13146,7 +13303,7 @@ msgstr ""
 msgid "List of domains automatically detected and the section they were added to. To edit or remove them, open the routing rules of the respective section."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6956
+#: src/tachyon/connectionWizard.ts:7443
 msgid "Listen Port"
 msgstr ""
 
@@ -13405,7 +13562,7 @@ msgstr ""
 msgid "Loading…"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4753
+#: src/tachyon/connectionWizard.ts:5240
 msgid "Local"
 msgstr ""
 
@@ -13437,7 +13594,7 @@ msgstr ""
 msgid "Local Process (process)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5367
+#: src/tachyon/connectionWizard.ts:5854
 msgid "Local Tor Daemon SOCKS5 Port (127.0.0.1)"
 msgstr ""
 
@@ -13449,11 +13606,15 @@ msgstr ""
 msgid "Local Tor SOCKS5 proxy running on router"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2964
+#: src/tachyon/connectionWizard.ts:1288
+msgid "Local Traffic Direct"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:3451
 msgid "Local Tunnel IPv4 CIDR"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4068
+#: src/tachyon/connectionWizard.ts:4555
 msgid "Local Tunnel IPv4 CIDR / MTU"
 msgstr ""
 
@@ -13522,7 +13683,7 @@ msgstr ""
 msgid "Lower bound must be >= 1 and <= upper bound"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:912
+#: src/tachyon/connectionWizard.ts:962
 msgid "Lowest latency in RU and accurate local CDN resolution"
 msgstr ""
 
@@ -13574,7 +13735,7 @@ msgstr ""
 msgid "MASQUE QUIC / TLS Parameters"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4049
+#: src/tachyon/connectionWizard.ts:4536
 msgid "MASQUE Server Public Key (Base64)"
 msgstr ""
 
@@ -13586,7 +13747,7 @@ msgstr ""
 msgid "MASQUE URI"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4116
+#: src/tachyon/connectionWizard.ts:4603
 msgid "MASQUE URI Template"
 msgstr ""
 
@@ -13624,7 +13785,7 @@ msgstr ""
 msgid "MTU (AWG Tunnel MTU)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4533
+#: src/tachyon/connectionWizard.ts:5020
 msgid "MTU (optional)"
 msgstr ""
 
@@ -13641,7 +13802,7 @@ msgstr ""
 msgid "Main DNS server. If multiple servers are selected, a timeout switches to a backup."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1902
+#: src/tachyon/connectionWizard.ts:2331
 msgid "Main Subscription"
 msgstr ""
 
@@ -13715,7 +13876,7 @@ msgstr ""
 msgid "Manual only"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2294
+#: src/tachyon/connectionWizard.ts:2781
 msgid "Manual protocol selection (Subscription, VLESS / HY2 / TUIC / SS, AmneziaWG, WARP, Core Desync, OpenVPN, Tor, etc.) and routing."
 msgstr ""
 
@@ -13976,7 +14137,7 @@ msgstr ""
 msgid "Microsoft & GitHub Copilot"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:800
+#: src/tachyon/connectionWizard.ts:850
 msgid "Microsoft & Xbox Live (Windows / Xbox CDN)"
 msgstr ""
 
@@ -13992,7 +14153,7 @@ msgstr ""
 msgid "Midjourney, Flux и Civitai (AI-графика)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3803
+#: src/tachyon/connectionWizard.ts:4290
 msgid "Mieru Server Address"
 msgstr ""
 
@@ -14005,7 +14166,7 @@ msgstr ""
 msgid "Mieru protocol over TCP or UDP with port ranges"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3622
+#: src/tachyon/connectionWizard.ts:4109
 msgid "Min Idle Sessions / Timeout"
 msgstr ""
 
@@ -14261,7 +14422,7 @@ msgstr ""
 msgid "Multi-Disorder (TLSRec + Fake + 3-way Out-of-order Split)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3043
+#: src/tachyon/connectionWizard.ts:3530
 msgid "Multi-Disorder (multi-cut reverse TCP segments)"
 msgstr ""
 
@@ -14270,7 +14431,7 @@ msgstr ""
 msgid "Multi-Split (3-way TLS Record + SNI + MidSLD)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3057
+#: src/tachyon/connectionWizard.ts:3544
 msgid "Multi-Split (multiple small TCP segments)"
 msgstr ""
 
@@ -14299,7 +14460,7 @@ msgstr ""
 msgid "Multiplex"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3870
+#: src/tachyon/connectionWizard.ts:4357
 msgid "Multiplexing & Handshake Mode"
 msgstr ""
 
@@ -14340,7 +14501,7 @@ msgstr ""
 msgid "NAND Flash Guard"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1234
+#: src/tachyon/connectionWizard.ts:1588
 msgid "NO VPN NEEDED"
 msgstr ""
 
@@ -14485,7 +14646,7 @@ msgstr ""
 msgid "Network Interface Name"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5395
+#: src/tachyon/connectionWizard.ts:5882
 msgid "Network Interface Name (wg0, awg0, tun0)"
 msgstr ""
 
@@ -14513,7 +14674,7 @@ msgstr ""
 msgid "Network routing core"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5953
+#: src/tachyon/connectionWizard.ts:6440
 msgid "New Section Name"
 msgstr ""
 
@@ -14553,7 +14714,7 @@ msgstr ""
 msgid "Next"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:9649
+#: src/tachyon/connectionWizard.ts:10166
 msgid "Next →"
 msgstr ""
 
@@ -14609,7 +14770,7 @@ msgstr ""
 msgid "No Smart TV or Android TV devices found on LAN. Make sure devices are on the same network, or enter TV Code below."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1232
+#: src/tachyon/connectionWizard.ts:1586
 msgid "No Subscription: Built-in Packet Desync (YouTube + Discord)"
 msgstr ""
 
@@ -14999,7 +15160,7 @@ msgstr ""
 msgid "No subscription URL"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1255
+#: src/tachyon/connectionWizard.ts:1609
 msgid "No subscription needed"
 msgstr ""
 
@@ -15106,7 +15267,7 @@ msgstr ""
 msgid "Non-music in music videos"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3996
+#: src/tachyon/connectionWizard.ts:4483
 #: src/tachyon/tabs/diagnostic/partials/renderAiDoctorModal.ts:238
 #: src/views/balancers.ts:118
 #: src/views/conditions.ts:477
@@ -15147,7 +15308,7 @@ msgstr ""
 msgid "Not attached to any section yet"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2810
+#: src/tachyon/connectionWizard.ts:3297
 msgid "Not available in demo mode — enter WARP private key manually"
 msgstr ""
 
@@ -15381,7 +15542,7 @@ msgstr ""
 msgid "OS"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:853
+#: src/tachyon/connectionWizard.ts:903
 msgid "OS Updates & OTA (Windows Update, Apple, Android direct)"
 msgstr ""
 
@@ -15393,7 +15554,7 @@ msgstr ""
 msgid "OVHcloud (подсети ДЦ)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4013
+#: src/tachyon/connectionWizard.ts:4500
 msgid "Obfs Host Domain"
 msgstr ""
 
@@ -15409,7 +15570,7 @@ msgstr ""
 msgid "Obfuscation Host"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3982
+#: src/tachyon/connectionWizard.ts:4469
 #: src/views/outbounds.ts:9927
 msgid "Obfuscation Mode"
 msgstr ""
@@ -15643,7 +15804,7 @@ msgstr ""
 msgid "OpenAI (ChatGPT / Sora)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4924
+#: src/tachyon/connectionWizard.ts:5411
 msgid "OpenConnect Gateway Protocol"
 msgstr ""
 
@@ -15651,7 +15812,7 @@ msgstr ""
 msgid "OpenRouter, Poe, Groq и Mistral"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5108
+#: src/tachyon/connectionWizard.ts:5595
 msgid "OpenVPN Configuration Profile (.ovpn)"
 msgstr ""
 
@@ -15663,7 +15824,7 @@ msgstr ""
 msgid "OpenVPN Protocol"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5129
+#: src/tachyon/connectionWizard.ts:5616
 msgid "OpenVPN Remote Server"
 msgstr ""
 
@@ -15948,7 +16109,7 @@ msgstr ""
 msgid "Optional: combine nodes from additional subscription sources into this subscription."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2038
+#: src/tachyon/connectionWizard.ts:2472
 msgid "Optional: leave blank for proxy-free Desync or paste a subscription URL https://..."
 msgstr ""
 
@@ -16000,7 +16161,7 @@ msgstr ""
 msgid "Optionally specify individual devices not in a profile. MAC addresses (e.g. AA:BB:CC:DD:EE:FF) work even if the IP changes."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2262
+#: src/tachyon/connectionWizard.ts:2749
 msgid "Or choose manual step-by-step configuration"
 msgstr ""
 
@@ -16339,11 +16500,11 @@ msgstr ""
 msgid "Passive Failure Detection"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3692
-#: src/tachyon/connectionWizard.ts:3826
-#: src/tachyon/connectionWizard.ts:4174
-#: src/tachyon/connectionWizard.ts:4995
-#: src/tachyon/connectionWizard.ts:5197
+#: src/tachyon/connectionWizard.ts:4179
+#: src/tachyon/connectionWizard.ts:4313
+#: src/tachyon/connectionWizard.ts:4661
+#: src/tachyon/connectionWizard.ts:5482
+#: src/tachyon/connectionWizard.ts:5684
 #: src/views/section.ts:14205
 #: src/views/section.ts:14367
 #: src/views/section.ts:14414
@@ -16402,7 +16563,7 @@ msgstr ""
 msgid "Paste Transfer Code"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1289
+#: src/tachyon/connectionWizard.ts:1677
 msgid "Paste a subscription URL (https://...) or proxy share links (vless://, hy2://, tuic://, trojan://, ss://, vpn://)"
 msgstr ""
 
@@ -16428,7 +16589,7 @@ msgstr ""
 msgid "Paste fptn://, fptn:..., or fptnb:... access token."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2097
+#: src/tachyon/connectionWizard.ts:2531
 msgid "Paste from clipboard"
 msgstr ""
 
@@ -16444,7 +16605,7 @@ msgstr ""
 msgid "Paste proxy links one per line; they form a URLTest group with automatic fastest selection"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2034
+#: src/tachyon/connectionWizard.ts:2468
 msgid "Paste subscription URL (https://...) or proxy links (vless://, hysteria2://, tuic://, trojan://, ss://, vpn://)"
 msgstr ""
 
@@ -16547,7 +16708,7 @@ msgstr ""
 msgid "Payload (I5)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4496
+#: src/tachyon/connectionWizard.ts:4983
 msgid "Peer Hashes (comma-separated)"
 msgstr ""
 
@@ -16744,8 +16905,8 @@ msgstr ""
 msgid "Player URL (Lampa / TorrServe / Kodi):"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7289
-#: src/tachyon/connectionWizard.ts:9588
+#: src/tachyon/connectionWizard.ts:10105
+#: src/tachyon/connectionWizard.ts:7776
 msgid "Please enter Subscription URL"
 msgstr ""
 
@@ -16757,8 +16918,8 @@ msgstr ""
 msgid "Please enter a target domain, URL, or IP address."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7319
-#: src/tachyon/connectionWizard.ts:9625
+#: src/tachyon/connectionWizard.ts:10142
+#: src/tachyon/connectionWizard.ts:7806
 msgid "Please enter a valid Amnezia Premium key (vpn://)"
 msgstr ""
 
@@ -16783,7 +16944,7 @@ msgstr ""
 msgid "Please fix invalid MASQUE node fields before saving."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:9636
+#: src/tachyon/connectionWizard.ts:10153
 msgid "Please paste FPTN access token"
 msgstr ""
 
@@ -16791,16 +16952,16 @@ msgstr ""
 msgid "Please paste a vpn:// key first."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7244
+#: src/tachyon/connectionWizard.ts:7731
 msgid "Please paste a vpn:// link or upload a .conf file"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2508
+#: src/tachyon/connectionWizard.ts:2995
 msgid "Please paste an Amnezia Premium key (vpn://...) first"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7296
-#: src/tachyon/connectionWizard.ts:9601
+#: src/tachyon/connectionWizard.ts:10118
+#: src/tachyon/connectionWizard.ts:7783
 msgid "Please paste at least one share link"
 msgstr ""
 
@@ -16890,11 +17051,11 @@ msgid "Popular domains:"
 msgstr ""
 
 #: src/helpers/formatOutboundType.ts:451
-#: src/tachyon/connectionWizard.ts:3532
-#: src/tachyon/connectionWizard.ts:4242
-#: src/tachyon/connectionWizard.ts:4410
-#: src/tachyon/connectionWizard.ts:4917
-#: src/tachyon/connectionWizard.ts:5130
+#: src/tachyon/connectionWizard.ts:4019
+#: src/tachyon/connectionWizard.ts:4729
+#: src/tachyon/connectionWizard.ts:4897
+#: src/tachyon/connectionWizard.ts:5404
+#: src/tachyon/connectionWizard.ts:5617
 #: src/tachyon/studioDeck.ts:8063
 #: src/tachyon/tabs/diagnostic/partials/renderRouteExplainModal.ts:745
 #: src/views/outbounds.ts:10863
@@ -16944,7 +17105,7 @@ msgstr ""
 msgid "Port must be in range 1..65535"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3804
+#: src/tachyon/connectionWizard.ts:4291
 msgid "Port or Range"
 msgstr ""
 
@@ -17031,12 +17192,12 @@ msgstr ""
 msgid "Prefer Fastest IP (dns.fastest_ip)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6465
+#: src/tachyon/connectionWizard.ts:6952
 #: src/views/settings.ts:5453
 msgid "Prefer IPv4"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6466
+#: src/tachyon/connectionWizard.ts:6953
 #: src/views/settings.ts:5454
 msgid "Prefer IPv6"
 msgstr ""
@@ -17049,7 +17210,7 @@ msgstr ""
 msgid "Preferred FPTN Server (Optional)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3465
+#: src/tachyon/connectionWizard.ts:3952
 msgid "Preferred FPTN Server Host/IP (optional)"
 msgstr ""
 
@@ -17164,7 +17325,7 @@ msgstr ""
 msgid "Prevent guest devices from accessing router management services (LuCI Web UI, SSH, Clash API). DHCP and DNS remain accessible."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6283
+#: src/tachyon/connectionWizard.ts:6770
 msgid "Prevents ISP DNS interference when using foreign resolvers like Cloudflare or Google"
 msgstr ""
 
@@ -17214,7 +17375,7 @@ msgstr ""
 msgid "Primary DNS"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:885
+#: src/tachyon/connectionWizard.ts:935
 msgid "Primary DoH + fast Bootstrap + Fallback based on live router benchmark"
 msgstr ""
 
@@ -17320,6 +17481,14 @@ msgstr ""
 
 #: src/tachyon/switchHistory.ts:311
 msgid "Priority tiers"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:763
+msgid "Private & LAN Domains (geosite-private Direct)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:768
+msgid "Private & LAN IPs (geoip-private Direct)"
 msgstr ""
 
 #: src/constants.ts:24
@@ -17518,7 +17687,7 @@ msgstr ""
 msgid "Protocol for the routed DNS resolver."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3490
+#: src/tachyon/connectionWizard.ts:3977
 msgid "Protocol or Source"
 msgstr ""
 
@@ -17530,7 +17699,7 @@ msgstr ""
 msgid "Protocol version: 2.0 (standard integer headers) or 3.1 (header protection key, padding ranges, advanced timers)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2612
+#: src/tachyon/connectionWizard.ts:3099
 #: src/views/outbounds.ts:6179
 #: src/views/outbounds.ts:6752
 msgid "Protocols"
@@ -17594,8 +17763,8 @@ msgstr ""
 msgid "Proxy Links"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1907
-#: src/tachyon/connectionWizard.ts:7274
+#: src/tachyon/connectionWizard.ts:2336
+#: src/tachyon/connectionWizard.ts:7761
 msgid "Proxy Nodes"
 msgstr ""
 
@@ -17680,7 +17849,7 @@ msgstr ""
 msgid "Purple"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:848
+#: src/tachyon/connectionWizard.ts:898
 msgid "Push Notifications (Apple APNs, Google FCM, Xiaomi, Huawei)"
 msgstr ""
 
@@ -17735,7 +17904,7 @@ msgstr ""
 msgid "QUIC Congestion Control"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3725
+#: src/tachyon/connectionWizard.ts:4212
 msgid "QUIC Congestion Control & Concurrency"
 msgstr ""
 
@@ -17759,11 +17928,11 @@ msgstr ""
 msgid "QoS update failed"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:985
+#: src/tachyon/connectionWizard.ts:1077
 msgid "Quad9 DNS (9.9.9.9, DoH HTTPS — security & privacy)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:987
+#: src/tachyon/connectionWizard.ts:1079
 msgid "Quad9 DoH"
 msgstr ""
 
@@ -17797,7 +17966,7 @@ msgstr ""
 msgid "Quick Benchmark (Presets ~30+)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5562
+#: src/tachyon/connectionWizard.ts:6049
 msgid "Quick Routing Presets (tachyon-lists)"
 msgstr ""
 
@@ -17825,11 +17994,11 @@ msgstr ""
 msgid "Quick search and commands (Ctrl+K)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:9519
+#: src/tachyon/connectionWizard.ts:10036
 msgid "Quick setup for hosting your own VPN / Proxy server"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:9515
+#: src/tachyon/connectionWizard.ts:10032
 msgid "Quick setup for outbound routing & traffic optimization"
 msgstr ""
 
@@ -17912,7 +18081,9 @@ msgstr ""
 msgid "REALITY Handshake"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1082
+#: src/tachyon/connectionWizard.ts:1222
+#: src/tachyon/connectionWizard.ts:1341
+#: src/tachyon/connectionWizard.ts:1428
 msgid "RECOMMENDED"
 msgstr ""
 
@@ -17932,19 +18103,19 @@ msgstr ""
 msgid "RU / CIS Registries"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1188
+#: src/tachyon/connectionWizard.ts:1538
 msgid "RU Banks & Games Direct"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1112
+#: src/tachyon/connectionWizard.ts:1458
 msgid "RU Banks & Steam Direct"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:822
+#: src/tachyon/connectionWizard.ts:872
 msgid "RU Banks, Gov & Marketplaces (compact router list)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:816
+#: src/tachyon/connectionWizard.ts:866
 msgid "RU Whitelist (Gosuslugi, Banks, Ozon, WB, Yandex, VK)"
 msgstr ""
 
@@ -18013,7 +18184,7 @@ msgstr ""
 msgid "Raw OpenVPN Configuration (.ovpn)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5445
+#: src/tachyon/connectionWizard.ts:5932
 msgid "Raw Outbound JSON Object (Tachyon Core)"
 msgstr ""
 
@@ -18051,7 +18222,7 @@ msgstr ""
 msgid "Re-scan"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6188
+#: src/tachyon/connectionWizard.ts:6675
 msgid "Re-test"
 msgstr ""
 
@@ -18084,7 +18255,7 @@ msgstr ""
 msgid "Ready to start."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5478
+#: src/tachyon/connectionWizard.ts:5965
 msgid "Ready-made routing preset — 1-click launch right from this step:"
 msgstr ""
 
@@ -18096,7 +18267,7 @@ msgstr ""
 msgid "Real-Time Traffic Monitor"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6975
+#: src/tachyon/connectionWizard.ts:7462
 msgid "Reality Camouflage Domain (SNI)"
 msgstr ""
 
@@ -18310,16 +18481,24 @@ msgstr ""
 msgid "Regex"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:1643
+msgid "Region-Agnostic Split"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1626
+msgid "Region-agnostic split routing: route AI (ChatGPT, Claude, Gemini), YouTube, social media, streaming, and GitHub via proxy while keeping everything else direct."
+msgstr ""
+
 #: src/views/outbounds.ts:11814
 #: src/views/server.ts:8144
 msgid "Register as an ephemeral node that is automatically removed from the tailnet when the service stops."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2862
+#: src/tachyon/connectionWizard.ts:3349
 msgid "Registering Cloudflare WARP account..."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7478
+#: src/tachyon/connectionWizard.ts:7965
 msgid "Registering Cloudflare WARP keys..."
 msgstr ""
 
@@ -18360,7 +18539,7 @@ msgstr ""
 msgid "RejectAfterTime (s)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6545
+#: src/tachyon/connectionWizard.ts:7032
 msgid "Rejects unproxied IPv6 traffic across WAN/LAN boundaries when IPv6 proxying is disabled or unavailable"
 msgstr ""
 
@@ -18398,7 +18577,7 @@ msgstr ""
 msgid "Release"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:964
+#: src/tachyon/connectionWizard.ts:1056
 msgid "Reliable global encrypted DNS over HTTPS by Google"
 msgstr ""
 
@@ -18945,7 +19124,7 @@ msgstr ""
 msgid "Revision"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:775
+#: src/tachyon/connectionWizard.ts:825
 msgid "Riot Games (Valorant / LoL — low ping direct)"
 msgstr ""
 
@@ -18962,7 +19141,7 @@ msgstr ""
 msgid "Roblox"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1225
+#: src/tachyon/connectionWizard.ts:1577
 msgid "Roblox / Supercell / EA"
 msgstr ""
 
@@ -19040,7 +19219,7 @@ msgstr ""
 msgid "Route / Target"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6274
+#: src/tachyon/connectionWizard.ts:6761
 msgid "Route DNS queries through this tunnel (DNS Detour)"
 msgstr ""
 
@@ -19101,7 +19280,7 @@ msgstr ""
 msgid "Route explanation failed."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6599
+#: src/tachyon/connectionWizard.ts:7086
 msgid "Route games & Russian services directly via ISP with Yandex DNS (77.88.8.8)"
 msgstr ""
 
@@ -19249,7 +19428,7 @@ msgstr ""
 msgid "Router address"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5993
+#: src/tachyon/connectionWizard.ts:6480
 msgid "Router automatically measures latency and switches to the fastest available server without dropping connections"
 msgstr ""
 
@@ -19297,7 +19476,7 @@ msgstr ""
 msgid "Routing"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1950
+#: src/tachyon/connectionWizard.ts:2379
 msgid "Routing & Lists"
 msgstr ""
 
@@ -19488,6 +19667,10 @@ msgstr ""
 msgid "Rules proxy exist"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:2548
+msgid "Ruleset Region:"
+msgstr ""
+
 #: src/tachyon/tabs/diagnostic/partials/renderAvailableActions.ts:254
 msgid "Run AI Doctor"
 msgstr ""
@@ -19527,7 +19710,7 @@ msgstr ""
 msgid "RunPod, Vast.ai, Replicate и Fal.ai (Облачные GPU)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:838
+#: src/tachyon/connectionWizard.ts:888
 msgid "Runet & CIS TLDs (.ru, .рф, .su, .by, .kz)"
 msgstr ""
 
@@ -19589,6 +19772,10 @@ msgstr ""
 msgid "Runtime state is not on RAM tmpfs — increased USB/flash wear possible"
 msgstr ""
 
+#: src/tachyon/connectionWizard.ts:1184
+msgid "Russia (RU)"
+msgstr ""
+
 #: src/views/conditions.ts:2902
 #: src/views/section.ts:18939
 msgid "Russia (ru)"
@@ -19598,19 +19785,19 @@ msgstr ""
 msgid "Russia / CIS (RU)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1080
+#: src/tachyon/connectionWizard.ts:1426
 msgid "Russia: All-in-One (Recommended)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1119
+#: src/tachyon/connectionWizard.ts:1467
 msgid "Russia: Essential Routing + AI (Lightweight)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1146
+#: src/tachyon/connectionWizard.ts:1496
 msgid "Russia: Full Profile + AdBlock"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:843
+#: src/tachyon/connectionWizard.ts:893
 msgid "Russian Streaming & Services (Kinopoisk, Ivi, Wink)"
 msgstr ""
 
@@ -19700,6 +19887,10 @@ msgstr ""
 
 #: src/views/settings.ts:6104
 msgid "SOCKS/HTTP only (no interception)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1265
+msgid "SPLIT / GFW"
 msgstr ""
 
 #: src/views/conditions.ts:2800
@@ -19921,7 +20112,7 @@ msgstr ""
 msgid "Scan MTU"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3382
+#: src/tachyon/connectionWizard.ts:3869
 #: src/views/outbounds.ts:4320
 #: src/views/section.ts:12001
 msgid "Scan Strategies"
@@ -20233,7 +20424,7 @@ msgstr ""
 msgid "Select LAN devices to assign to this profile, or enter IP or MAC addresses manually. MAC addresses (e.g. AA:BB:CC:DD:EE:FF) work even if the device's IP changes via DHCP."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5890
+#: src/tachyon/connectionWizard.ts:6377
 msgid "Select Section"
 msgstr ""
 
@@ -20275,7 +20466,7 @@ msgstr ""
 msgid "Select a routing section or outbound source"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2173
+#: src/tachyon/connectionWizard.ts:2659
 msgid "Select a scenario, paste your subscription URL or proxy links, and click \"Connect & Launch in 1 Click\"."
 msgstr ""
 
@@ -20432,7 +20623,7 @@ msgstr ""
 msgid "Select the network interface to which the traffic will originate"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6895
+#: src/tachyon/connectionWizard.ts:7382
 msgid "Select the protocol for your router inbound server. Encryption keys, UUIDs, and certificates will be generated automatically."
 msgstr ""
 
@@ -20732,11 +20923,11 @@ msgstr ""
 msgid "Server Address"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3528
+#: src/tachyon/connectionWizard.ts:4015
 msgid "Server Address (Host / IP)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5011
+#: src/tachyon/connectionWizard.ts:5498
 msgid "Server Certificate Fingerprint (pin-sha256:..., optional)"
 msgstr ""
 
@@ -20764,7 +20955,7 @@ msgstr ""
 msgid "Server Host / IP"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6941
+#: src/tachyon/connectionWizard.ts:7428
 msgid "Server Label"
 msgstr ""
 
@@ -20799,7 +20990,7 @@ msgstr ""
 msgid "Server Private Key"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1955
+#: src/tachyon/connectionWizard.ts:2384
 msgid "Server Protocol"
 msgstr ""
 
@@ -20878,7 +21069,7 @@ msgstr ""
 msgid "Server received fakes"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2419
+#: src/tachyon/connectionWizard.ts:2906
 msgid "Server share links (one per line)"
 msgstr ""
 
@@ -20929,7 +21120,7 @@ msgid "Serves cached DNS answers immediately while refreshing records asynchrono
 msgstr ""
 
 #: src/tachyon/commandPalette.ts:289
-#: src/tachyon/connectionWizard.ts:2607
+#: src/tachyon/connectionWizard.ts:3094
 #: src/tachyon/studioDeck.ts:6950
 #: src/tachyon/tabs/diagnostic/partials/renderStabilityModal.ts:621
 #: src/views/outbounds.ts:6171
@@ -21091,8 +21282,8 @@ msgstr ""
 msgid "Settings saved and applied"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7178
-#: src/tachyon/connectionWizard.ts:7198
+#: src/tachyon/connectionWizard.ts:7665
+#: src/tachyon/connectionWizard.ts:7685
 msgid "Settings saved, but service reload failed"
 msgstr ""
 
@@ -21104,11 +21295,11 @@ msgstr ""
 msgid "Severity"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4851
+#: src/tachyon/connectionWizard.ts:5338
 msgid "ShadowTLS Password"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4866
+#: src/tachyon/connectionWizard.ts:5353
 #: src/views/outbounds.ts:11199
 #: src/views/section.ts:15195
 msgid "ShadowTLS Version"
@@ -21136,6 +21327,10 @@ msgstr ""
 
 #: src/views/balancers.ts:1022
 msgid "Shared Priority Tiers (Groups / Sources / Servers)"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1133
+msgid "Shecan DNS (UDP 178.22.122.100, 185.51.200.2) — Iran"
 msgstr ""
 
 #: src/tachyon/studioDeck.ts:1647
@@ -21355,7 +21550,7 @@ msgstr ""
 msgid "Single ports or ranges (e.g. 80, 443, 1000-2000)."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1141
+#: src/tachyon/connectionWizard.ts:1489
 msgid "Single section"
 msgstr ""
 
@@ -21371,7 +21566,7 @@ msgstr ""
 msgid "Single-row system status bar with quick Lite mode switch"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1125
+#: src/tachyon/connectionWizard.ts:1473
 msgid "Single-section lightweight setup: YouTube, Discord, Telegram, base Russia list + GeoBlock 150+ and AI services. Everything else goes direct."
 msgstr ""
 
@@ -21396,7 +21591,7 @@ msgstr ""
 msgid "Skip TLS Verification when Downloading Subscription"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3662
+#: src/tachyon/connectionWizard.ts:4149
 msgid "Skip TLS certificate verification (Allow Insecure)"
 msgstr ""
 
@@ -21488,11 +21683,11 @@ msgstr ""
 msgid "Snapshot skipped"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3935
+#: src/tachyon/connectionWizard.ts:4422
 msgid "Snell PSK"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3950
+#: src/tachyon/connectionWizard.ts:4437
 #: src/views/outbounds.ts:9914
 msgid "Snell Protocol Version"
 msgstr ""
@@ -21675,7 +21870,7 @@ msgstr ""
 msgid "Specify different files"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1003
+#: src/tachyon/connectionWizard.ts:1095
 msgid "Specify your own UDP, DoH, or DoT resolver address"
 msgstr ""
 
@@ -21713,7 +21908,7 @@ msgstr ""
 msgid "Split Delays ms (--split-delay)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3178
+#: src/tachyon/connectionWizard.ts:3665
 #: src/views/outbounds.ts:12137
 #: src/views/section.ts:14593
 msgid "Split Position"
@@ -21725,6 +21920,10 @@ msgstr ""
 
 #: src/views/outbounds.ts:12703
 msgid "Split TLS records or TCP segments during handshake on imported TLS/TCP nodes."
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1269
+msgid "Split/blacklist mode for China: direct by default; foreign & GFW-blocked domains (geolocation-!cn, gfw), AI, YouTube, Telegram, and Discord route via proxy."
 msgstr ""
 
 #: src/helpers/clientHelloVisualizer.ts:109
@@ -22065,15 +22264,15 @@ msgstr ""
 msgid "Steam"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:753
+#: src/tachyon/connectionWizard.ts:803
 msgid "Steam (Valve store & fast CDN downloads)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1226
+#: src/tachyon/connectionWizard.ts:1578
 msgid "Steam / Riot / Tarkov Direct"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:758
+#: src/tachyon/connectionWizard.ts:808
 msgid "Steam CDN (game download servers only, direct bypass)"
 msgstr ""
 
@@ -22081,7 +22280,7 @@ msgstr ""
 msgid "Steam CDN и загрузка игр (Direct)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2284
+#: src/tachyon/connectionWizard.ts:2771
 msgid "Step-by-Step Outbound Connection (Client / DPI)"
 msgstr ""
 
@@ -22259,7 +22458,7 @@ msgstr ""
 msgid "Strict ipv6_only DNS strategy is enabled — domains without AAAA records will not resolve."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:827
+#: src/tachyon/connectionWizard.ts:877
 msgid "Strictly Inside RU (Gov portals, courts, EMIAS)"
 msgstr ""
 
@@ -22307,7 +22506,7 @@ msgstr ""
 msgid "Subscribe / like reminders"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7272
+#: src/tachyon/connectionWizard.ts:7759
 #: src/tachyon/studioDeck.ts:791
 #: src/tachyon/tabs/dashboard/partials/renderSections.ts:1096
 #: src/tachyon/tabs/dashboard/partials/renderSections.ts:3242
@@ -22340,11 +22539,11 @@ msgstr ""
 msgid "Subscription URL"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2400
+#: src/tachyon/connectionWizard.ts:2887
 msgid "Subscription URL (HTTPS)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2189
+#: src/tachyon/connectionWizard.ts:2676
 msgid "Subscription URL or Proxy Share Links"
 msgstr ""
 
@@ -22368,7 +22567,7 @@ msgstr ""
 msgid "Subscription include keywords"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2193
+#: src/tachyon/connectionWizard.ts:2680
 msgid "Subscription or Links (optional for DPI Desync mode)"
 msgstr ""
 
@@ -22503,7 +22702,7 @@ msgstr ""
 msgid "Sweden (se)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:990
+#: src/tachyon/connectionWizard.ts:1082
 msgid "Swiss privacy-focused encrypted DNS with malware protection"
 msgstr ""
 
@@ -22742,7 +22941,7 @@ msgstr ""
 msgid "TCP Fast Open SYN Data (syndata)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4399
+#: src/tachyon/connectionWizard.ts:4886
 msgid "TCP First-Flight Desync (ClientHello Split)"
 msgstr ""
 
@@ -22768,7 +22967,7 @@ msgstr ""
 msgid "TCP MD5 Signature (Option 19 via TCP_REPAIR)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3092
+#: src/tachyon/connectionWizard.ts:3579
 msgid "TCP Out-of-Band (URG byte at SNI)"
 msgstr ""
 
@@ -22798,7 +22997,7 @@ msgstr ""
 msgid "TCP Split Only (midsld)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3078
+#: src/tachyon/connectionWizard.ts:3565
 msgid "TCP Split at SNI (pure segmentation without fake)"
 msgstr ""
 
@@ -22949,7 +23148,7 @@ msgstr ""
 msgid "TLS Fingerprint Override (uTLS)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4897
+#: src/tachyon/connectionWizard.ts:5384
 msgid "TLS Handshake Camouflage Domain (SNI)"
 msgstr ""
 
@@ -22983,7 +23182,7 @@ msgstr ""
 msgid "TLS Record Split Before TCP Desync (tlsrec_first)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3064
+#: src/tachyon/connectionWizard.ts:3551
 msgid "TLS Record Split before SNI (clean, no fake packets)"
 msgstr ""
 
@@ -22998,11 +23197,11 @@ msgstr ""
 msgid "TLS SNI (Server Name)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3585
-#: src/tachyon/connectionWizard.ts:3709
-#: src/tachyon/connectionWizard.ts:4100
-#: src/tachyon/connectionWizard.ts:4190
-#: src/tachyon/connectionWizard.ts:4282
+#: src/tachyon/connectionWizard.ts:4072
+#: src/tachyon/connectionWizard.ts:4196
+#: src/tachyon/connectionWizard.ts:4587
+#: src/tachyon/connectionWizard.ts:4677
+#: src/tachyon/connectionWizard.ts:4769
 msgid "TLS SNI Domain"
 msgstr ""
 
@@ -23138,25 +23337,25 @@ msgstr ""
 msgid "TUN kill-switch if the core fails"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4650
+#: src/tachyon/connectionWizard.ts:5137
 #: src/views/outbounds.ts:11419
 #: src/views/section.ts:15648
 msgid "TURN Password (optional)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4584
+#: src/tachyon/connectionWizard.ts:5071
 #: src/views/outbounds.ts:11387
 #: src/views/section.ts:15614
 msgid "TURN Server (optional)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4551
+#: src/tachyon/connectionWizard.ts:5038
 #: src/views/outbounds.ts:11371
 #: src/views/section.ts:15598
 msgid "TURN Transport"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4602
+#: src/tachyon/connectionWizard.ts:5089
 msgid "TURN URLs (comma-separated)"
 msgstr ""
 
@@ -23165,7 +23364,7 @@ msgstr ""
 msgid "TURN URLs (optional)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4635
+#: src/tachyon/connectionWizard.ts:5122
 #: src/views/outbounds.ts:11409
 #: src/views/section.ts:15637
 msgid "TURN Username (optional)"
@@ -23214,7 +23413,7 @@ msgstr ""
 msgid "Tachyon Command Palette"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:9509
+#: src/tachyon/connectionWizard.ts:10026
 msgid "Tachyon Connection Wizard"
 msgstr ""
 
@@ -23224,7 +23423,7 @@ msgstr ""
 msgid "Tachyon Core"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1256
+#: src/tachyon/connectionWizard.ts:1610
 msgid "Tachyon Core Desync"
 msgstr ""
 
@@ -23256,7 +23455,7 @@ msgstr ""
 msgid "Tachyon Core version is compatible"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:878
+#: src/tachyon/connectionWizard.ts:928
 msgid "Tachyon DNS Auto-Tune (Benchmark Best Stack)"
 msgstr ""
 
@@ -23374,11 +23573,11 @@ msgstr ""
 msgid "Tailscale"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5213
+#: src/tachyon/connectionWizard.ts:5700
 msgid "Tailscale Auth Key (optional)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5259
+#: src/tachyon/connectionWizard.ts:5746
 msgid "Tailscale Control URL"
 msgstr ""
 
@@ -23390,7 +23589,7 @@ msgstr ""
 msgid "Tailscale DERP map refreshed."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5243
+#: src/tachyon/connectionWizard.ts:5730
 msgid "Tailscale Hostname"
 msgstr ""
 
@@ -23471,7 +23670,7 @@ msgstr ""
 msgid "Target IPv4/IPv6 addresses or CIDR blocks, one per line or comma-separated (supports // comments). Checked for syntax errors and duplicates in real time."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7075
+#: src/tachyon/connectionWizard.ts:7562
 msgid "Target Routing Section for All Inbound Traffic"
 msgstr ""
 
@@ -23740,11 +23939,11 @@ msgstr ""
 msgid "Testing…"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4265
+#: src/tachyon/connectionWizard.ts:4752
 msgid "TewFai Key / Password"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4241
+#: src/tachyon/connectionWizard.ts:4728
 msgid "TewFai Server Host"
 msgstr ""
 
@@ -23772,7 +23971,7 @@ msgstr ""
 msgid "The TLS certificate or DNS answer could not be verified."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5879
+#: src/tachyon/connectionWizard.ts:6366
 msgid "The connection will be added to Outbound Connections without creating or modifying routing sections."
 msgstr ""
 
@@ -23923,7 +24122,7 @@ msgstr ""
 msgid "Throttled at 16KB"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:7014
+#: src/tachyon/connectionWizard.ts:7501
 msgid "Through Tachyon Routing Rules"
 msgstr ""
 
@@ -24131,7 +24330,7 @@ msgstr ""
 msgid "Tor SOCKS5 Port"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5346
+#: src/tachyon/connectionWizard.ts:5833
 msgid "Tor SOCKS5 Server Host (empty = 127.0.0.1)"
 msgstr ""
 
@@ -24256,11 +24455,11 @@ msgstr ""
 msgid "Traffic Interception Mode"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3413
+#: src/tachyon/connectionWizard.ts:3900
 msgid "Traffic Masking Method"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4349
+#: src/tachyon/connectionWizard.ts:4836
 msgid "Traffic Morphing Profile"
 msgstr ""
 
@@ -24356,15 +24555,15 @@ msgstr ""
 msgid "Transport"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5138
+#: src/tachyon/connectionWizard.ts:5625
 msgid "Transport & Cipher"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4298
+#: src/tachyon/connectionWizard.ts:4785
 msgid "Transport Fallback Chain"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3843
+#: src/tachyon/connectionWizard.ts:4330
 msgid "Transport Protocol"
 msgstr ""
 
@@ -24425,7 +24624,7 @@ msgstr ""
 msgid "Trust Tailscale peers (100.64.0.0/10 and fd7a:115c:a1e0::/48) to open the Web UI on port 1680 without a password or token. In Auto mode this is active only when a Tailscale interface, firewall zone, or Tailscale node is configured on the router."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4151
+#: src/tachyon/connectionWizard.ts:4638
 msgid "TrustTunnel Endpoint Host"
 msgstr ""
 
@@ -24514,8 +24713,8 @@ msgstr ""
 msgid "Two-letter ISO country code (e.g. RU, NL, DE) advertised as a flag emoji in client links and subscriptions."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1948
-#: src/tachyon/connectionWizard.ts:1954
+#: src/tachyon/connectionWizard.ts:2377
+#: src/tachyon/connectionWizard.ts:2383
 #: src/tachyon/tabs/diagnostic/partials/renderStabilityModal.ts:968
 #: src/tachyon/tabs/monitoring/initController.ts:1524
 #: src/tachyon/tabs/monitoring/initController.ts:1719
@@ -24603,6 +24802,10 @@ msgstr ""
 
 #: src/tachyon/tabs/diagnostic/partials/renderLeakCheckModal.ts:500
 msgid "UNCONFIRMED"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1622
+msgid "UNIVERSAL"
 msgstr ""
 
 #: src/tachyon/tabs/dashboard/partials/renderOverviewRow.ts:713
@@ -24907,7 +25110,7 @@ msgstr ""
 msgid "Unreachable"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1363
+#: src/tachyon/connectionWizard.ts:1751
 msgid "Unrecognized format — enter an https:// subscription URL or vless://, hy2://, tuic://, trojan://, ss://, vpn:// links"
 msgstr ""
 
@@ -25122,11 +25325,11 @@ msgstr ""
 msgid "Uplink Stream"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2468
+#: src/tachyon/connectionWizard.ts:2955
 msgid "Upload .conf file"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5098
+#: src/tachyon/connectionWizard.ts:5585
 msgid "Upload .ovpn profile"
 msgstr ""
 
@@ -25204,11 +25407,11 @@ msgstr ""
 msgid "Use Global DNS Servers"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4213
+#: src/tachyon/connectionWizard.ts:4700
 msgid "Use HTTP/3 QUIC transport instead of HTTP/2"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3779
+#: src/tachyon/connectionWizard.ts:4266
 msgid "Use HTTP/3 QUIC transport instead of HTTP/2 TLS"
 msgstr ""
 
@@ -25356,7 +25559,7 @@ msgstr ""
 msgid "User"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4250
+#: src/tachyon/connectionWizard.ts:4737
 msgid "User ID / UUID"
 msgstr ""
 
@@ -25377,11 +25580,11 @@ msgstr ""
 msgid "User-Agent"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3677
-#: src/tachyon/connectionWizard.ts:3811
-#: src/tachyon/connectionWizard.ts:4159
-#: src/tachyon/connectionWizard.ts:4980
-#: src/tachyon/connectionWizard.ts:5188
+#: src/tachyon/connectionWizard.ts:4164
+#: src/tachyon/connectionWizard.ts:4298
+#: src/tachyon/connectionWizard.ts:4646
+#: src/tachyon/connectionWizard.ts:5467
+#: src/tachyon/connectionWizard.ts:5675
 #: src/views/section.ts:14356
 #: src/views/section.ts:14403
 #: src/views/section.ts:15245
@@ -25391,7 +25594,7 @@ msgstr ""
 msgid "Username"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5179
+#: src/tachyon/connectionWizard.ts:5666
 msgid "Username & Password (optional)"
 msgstr ""
 
@@ -25437,7 +25640,7 @@ msgstr ""
 msgid "Uses the WARP Auto scanner (real Noise/QUIC/TLS probes) with core connection verification."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4667
+#: src/tachyon/connectionWizard.ts:5154
 #: src/views/outbounds.ts:11430
 #: src/views/section.ts:15660
 msgid "VK Auth Mode"
@@ -25448,7 +25651,7 @@ msgstr ""
 msgid "VK Call Hashes / Peer Hashes"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4720
+#: src/tachyon/connectionWizard.ts:5207
 msgid "VK Client IDs (comma-separated)"
 msgstr ""
 
@@ -25457,7 +25660,7 @@ msgstr ""
 msgid "VK Client IDs (optional)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4702
+#: src/tachyon/connectionWizard.ts:5189
 msgid "VK Cookie (cookie mode)"
 msgstr ""
 
@@ -25489,7 +25692,7 @@ msgstr ""
 msgid "VPN Flavor"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4916
+#: src/tachyon/connectionWizard.ts:5403
 msgid "VPN Gateway Host / IP"
 msgstr ""
 
@@ -25767,7 +25970,7 @@ msgstr ""
 msgid "WAN public IP"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6375
+#: src/tachyon/connectionWizard.ts:6862
 #: src/views/settings.ts:312
 msgid "WAN6: not detected (IPv4 only)"
 msgstr ""
@@ -25813,7 +26016,7 @@ msgstr ""
 msgid "WARP Auto sources"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2930
+#: src/tachyon/connectionWizard.ts:3417
 msgid "WARP Endpoint Host"
 msgstr ""
 
@@ -25825,8 +26028,8 @@ msgstr ""
 msgid "WARP Endpoint Server"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2841
-#: src/tachyon/connectionWizard.ts:2850
+#: src/tachyon/connectionWizard.ts:3328
+#: src/tachyon/connectionWizard.ts:3337
 msgid "WARP Generation Error"
 msgstr ""
 
@@ -25925,7 +26128,7 @@ msgstr ""
 msgid "WEIGHTED • SMOOTH WRR"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4738
+#: src/tachyon/connectionWizard.ts:5225
 msgid "WG Port / Local Port"
 msgstr ""
 
@@ -25962,7 +26165,7 @@ msgstr ""
 msgid "Warning: \"IPv6 only (AAAA)\" disables IPv4 (A) DNS lookups. Resources without AAAA records will fail to open unless end-to-end IPv6 connectivity is available."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6558
+#: src/tachyon/connectionWizard.ts:7045
 msgid "Warning: DNS strategy is currently set to \"IPv6 DNS only (AAAA)\". Destinations without AAAA records may fail without end-to-end IPv6."
 msgstr ""
 
@@ -26095,7 +26298,7 @@ msgstr ""
 msgid "When switching to another level, test every server and select the fastest instead of the first working one."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:6687
+#: src/tachyon/connectionWizard.ts:7174
 msgid "Which games & services should go directly through your ISP?"
 msgstr ""
 
@@ -26117,6 +26320,14 @@ msgstr ""
 
 #: src/views/settings.ts:7158
 msgid "Whitelist Mode"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1226
+msgid "Whitelist mode for China Mainland: domestic domains & IPs (geosite-cn, geoip-cn, Apple CN, LAN/private) go direct via AliDNS; all overseas traffic goes via proxy with URLTest and encrypted anti-poisoning DNS."
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1345
+msgid "Whitelist mode for Iran powered by Iran-sing-box-rules: .ir domains, Iranian banks (Shaparak), and domestic IPs (geosite-ir, geoip-ir) go direct; all international traffic routes via proxy with encrypted DoH."
 msgstr ""
 
 #: src/views/settings.ts:9219
@@ -26159,7 +26370,7 @@ msgstr ""
 msgid "WireGuard (Standard)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4785
+#: src/tachyon/connectionWizard.ts:5272
 msgid "WireGuard Peer Public Key (wg mode)"
 msgstr ""
 
@@ -26173,7 +26384,7 @@ msgstr ""
 msgid "WireGuard Port (wg mode, optional)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4767
+#: src/tachyon/connectionWizard.ts:5254
 msgid "WireGuard Private Key (wg mode)"
 msgstr ""
 
@@ -26182,7 +26393,7 @@ msgstr ""
 msgid "WireGuard Private Key (wg mode, optional)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4805
+#: src/tachyon/connectionWizard.ts:5292
 msgid "WireGuard Tunnel Address (wg mode)"
 msgstr ""
 
@@ -26219,7 +26430,7 @@ msgstr ""
 msgid "Wizard"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:4517
+#: src/tachyon/connectionWizard.ts:5004
 #: src/views/outbounds.ts:11360
 #: src/views/section.ts:15587
 msgid "Workers"
@@ -26234,7 +26445,7 @@ msgstr ""
 msgid "Working only"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1238
+#: src/tachyon/connectionWizard.ts:1592
 msgid "Works without any proxy subscription! Enables built-in adaptive Tachyon Core Desync (Adaptive 2.0) for direct YouTube and Discord traffic delivery."
 msgstr ""
 
@@ -26270,31 +26481,31 @@ msgstr ""
 msgid "YACD Secret Key"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:907
+#: src/tachyon/connectionWizard.ts:957
 msgid "Yandex DNS (77.88.8.8 / 77.88.8.1, UDP) — fast for RU & games"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:920
+#: src/tachyon/connectionWizard.ts:970
 msgid "Yandex DNS (DoH HTTPS — common.dot.dns.yandex.net)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1034
+#: src/tachyon/connectionWizard.ts:1154
 msgid "Yandex DNS (DoH HTTPS — common.dot.dns.yandex.net/dns-query)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1027
+#: src/tachyon/connectionWizard.ts:1147
 msgid "Yandex DNS (DoT TLS — common.dot.dns.yandex.net)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1020
+#: src/tachyon/connectionWizard.ts:1140
 msgid "Yandex DNS (UDP 77.88.8.8, 77.88.8.1) — Recommended for games"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:909
+#: src/tachyon/connectionWizard.ts:959
 msgid "Yandex DNS (UDP)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:922
+#: src/tachyon/connectionWizard.ts:972
 msgid "Yandex DoH"
 msgstr ""
 
@@ -26330,7 +26541,7 @@ msgstr ""
 msgid "YouTube (только превью и аватарки без видео)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1257
+#: src/tachyon/connectionWizard.ts:1611
 msgid "YouTube + Discord"
 msgstr ""
 
@@ -26338,8 +26549,8 @@ msgstr ""
 msgid "YouTube + Discord + CS2"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1110
-#: src/tachyon/connectionWizard.ts:1141
+#: src/tachyon/connectionWizard.ts:1456
+#: src/tachyon/connectionWizard.ts:1489
 msgid "YouTube + Discord + TG"
 msgstr ""
 
@@ -26355,7 +26566,7 @@ msgstr ""
 msgid "YouTube on TV -> Settings -> Link with TV code"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1086
+#: src/tachyon/connectionWizard.ts:1432
 msgid "YouTube, Discord, Telegram, AI services (ChatGPT, Claude, Gemini), Meta, X, Spotify & Russia list via subscription with URLTest. RU banks, Gov portals & games (Steam, Riot, Epic) go direct."
 msgstr ""
 
@@ -27300,7 +27511,7 @@ msgstr ""
 msgid "e.g. Kids Phone (Night YouTube)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5958
+#: src/tachyon/connectionWizard.ts:6445
 msgid "e.g. Main Route, Streaming, Work"
 msgstr ""
 
@@ -27308,7 +27519,7 @@ msgstr ""
 msgid "e.g. Main Subscription, EU VLESS, YouTube Desync"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2382
+#: src/tachyon/connectionWizard.ts:2869
 msgid "e.g. Main Subscription, Germany VLESS, My AWG"
 msgstr ""
 
@@ -27400,7 +27611,6 @@ msgstr ""
 msgid "elapsed"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2102
 #: src/tachyon/studioDeck.ts:6770
 msgid "en"
 msgstr ""
@@ -27492,6 +27702,20 @@ msgstr ""
 
 #: src/views/outbounds.ts:8672
 msgid "geo"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1286
+msgid "geolocation-!cn + GFW Proxied"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1252
+#: src/tachyon/connectionWizard.ts:1328
+msgid "geosite-cn + geoip-cn Direct"
+msgstr ""
+
+#: src/tachyon/connectionWizard.ts:1369
+#: src/tachyon/connectionWizard.ts:1415
+msgid "geosite-ir + geoip-ir Direct"
 msgstr ""
 
 #: src/tachyon/tabs/diagnostic/initController.ts:2365
@@ -27781,7 +28005,7 @@ msgstr ""
 msgid "padencap (max.ru + TLS Padding 1:1 exact length)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3241
+#: src/tachyon/connectionWizard.ts:3728
 msgid "padencap (max.ru + exact-length TLS Padding)"
 msgstr ""
 
@@ -27856,7 +28080,7 @@ msgstr ""
 msgid "rndsni (Random same-length ASCII SNI)"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3248
+#: src/tachyon/connectionWizard.ts:3735
 msgid "rndsni (random same-length SNI)"
 msgstr ""
 
@@ -27969,7 +28193,7 @@ msgstr ""
 msgid "tachyon-core Light is installed while inbound servers are enabled in config. Switch tachyon-core to Full to start inbound servers."
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:3018
+#: src/tachyon/connectionWizard.ts:3505
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:1516
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:1556
 #: src/tachyon/tabs/diagnostic/partials/renderStrategyFuzzerModal.ts:4395
@@ -28060,7 +28284,7 @@ msgstr ""
 msgid "vpn:// is available only with Tachyon Core"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2477
+#: src/tachyon/connectionWizard.ts:2964
 msgid "vpn:// link or .conf file content"
 msgstr ""
 
@@ -28519,11 +28743,11 @@ msgstr ""
 msgid "— select section —"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:9572
+#: src/tachyon/connectionWizard.ts:10089
 msgid "← Back"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:5650
+#: src/tachyon/connectionWizard.ts:6137
 msgid "▲ Hide full catalog"
 msgstr ""
 
@@ -28547,7 +28771,7 @@ msgstr ""
 msgid "⚠ мимо прокси"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1329
+#: src/tachyon/connectionWizard.ts:1717
 msgid "✓ AmneziaWG / WireGuard config detected"
 msgstr ""
 
@@ -28555,16 +28779,16 @@ msgstr ""
 msgid "✓ Background animation: On"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1305
+#: src/tachyon/connectionWizard.ts:1693
 msgid "✓ FPTN VPN access token detected"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:2020
-#: src/tachyon/connectionWizard.ts:2058
+#: src/tachyon/connectionWizard.ts:2454
+#: src/tachyon/connectionWizard.ts:2492
 msgid "✓ No subscription needed for this preset — uses built-in Tachyon Core Desync"
 msgstr ""
 
-#: src/tachyon/connectionWizard.ts:1352
+#: src/tachyon/connectionWizard.ts:1740
 msgid "✓ Subscription URL detected"
 msgstr ""
 
