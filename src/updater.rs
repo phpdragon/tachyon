@@ -6644,6 +6644,52 @@ pub(crate) async fn sync_community_trs_lists_with_catalog(
     let _ = std::fs::create_dir_all(rulesets_dir);
     for clean in list_names {
         let canonical = crate::config_gen::resolve_tachyon_list_canonical_name(clean, low_ram);
+        if let Some(srs_url) = crate::config_gen::resolve_external_community_srs_url(&canonical) {
+            let candidates = build_ruleset_fetch_candidates(srs_url, github_mirror);
+            let dst = rulesets_dir.join(format!("{clean}.srs"));
+            let existing_ok =
+                std::fs::read(&dst).is_ok_and(|b| b.len() >= 4 && b.starts_with(b"SRS"));
+            match fetch_list_conditionally(
+                core,
+                &candidates,
+                &dst,
+                existing_ok,
+                proxy_opt,
+                dead_hosts,
+                validators,
+                ".srs",
+                |bytes| bytes.len() >= 4 && bytes.starts_with(b"SRS"),
+            )
+            .await
+            {
+                Ok(result @ ListFetchResult::Changed(_)) => {
+                    if apply_list_fetch(&dst, &result) {
+                        outcome.any_changed = true;
+                    }
+                    outcome.downloaded += 1;
+                }
+                Ok(ListFetchResult::NotModified) => {
+                    outcome.not_modified += 1;
+                }
+                Ok(ListFetchResult::Unchanged(_)) => {
+                    outcome.unchanged += 1;
+                }
+                Err(item_err) => {
+                    outcome.failed += 1;
+                    if outcome.last_error.is_none() {
+                        outcome.last_error = Some(format!(
+                            "{item_err} (all sources unavailable for {canonical}.srs)"
+                        ));
+                    }
+                    if std::fs::read(&dst).is_ok_and(|b| b.len() >= 4 && b.starts_with(b"SRS")) {
+                        outcome.cached += 1;
+                    } else if dst.exists() {
+                        let _ = std::fs::remove_file(&dst);
+                    }
+                }
+            }
+            continue;
+        }
         let base_url = format!(
             "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/tachyon/{canonical}.trs"
         );

@@ -15085,6 +15085,86 @@ pub fn resolve_tachyon_list_canonical_name(raw: &str, low_ram: bool) -> String {
     }
 }
 
+/// Resolve upstream `.srs` URLs for non-Russian regional rulesets (Option A: MetaCubeX & Iran-sing-box-rules).
+pub fn resolve_external_community_srs_url(canonical: &str) -> Option<&'static str> {
+    match canonical.trim().to_ascii_lowercase().as_str() {
+        // China Mainland (MetaCubeX/meta-rules-dat sing branch)
+        "cn_direct_domains" => Some(
+            "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/cn.srs",
+        ),
+        "cn_direct_ip" => {
+            Some("https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/cn.srs")
+        }
+        "cn_proxy_foreign" => Some(
+            "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-!cn.srs",
+        ),
+        "cn_gfw" => Some(
+            "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/gfw.srs",
+        ),
+        "cn_private" => Some(
+            "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/private.srs",
+        ),
+        "cn_private_ip" => Some(
+            "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/private.srs",
+        ),
+        "cn_ads_block" => Some(
+            "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/category-ads-all.srs",
+        ),
+        "cn_apple_direct" => Some(
+            "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple-cn.srs",
+        ),
+        "cn_google_cn" => Some(
+            "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google-cn.srs",
+        ),
+        "cn_games_direct" => Some(
+            "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/category-games@cn.srs",
+        ),
+        // Iran (chocolate4u/Iran-sing-box-rules rule-set branch)
+        "ir_direct_domains" => Some(
+            "https://raw.githubusercontent.com/chocolate4u/Iran-sing-box-rules/rule-set/geosite-ir.srs",
+        ),
+        "ir_direct_ip" => Some(
+            "https://raw.githubusercontent.com/chocolate4u/Iran-sing-box-rules/rule-set/geoip-ir.srs",
+        ),
+        "ir_category_direct" => Some(
+            "https://raw.githubusercontent.com/chocolate4u/Iran-sing-box-rules/rule-set/geosite-category-ir.srs",
+        ),
+        "ir_ads_block" => Some(
+            "https://raw.githubusercontent.com/chocolate4u/Iran-sing-box-rules/rule-set/geosite-ads.srs",
+        ),
+        "ir_malware_block" => Some(
+            "https://raw.githubusercontent.com/chocolate4u/Iran-sing-box-rules/rule-set/geosite-malware.srs",
+        ),
+        "ir_phishing_block" => Some(
+            "https://raw.githubusercontent.com/chocolate4u/Iran-sing-box-rules/rule-set/geosite-phishing.srs",
+        ),
+        _ => None,
+    }
+}
+
+/// Resolve the remote URL and refresh interval for any community list token.
+pub fn resolve_community_list_url(canonical: &str) -> (String, &'static str) {
+    if let Some(srs_url) = resolve_external_community_srs_url(canonical) {
+        (srs_url.to_string(), "24h")
+    } else {
+        (
+            format!(
+                "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/tachyon/{canonical}.trs"
+            ),
+            "6h",
+        )
+    }
+}
+
+/// Default fallback bootstrap DNS server IP tailored to the configured routing region.
+pub fn default_bootstrap_dns_for_region(region: &str) -> &'static str {
+    match crate::store::normalize_region(region) {
+        "cn" => "223.5.5.5",
+        "ir" | "global" => "1.1.1.1",
+        _ => "77.88.8.8",
+    }
+}
+
 pub fn canonical_community_subnet_service(service: &str) -> &str {
     let key = service.trim();
     if key.eq_ignore_ascii_case("antifilter_community") {
@@ -18806,6 +18886,9 @@ fn is_known_ip_only_community_ruleset_tag(tag: &str) -> bool {
             | "botnet_attackers_ip_block"
             | "discord_voice"
             | "tor"
+            | "cn_direct_ip"
+            | "cn_private_ip"
+            | "ir_direct_ip"
     )
 }
 
@@ -21639,10 +21722,11 @@ fn compile_core_config_with_rt_dir(
             t
         };
 
+        let default_boot_ip = default_bootstrap_dns_for_region(&store.settings.region);
         let build_bootstrap_entry = |tag: &str, boot_dns: &str| -> Value {
             let boot_host_owned = extract_host_only(boot_dns);
             let boot_host = if boot_host_owned.is_empty() {
-                "77.88.8.8"
+                default_boot_ip
             } else {
                 boot_host_owned.as_str()
             };
@@ -21714,7 +21798,7 @@ fn compile_core_config_with_rt_dir(
         let boot_needs_dhcp_member =
             !boot_has_ip && !boot_uses_dhcp_only && store.settings.dns_dhcp_fallback;
         if !boot_has_ip && !boot_uses_dhcp_only && !boot_needs_dhcp_member {
-            boot_list.push("77.88.8.8".to_string());
+            boot_list.push(default_boot_ip.to_string());
         }
 
         let mut dns_servers_vec: Vec<Value> = Vec::new();
@@ -23390,7 +23474,10 @@ pub fn compile_safe_minimal_core_config_with_wan6(
         }
     }
     if safe_boot_ips.is_empty() {
-        safe_boot_ips.push(("77.88.8.8".to_string(), 53));
+        safe_boot_ips.push((
+            default_bootstrap_dns_for_region(&store.settings.region).to_string(),
+            53,
+        ));
     }
 
     let mut dns_servers_vec: Vec<Value> = Vec::new();
@@ -23641,6 +23728,7 @@ fn lookup_known_dns_server_name(host: &str) -> Option<&'static str> {
             Some("freedns.controld.com")
         }
         "223.5.5.5" | "223.6.6.6" | "2400:3200::1" | "2400:3200:baba::1" => Some("dns.alidns.com"),
+        "119.29.29.29" | "1.12.12.12" | "120.53.53.53" => Some("dot.pub"),
         "208.67.222.222" | "208.67.220.220" | "2620:119:35::35" | "2620:119:53::53" => {
             Some("doh.opendns.com")
         }
@@ -29331,8 +29419,10 @@ pub(crate) fn find_local_initial_ruleset_path(
             && !rest.is_empty()
         {
             push_cand(format!("{rest}.trs"));
+            push_cand(format!("{rest}.srs"));
             if !rest.starts_with("community-") {
                 push_cand(format!("community-{rest}.trs"));
+                push_cand(format!("community-{rest}.srs"));
             }
         } else if let Some(code) = rs_tag.strip_prefix("geoip-")
             && !code.is_empty()
@@ -29377,6 +29467,16 @@ fn is_trs_ruleset_ref(reference: &str) -> bool {
         .trim()
         .to_ascii_lowercase();
     before_q.ends_with(".trs") || before_q.ends_with(".tsr")
+}
+
+fn is_srs_ruleset_ref(reference: &str) -> bool {
+    let before_q = reference
+        .split(['?', '#'])
+        .next()
+        .unwrap_or(reference)
+        .trim()
+        .to_ascii_lowercase();
+    before_q.ends_with(".srs")
 }
 
 pub(crate) fn parse_inline_ruleset_spec(raw: &str, enable_ipv6: bool) -> Option<Vec<Value>> {
@@ -29486,6 +29586,9 @@ fn register_remote_ruleset(
             if is_trs_ruleset_ref(&base_url) {
                 m.insert("mmap".into(), json!(true));
                 m.insert("delta_update".into(), json!(true));
+            } else if is_srs_ruleset_ref(&base_url) {
+                // tachyon-core auto-compiles remote .srs into /tmp/tachyon-rulesets/<tag>.trs for zero-copy mmap
+                m.insert("mmap".into(), json!(true));
             }
             if let Some(ip) = initial_path {
                 m.insert("initial_path".into(), json!(ip));
@@ -29879,13 +29982,12 @@ fn register_ruleset_reference(
         if canonical == "discord" {
             *has_discord = true;
         }
+        let (remote_url, refresh_interval) = resolve_community_list_url(&canonical);
         register_remote_ruleset(
             rs_tags,
             format!("trs-{clean_lc}"),
-            format!(
-                "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/tachyon/{canonical}.trs"
-            ),
-            "6h",
+            remote_url,
+            refresh_interval,
             rulesets_dir,
             github_mirror,
             rule_sets,
@@ -30473,13 +30575,12 @@ fn collect_atomic_condition_parts_with_tables(
         if canonical == "discord" {
             has_discord = true;
         }
+        let (remote_url, refresh_interval) = resolve_community_list_url(&canonical);
         register_remote_ruleset(
             &mut rs_tags,
             format!("trs-{clean_lc}"),
-            format!(
-                "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/tachyon/{canonical}.trs"
-            ),
-            "6h",
+            remote_url,
+            refresh_interval,
             rulesets_dir,
             github_mirror,
             rule_sets,
@@ -30569,40 +30670,72 @@ fn collect_atomic_condition_parts_with_tables(
         if clean.is_empty() {
             continue;
         }
-        let (norm_code, eff_inverted) = if clean == "non-ru" {
-            ("ru", !geoip_inverted)
-        } else {
-            (clean.as_str(), geoip_inverted)
+        let (norm_code, eff_inverted) = match clean.as_str() {
+            "non-ru" => ("ru", !geoip_inverted),
+            "non-cn" => ("cn", !geoip_inverted),
+            "non-ir" => ("ir", !geoip_inverted),
+            other => (other, geoip_inverted),
         };
         let target_tags = if eff_inverted {
             &mut excluded_geoip_rule_sets
         } else {
             &mut rs_tags
         };
+        let geoip_url = if norm_code == "ir" {
+            "https://raw.githubusercontent.com/chocolate4u/Iran-sing-box-rules/rule-set/geoip-ir.srs".to_string()
+        } else {
+            format!(
+                "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/{norm_code}.srs"
+            )
+        };
         register_remote_ruleset(
             target_tags,
             format!("geoip-{norm_code}"),
-            format!(
-                "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/{norm_code}.srs"
-            ),
+            geoip_url,
             "24h",
             rulesets_dir,
             github_mirror,
             rule_sets,
             seen_rule_sets,
         );
-        if inject_ru_domains && !eff_inverted && norm_code == "ru" {
-            register_remote_ruleset(
-                &mut ru_domain_tags,
-                "trs-ru_domains".to_string(),
-                "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/tachyon/ru_domains.trs".to_string(),
-                "6h",
-                rulesets_dir,
-                github_mirror,
-                rule_sets,
-                seen_rule_sets,
-            );
-            extra_ru_suffixes.extend(["ru", "su", "xn--p1ai"]);
+        if inject_ru_domains && !eff_inverted {
+            if norm_code == "ru" {
+                register_remote_ruleset(
+                    &mut ru_domain_tags,
+                    "trs-ru_domains".to_string(),
+                    "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/tachyon/ru_domains.trs".to_string(),
+                    "6h",
+                    rulesets_dir,
+                    github_mirror,
+                    rule_sets,
+                    seen_rule_sets,
+                );
+                extra_ru_suffixes.extend(["ru", "su", "xn--p1ai"]);
+            } else if norm_code == "cn" {
+                register_remote_ruleset(
+                    &mut ru_domain_tags,
+                    "geosite-cn".to_string(),
+                    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/cn.srs".to_string(),
+                    "24h",
+                    rulesets_dir,
+                    github_mirror,
+                    rule_sets,
+                    seen_rule_sets,
+                );
+                extra_ru_suffixes.push("cn");
+            } else if norm_code == "ir" {
+                register_remote_ruleset(
+                    &mut ru_domain_tags,
+                    "geosite-ir".to_string(),
+                    "https://raw.githubusercontent.com/chocolate4u/Iran-sing-box-rules/rule-set/geosite-ir.srs".to_string(),
+                    "24h",
+                    rulesets_dir,
+                    github_mirror,
+                    rule_sets,
+                    seen_rule_sets,
+                );
+                extra_ru_suffixes.push("ir");
+            }
         }
     }
     for code in &cond.geosite_codes {
@@ -49257,11 +49390,18 @@ Endpoint = 198.51.100.10:51820
         );
         assert!(servers.iter().any(|s| s["tag"] == "dns-bootstrap"
             && s["type"] == "udp"
-            && s["server"] == "77.88.8.8"));
+            && s["server"] == "223.5.5.5"));
         assert!(safe["dns"].get("optimistic").is_none());
         assert!(safe["dns"].get("serve_stale").is_none());
         assert!(safe["experimental"].get("cache_file").is_none());
         assert!(safe["experimental"]["clash_api"].is_object());
+
+        store.settings.region = "ru".to_string();
+        let safe_ru = compile_safe_minimal_core_config(&store);
+        let servers_ru = safe_ru["dns"]["servers"].as_array().unwrap();
+        assert!(servers_ru.iter().any(|s| s["tag"] == "dns-bootstrap"
+            && s["type"] == "udp"
+            && s["server"] == "77.88.8.8"));
     }
 
     #[test]
